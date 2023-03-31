@@ -1,6 +1,8 @@
 # Participation
 * Start with general TPAC in-person and remote participation policies.
-* Participation (as always) is governed by the [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+## Relevant participation policies ##
+* [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+* [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 # Session subject matter
 * Sessions are intended to be for community discussion of topics, whether existing or new.
 * Sessions should not be used for group meetings. For example, a Working Group should not use a TPAC breakout session to have another hour for group discussion. Similarly, a Community Group should not use a TPAC breakout session for a Community Group meeting.
