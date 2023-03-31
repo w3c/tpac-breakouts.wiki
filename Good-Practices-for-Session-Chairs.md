@@ -1,4 +1,4 @@
-# Describing a Session
-# Preparing for a Session
-# Running a Session
-# After the Session
+# Session description
+# Preparation for the session
+# Running the session
+# After the session
