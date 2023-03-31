@@ -16,8 +16,9 @@ TPAC breakout organizers observe this order of preference when scheduling:
 * Proposals received before the the proposal deadline without timing constraints.
 * Other proposals. These are considered when there are remaining slots, and we will do our best to schedule them based on the remaining slots.
 
-## Other considerations for TPAC organizers:
+## Other considerations for TPAC organizers
 
 * Seek a "best fit" between sessions and room, given session description attendance estimates and other information.
 * Avoid scheduling conflicts between related sessions (e.g., by requesting two very similar sessions to consider merging into a single session).
 * Endeavor to schedule related sessions in the same meeting space.
+* Identify and communicate thematically related sessions (e.g., as "tracks") to make it easier for attendees to choose which sessions to join.
