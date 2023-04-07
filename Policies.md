@@ -19,6 +19,7 @@ TPAC breakout organizers observe this order of preference when scheduling:
 
 ## Other considerations for TPAC organizers
 
+* Avoid too many sessions in parallel; instead create more slots (e.g., 60- and 30-minute slots).
 * Seek a "best fit" between sessions and room, given session description attendance estimates and other information.
 * Avoid scheduling conflicts between related sessions (e.g., by requesting two very similar sessions to consider merging into a single session).
 * Endeavor to schedule related sessions in the same meeting space.
