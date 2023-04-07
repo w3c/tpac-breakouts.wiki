@@ -3,6 +3,7 @@
 * Indicate whether 60- or 30-minute slot preferred.
 * Estimate number of participants
 * Indicate scheduling contraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
+* Indicate whether session open to public participation
 
 
 # Preparation for the session
