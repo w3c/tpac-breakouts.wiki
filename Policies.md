@@ -2,7 +2,13 @@
 
 For TPAC 2023, see [breakout session participation](https://www.w3.org/2023/09/TPAC/participation.html#breakout) including information about remote participation.
 
-## Relevant participation policies ##
+Note also:
+
+* Unless explicitly requested by the session lead, sessions are not open to non-TPAC participants.
+* It is preferable but not required that the session lead participate in person (when a session is hybrid).
+* There is no requirement that W3C staff participate in a breakout session.
+
+## W3C participation policies ##
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Health rules](https://github.com/w3c/TPAC2022-Health-rules)
@@ -10,6 +16,7 @@ For TPAC 2023, see [breakout session participation](https://www.w3.org/2023/09/T
 # Session subject matter
 * Sessions are intended to be for community discussion of topics, whether existing or new.
 * Sessions should not be used for group meetings. For example, a Working Group should not use a TPAC breakout session to have another hour for group discussion. Similarly, a Community Group should not use a TPAC breakout session for a Community Group meeting.
+
 # Scheduling and and Room Assignments
 ## Scheduling order of preference
 TPAC breakout organizers observe this order of preference when scheduling:
@@ -20,7 +27,7 @@ TPAC breakout organizers observe this order of preference when scheduling:
 * Proposals received before the the proposal deadline without timing constraints.
 * Other proposals. These are considered when there are remaining slots, and we will do our best to schedule them based on the remaining slots.
 
-## Other considerations for TPAC organizers
+## Other scheduling considerations for TPAC organizers
 
 * Avoid too many sessions in parallel; instead create more slots (e.g., 60- and 30-minute slots).
 * Seek a "best fit" between sessions and room, given session description attendance estimates and other information.
