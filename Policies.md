@@ -1,5 +1,14 @@
 # Participation
-(Start with general TPAC in-person and remote participation policies.)
+
+Registration and attendance are open to:
+* participants in a W3C Working, Interest, Business or Community Group scheduled to meet during TPAC 2023
+* W3C Member Advisory Committee Representatives
+* participants on the Board of Directors, Advisory Board and the Technical Architecture Group
+* employees of a W3C member organization
+* invited guests
+* W3C Evangelists
+ W3C staff or W3C Chapters staff
+
 ## Relevant participation policies ##
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
