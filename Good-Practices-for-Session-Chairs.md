@@ -21,8 +21,8 @@
 * End '''on time''': 5 minutes before the following session.
    * that allows for travel time to the next session.
 * Discuss a summary before the discussion ends
-   * Create public minutes (in IRC "rrsagent, make logs public" and at the end of the session "rssagent, make minutes"); or you can add a summary directly as part of your [https://www.w3.org/wiki/TPAC/2019/SessionIdeas session proposal]. 
-      * Notes: your minutes will be linked roughly every hour in the [https://w3c.github.io/tpac-breakouts/sessions.html breakout session grid].
+   * Create public minutes (in IRC "rrsagent, make logs public" and at the end of the session "rssagent, make minutes"); or you can add a summary directly as part of your session proposal. 
+      * Notes: your minutes will be linked roughly every hour in the breakout session grid.
    * What to cover:
       * Main points of discussion, consensus, or disagreement?
       * What are the next steps (possibly none)?
