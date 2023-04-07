@@ -1,4 +1,5 @@
 # Session description
+* Make sure descriptions are easily understood (avoid acronyms).
 # Preparation for the session
 ## Training
 * [Inclusive Facilitation Training](https://www.w3.org/2021/10/TPAC/demos/inclusive-facilitation.html)
