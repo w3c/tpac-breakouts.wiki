@@ -15,7 +15,7 @@
    * What are your goals?
    * What minimal background must people know in order to follow the discussion?
 * Find a scribe (not required to be W3C staff)
-   * Your session has been [https://w3c.github.io/tpac-breakouts/sessions.html pre-assigned] an IRC channel for your breakout notes. "/invite RRSAgent", take notes on IRC; see [http://www.w3.org/2002/03/RRSAgent RRSAgent instructions] for more.
+   * Your session has been pre-assigned an IRC channel for your breakout notes. "/invite RRSAgent", take notes on IRC; see [RRSAgent instructions](http://www.w3.org/2002/03/RRSAgent ) for more.
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 ## At the end of the session
 * End '''on time''': 5 minutes before the following session.
