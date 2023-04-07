@@ -3,6 +3,7 @@
 ## Relevant participation policies ##
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* [Health rules](https://github.com/w3c/TPAC2022-Health-rules)
 ## Remote Participation
 # Session subject matter
 * Sessions are intended to be for community discussion of topics, whether existing or new.
