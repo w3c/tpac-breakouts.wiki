@@ -2,6 +2,7 @@
 
 * Before TPAC
   * Define Policies (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy)
+  * Reach out to last year's session planners to gather any additional feedback.
   * Gather sessions
   * Train session organizers (chairing, tools, accessibility)
   * Strategy Team (or CG) should work so that hot topics are surfaced at TPAC.
