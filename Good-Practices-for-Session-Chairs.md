@@ -1,5 +1,10 @@
 # Session description
 * Make sure descriptions are easily understood (avoid acronyms).
+* Indicate whether 60- or 30-minute slot preferred.
+* Estimate number of participants
+* Indicate scheduling contraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
+
+
 # Preparation for the session
 ## Training
 * [Inclusive Facilitation Training](https://www.w3.org/2021/10/TPAC/demos/inclusive-facilitation.html)
