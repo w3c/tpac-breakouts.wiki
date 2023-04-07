@@ -7,7 +7,11 @@ Registration and attendance are open to:
 * employees of a W3C member organization
 * invited guests
 * W3C Evangelists
- W3C staff or W3C Chapters staff
+* W3C staff or W3C Chapters staff
+
+In addition:
+
+* Anyone may join any public breakout remotely, free of charge, without a TPAC registration.
 
 ## Relevant participation policies ##
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
