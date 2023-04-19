@@ -22,15 +22,15 @@
 # Calendar
 
 * At least one month before TPAC
-  * Call for TPAC breakouts ([example](https://lists.w3.org/Archives/Member/chairs/2022JulSep/0055.html))
+  * Call for TPAC breakouts ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#call-for-tpac-breakouts-1-month-before))
 * 10 days before TPAC starts
   * Deadline for submitting initial list of proposals.
 * 1 week before TPAC starts
   * Assign initial list to a grid and add to calendar.
 * 6 days before TPAC starts
-  * Call for review of the draft grid
+  * Call for review of the draft grid ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#draft-breakout-schedule-available))
 * First day of TPAC (Monday)
-  * Send people the "final" breakout calendar.
+  * Send people the "final" breakout calendar ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#stable-breakout-schedule-available))
 * Day of Breakouts
 * After TPAC:
-  * Ask people for links to minutes.
+  * Ask people for links to minutes ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#post-tpac-thank-you-and-request-for-minutes))
