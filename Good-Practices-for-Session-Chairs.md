@@ -19,10 +19,10 @@
    * Your session has been pre-assigned an IRC channel for your breakout notes. "/invite RRSAgent", take notes on IRC; see [RRSAgent instructions](http://www.w3.org/2002/03/RRSAgent ) for more.
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 ## At the end of the session
-* End on time: 5 minutes before the following session.
+* End 5 minutes before the following session.
    * that allows for travel time to the next session.
 * Discuss a summary before the discussion ends
-   * Create public minutes (in IRC "rrsagent, make logs public" and at the end of the session "rssagent, make minutes"); or you can add a summary directly as part of your session proposal. 
+   * Create public minutes (e.g., in IRC "rrsagent, make logs public" and at the end of the session "rssagent, make minutes"); or you can add a summary directly as part of your session proposal. 
       * Notes: your minutes will be linked roughly every hour in the breakout session grid.
    * What to cover:
       * Main points of discussion, consensus, or disagreement?
