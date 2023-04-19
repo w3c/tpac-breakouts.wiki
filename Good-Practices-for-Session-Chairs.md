@@ -36,4 +36,4 @@
 ## Remote Participation
 * Do not share Zoom links publicly to avoid disruptions.
 # After the session
-* Link to minutes from session description
+* Link to minutes from session description (@@mechanics to be discussed further)
