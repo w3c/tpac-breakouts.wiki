@@ -34,3 +34,9 @@ TPAC breakout organizers observe this order of preference when scheduling:
 * Avoid scheduling conflicts between related sessions (e.g., by requesting two very similar sessions to consider merging into a single session).
 * Endeavor to schedule related sessions in the same meeting space.
 * Identify and communicate thematically related sessions (e.g., as "tracks") to make it easier for attendees to choose which sessions to join.
+
+# Session deliverables
+
+* Each session lead is responsible for ensuring that session highlights (at least) are captured in (at least) text.
+* Each session lead is responsible for providing a link to the meeting record (@@mechanics to be discussed)
+* When a meeting record is not available on w3.org, W3C may create a copy on w3.org for persistence.
