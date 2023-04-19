@@ -1,5 +1,3 @@
-# Email templates
-
 Note: the templates below should be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
 
 ## Call for TPAC Breakouts (1 month before)
