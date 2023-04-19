@@ -46,8 +46,7 @@ The sessions are also available on the TPAC web site:<br/>
 Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know.
 Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We will do our best.
 
------------
-Preparation
+PREPARATION
 
 To help you prepare for your session, please see our good practice documentation:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
@@ -56,8 +55,7 @@ If none of the proposers in your session will be physically present, please let 
 
 If or when you have materials (e.g., slides) that can be linked from your session, please let me know so that I update your session entry accordingly.
 
-------------------
-During the meeting
+DURING THE MEETING
 
 Given the hybrid nature of the event, we strongly encourage you to make use of the IRC channel that is document in the entry for your session to make sure all participants are aligned within a single system. You're encouraged to use IRC for minutes taking, but if you aren't, please make sure to share the minutes of your session afterwards.
  https://www.w3.org/Project/IRC/
