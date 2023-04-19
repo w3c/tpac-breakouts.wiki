@@ -29,9 +29,8 @@
       * What are the next steps (possibly none)?
       * Who is responsible for carrying them out? (Could be a person from the session, or a group where work is ongoing, a new community group, the staff, etc.)
 ## Encouraging international participation / managing language barriers
-* State clearly the goal of the breakout
 * Summarize from time to time, check for understanding, clarify when necessary.
-* Scribe on IRC
+* Takes notes in real time (e.g., on IRC) or use transcriptions (e.g., in Zoom)
 * Speak slowly and clearly, avoid idioms and jargon
 * Invite people to participate
 ## Remote Participation
