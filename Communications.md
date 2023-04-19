@@ -2,6 +2,13 @@
 
 Note: the templates below should be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
 
+## Call for TPAC Breakouts (1 month before)
+**Subject**: Call for TPAC YYYY Breakout sessions
+**To**: chairs@w3.org
+
+See [2022 call for breakouts](https://lists.w3.org/Archives/Member/chairs/2022JulSep/0055.html)
+
+
 ## Draft schedule available
 **Subject**: Initial schedule for W3C TPAC breakout sessions<br/>
 **To**: TPAC registrants registered to attend in person
