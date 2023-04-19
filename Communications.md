@@ -9,7 +9,7 @@ Note: the templates below should be made more specific with links to TPAC pages 
 See [2022 call for breakouts](https://lists.w3.org/Archives/Member/chairs/2022JulSep/0055.html)
 
 
-## Draft schedule available
+## Draft breakout schedule available
 **Subject**: Initial schedule for W3C TPAC breakout sessions<br/>
 **To**: TPAC registrants registered to attend in person
 
@@ -25,7 +25,7 @@ With your W3C account, you can subscribe to sessions of interest. You will recei
 room changes. To subscribe to sessions of interest, see:<br/>
  &lt;URL&gt;
 
-## Stable schedule available
+## Stable breakout schedule available
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
 **To**: Session chairs
 
