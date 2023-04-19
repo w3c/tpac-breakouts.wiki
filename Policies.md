@@ -8,8 +8,8 @@ For TPAC 2023, see [breakout session participation](https://www.w3.org/2023/09/T
 
 Note also:
 
-* Unless explicitly requested by the session lead, sessions are not open to non-TPAC participants.
-* It is preferable but not required that the session lead participate in person (when a session is hybrid).
+* Unless explicitly requested by the session chair, sessions are not open to non-TPAC participants.
+* It is preferable but not required that the session chair participate in person (when a session is hybrid).
 * There is no requirement that W3C staff participate in a breakout session.
 
 ## W3C participation policies ##
@@ -37,6 +37,6 @@ TPAC breakout organizers observe this order of preference when scheduling:
 
 # Session deliverables
 
-* Each session lead is responsible for ensuring that session highlights (at least) are captured in (at least) text.
-* Each session lead is responsible for providing a link to the meeting record (@@mechanics to be discussed)
+* Each session chair is responsible for ensuring that session highlights (at least) are captured in (at least) text.
+* Each session chair is responsible for providing a link to the meeting record (@@mechanics to be discussed)
 * When a meeting record is not available on w3.org, W3C may create a copy on w3.org for persistence.
