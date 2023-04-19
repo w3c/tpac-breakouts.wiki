@@ -1,6 +1,6 @@
 # Email templates
 
-Note: the templates below can be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
+Note: the templates below should be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
 
 ## Draft schedule available
 **Subject**: Initial schedule for W3C TPAC breakout sessions<br/>
