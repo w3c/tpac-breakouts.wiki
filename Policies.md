@@ -1,4 +1,4 @@
-# Session topics
+# Session scope
 * Sessions are intended to be for community discussion of topics, whether existing or new.
 * Sessions should not be used for group meetings. For example, a Working Group should not use a TPAC breakout session to have another hour for group discussion. Similarly, a Community Group should not use a TPAC breakout session for a Community Group meeting.
 
