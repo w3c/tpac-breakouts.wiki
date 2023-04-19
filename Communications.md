@@ -2,7 +2,24 @@
 
 Note: the templates below can be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
 
+## Draft schedule available
+Subject: Initial schedule for W3C TPAC breakout sessions
+To: TPAC registrants registered to attend in person
+
+Dear TPAC participants,
+
+I'm pleased to announce an initial schedule for TPAC breakout sessions:
+ <URL>
+
+This schedule may still evolve per:
+ https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
+
+With your W3C account, you can subscribe to sessions of interest. You will receive notifications of any scheduling or
+room changes. To subscribe to sessions of interest, see:
+ <URL>
+
 ## After TPAC
+Subject: TPAC breakouts follow-up
 To: Session chairs
 
 Hello,
