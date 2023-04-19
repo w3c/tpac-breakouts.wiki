@@ -9,7 +9,7 @@ To: TPAC registrants registered to attend in person
 Dear TPAC participants,
 
 I'm pleased to announce an initial schedule for TPAC breakout sessions:
- <URL>
+ &lt;URL&rt;
 
 This schedule may still evolve per:
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
