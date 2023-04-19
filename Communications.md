@@ -3,6 +3,7 @@
 Note: the templates below can be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
 
 ## After TPAC
+To: Session chairs
 
 Hello,
 
