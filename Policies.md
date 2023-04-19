@@ -1,8 +1,8 @@
-# Session Topics
+# Session topics
 * Sessions are intended to be for community discussion of topics, whether existing or new.
 * Sessions should not be used for group meetings. For example, a Working Group should not use a TPAC breakout session to have another hour for group discussion. Similarly, a Community Group should not use a TPAC breakout session for a Community Group meeting.
 
-# Participation policies
+# Participation
 
 For TPAC 2023, see [breakout session participation](https://www.w3.org/2023/09/TPAC/participation.html#breakout) including information about remote participation.
 
