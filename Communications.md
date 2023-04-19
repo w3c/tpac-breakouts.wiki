@@ -18,7 +18,7 @@ With your W3C account, you can subscribe to sessions of interest. You will recei
 room changes. To subscribe to sessions of interest, see:<br/>
  &lt;URL&gt;
 
-## Draft schedule available
+## Stable schedule available
 **Subject**: Getting ready for W3C TPAC breakouts next week<br/>
 **To**: Session chairs
 
