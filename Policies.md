@@ -1,3 +1,7 @@
+# Session subject matter
+* Sessions are intended to be for community discussion of topics, whether existing or new.
+* Sessions should not be used for group meetings. For example, a Working Group should not use a TPAC breakout session to have another hour for group discussion. Similarly, a Community Group should not use a TPAC breakout session for a Community Group meeting.
+
 # Participation
 
 For TPAC 2023, see [breakout session participation](https://www.w3.org/2023/09/TPAC/participation.html#breakout) including information about remote participation.
@@ -12,10 +16,6 @@ Note also:
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Health rules](https://github.com/w3c/TPAC2022-Health-rules)
-
-# Session subject matter
-* Sessions are intended to be for community discussion of topics, whether existing or new.
-* Sessions should not be used for group meetings. For example, a Working Group should not use a TPAC breakout session to have another hour for group discussion. Similarly, a Community Group should not use a TPAC breakout session for a Community Group meeting.
 
 # Scheduling and and Room Assignments
 ## Scheduling order of preference
