@@ -24,6 +24,7 @@
 * Discuss a summary before the discussion ends
    * Create public minutes (e.g., in IRC "rrsagent, make logs public" and at the end of the session "rssagent, make minutes"); or you can add a summary directly as part of your session proposal. 
       * Notes: your minutes will be linked roughly every hour in the breakout session grid.
+   * It is preferable that others beyond the W3C staff have editing privileges for the meeting record.
    * What to cover:
       * Main points of discussion, consensus, or disagreement?
       * What are the next steps (possibly none)?
