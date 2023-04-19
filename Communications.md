@@ -11,12 +11,12 @@ Dear TPAC participants,
 I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
  &lt;URL&gt;
 
-This schedule may still evolve per:
+This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
 With your W3C account, you can subscribe to sessions of interest. You will receive notifications of any scheduling or
-room changes. To subscribe to sessions of interest, see:
- <URL>
+room changes. To subscribe to sessions of interest, see:<br/>
+ &lt;URL&gt;
 
 ## After TPAC
 Subject: TPAC breakouts follow-up
