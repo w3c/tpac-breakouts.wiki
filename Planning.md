@@ -21,11 +21,8 @@
 
 # Calendar
 
-* Registration opening date:
-  * Call for TPAC breakouts (as part of general message)(Link to the SessionIdeas session).
-* During the summer
-  * Send any clarifying messages.
-  * As proposals come in, start putting things into place. For instance, some breakouts can only happen at a specific time and you can start to populate the calendar.
+* At least one month before TPAC
+  * Call for TPAC breakouts ([example](https://lists.w3.org/Archives/Member/chairs/2022JulSep/0055.html))
 * 10 days before TPAC starts
   * Deadline for submitting initial list of proposals.
 * 1 week before TPAC starts
