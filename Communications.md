@@ -8,7 +8,7 @@ To: TPAC registrants registered to attend in person
 
 Dear TPAC participants,
 
-I'm pleased to announce an initial schedule for TPAC breakout sessions:
+I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
  &lt;URL&gt;
 
 This schedule may still evolve per:
