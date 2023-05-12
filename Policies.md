@@ -17,7 +17,7 @@ Note also:
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * [Health rules](https://github.com/w3c/TPAC2022-Health-rules)
 
-# Scheduling and and Room Assignments
+# Scheduling and Room Assignments
 ## Scheduling order of preference
 TPAC breakout organizers observe this order of preference when scheduling:
 
