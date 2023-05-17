@@ -66,7 +66,7 @@ The template will guide Chairs to provide the following information:
 
 # After the session
 
-* See [https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables](policies about session deliverables).
+* See [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
 
 # FAQ
 
