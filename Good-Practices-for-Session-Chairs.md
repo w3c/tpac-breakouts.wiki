@@ -2,8 +2,7 @@
 
 Starting in 2023, Session Chairs will propose sessions as issues in a GitHub repo created for that year's TPAC.
 
-* CREATE: To propose a session, create a new issue in that year's GitHub repo, following the session template (see below for expected [session information](#session-info)).
-* UPDATE: You can update your session description at any time, including after TPAC.
+To propose a session, create a new issue in that year's GitHub repo, following the session template (see below for expected [session information](#session-info)). You can update your session description at any time, including after TPAC (e.g,. to include links to minutes).
 
 We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the meeting planners:
 
@@ -15,6 +14,8 @@ The meeting planners anticipate using the data provided to generate additional v
 
 * A W3C calendar of TPAC breakouts
 * A grid view (likely integrated into the TPAC Web site).
+
+See [issue 4](https://github.com/w3c/tpac-breakouts/issues/17) regarding how to communicate Zoom info.
 
 ## <a id="session-info">Session Information</a>
 
