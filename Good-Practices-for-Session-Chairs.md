@@ -1,5 +1,3 @@
-Todo: Add anchors to descriptions of data types for session descriptions so that forms can link here.
-
 # How to Propose a Session
 
 Starting in 2023, Session Chairs will propose sessions using GitHub issues. Each year we plan to create a new repo for TPAC breakouts because some information (e.g., room names, time slots, tracks) will change.
