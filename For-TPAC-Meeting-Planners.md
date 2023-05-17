@@ -33,7 +33,7 @@
   * Send people the "final" breakout calendar ([Stable breakout schedule available](#Stable-breakout-schedule-available))
 * Day of Breakouts
 * After TPAC:
-  * Ask people for links to minutes ([Post-TPAC thank you and request for minutes](Post-TPAC-thank-you-and-request-for-minutes))
+  * Ask people for links to minutes ([Post-TPAC thank you and request for minutes](#Post-TPAC-thank-you-and-request-for-minutes))
 
 Note: the templates below should be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
 
