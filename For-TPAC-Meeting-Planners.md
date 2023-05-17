@@ -22,7 +22,7 @@
 # Calendar
 
 * At least one month before TPAC
-  * [[Call for TPAC Breakouts|#Call for TPAC breakouts]]
+  * [[Call for TPAC Breakouts]]
 * 10 days before TPAC starts
   * Deadline for submitting initial list of proposals.
 * 1 week before TPAC starts
