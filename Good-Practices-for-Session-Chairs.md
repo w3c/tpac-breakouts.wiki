@@ -60,8 +60,10 @@ The template will guide Chairs to provide the following information:
 * Invite people to participate
 ## Remote Participation
 * Do not share Zoom links publicly to avoid disruptions.
+
 # After the session
-* Link to minutes from session description (@@mechanics to be discussed further)
+
+* See [https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables](policies about session deliverables).
 
 # FAQ
 
