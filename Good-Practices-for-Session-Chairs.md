@@ -1,3 +1,5 @@
+Todo: Add anchors to descriptions of data types for session descriptions so that forms can link here.
+
 # Session description
 * Make sure descriptions are easily understood (avoid acronyms).
 * Describe the nature and goals of the session.
