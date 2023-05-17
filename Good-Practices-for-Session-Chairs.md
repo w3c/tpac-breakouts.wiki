@@ -1,6 +1,6 @@
 # How to Propose a Session
 
-Starting in 2023, Session Chairs will propose sessions using GitHub issues. Each year we plan to create a new repo for TPAC breakouts because some information (e.g., room names, time slots, tracks) will change.
+Starting in 2023, Session Chairs will propose sessions as issues in a GitHub repo created for that year's TPAC.
 
 * CREATE: To propose a session, create a new issue in that year's GitHub repo, following the session template (see below for more documentation).
 * UPDATE: You can update your session description at any time, including after TPAC.
@@ -60,3 +60,9 @@ The template will guide Chairs to provide the following information:
 * Do not share Zoom links publicly to avoid disruptions.
 # After the session
 * Link to minutes from session description (@@mechanics to be discussed further)
+
+# FAQ
+
+## Why does each TPAC have its own GitHub repo?
+
+We expect time slots, room names, and track labels to change each year.
