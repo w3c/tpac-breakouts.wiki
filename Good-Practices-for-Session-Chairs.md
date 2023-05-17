@@ -33,12 +33,14 @@ The template will guide Chairs to provide the following information:
 # Preparation for the session
 ## Training
 * [Inclusive Facilitation Training](https://www.w3.org/2021/10/TPAC/demos/inclusive-facilitation.html)
-* To Encouraging international participation / managing language barriers
+* To encourage international participation / managing language barriers, please prepare to:
    * Summarize from time to time, check for understanding, clarify when necessary.
    * Takes notes in real time (e.g., on IRC) or use transcriptions (e.g., in Zoom)
    * Speak slowly and clearly, avoid idioms and jargon
    * Invite people to participate
 
+## Remote Participation
+* Do not share Zoom links publicly to avoid disruptions.
 
 
 # Running the session
@@ -61,8 +63,6 @@ The template will guide Chairs to provide the following information:
       * Main points of discussion, consensus, or disagreement?
       * What are the next steps (possibly none)?
       * Who is responsible for carrying them out? (Could be a person from the session, or a group where work is ongoing, a new community group, the staff, etc.)
-## Remote Participation
-* Do not share Zoom links publicly to avoid disruptions.
 
 # After the session
 
