@@ -22,13 +22,13 @@
 # Calendar
 
 * At least one month before TPAC
-  * Call for TPAC breakouts ([[#Call for TPAC Breakouts|template]])
+  * [[Call for TPAC Breakouts|#Call for TPAC breakouts]]
 * 10 days before TPAC starts
   * Deadline for submitting initial list of proposals.
 * 1 week before TPAC starts
   * Assign initial list to a grid and add to calendar.
 * 6 days before TPAC starts
-  * Call for review of the draft grid ([[#Draft breakout schedule available|template]])
+  * [[Draft breakout schedule available|#Draft breakout schedule available]]
 * First day of TPAC (Monday)
   * Send people the "final" breakout calendar ([[#Stable breakout schedule available|template]])
 * Day of Breakouts
