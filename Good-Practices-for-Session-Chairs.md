@@ -21,8 +21,9 @@ See [issue 4](https://github.com/w3c/tpac-breakouts/issues/17) regarding how to 
 
 The template will guide Chairs to provide the following information:
 
+* Names and contact information of session Chairs
 * Title
-* Description. Please include the goals for the session.
+* Description, including the goals for the session.
 * Preference for 60- or 30-minute slot
 * Preference for small, medium, or large room
 * Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
