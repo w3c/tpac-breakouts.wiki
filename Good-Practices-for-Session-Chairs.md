@@ -1,13 +1,34 @@
 Todo: Add anchors to descriptions of data types for session descriptions so that forms can link here.
 
-# Session description
-* Make sure descriptions are easily understood (avoid acronyms).
-* Describe the nature and goals of the session.
-* Indicate whether 60- or 30-minute slot preferred.
-* Indicate whether you need a large, medium, or small room.
-* Indicate scheduling contraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
-* Indicate whether session open to public participation
+# How to Propose a Session
 
+Starting in 2023, Session Chairs will propose sessions using GitHub issues. Each year we plan to create a new repo for TPAC breakouts because some information (e.g., room names, time slots, tracks) will change.
+
+* CREATE: To propose a session, create a new issue in that year's GitHub repo, following the session template (see below for more documentation).
+* UPDATE: You can update your session description at any time, including after TPAC.
+
+We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the meeting planners:
+
+* Session room
+* Session time slot 
+* Track(s) the session is part of
+
+The meeting planners anticipate using the data provided to generate additional views for meeting attendees, including:
+
+* A W3C calendar of TPAC breakouts
+* A grid view (likely integrated into the TPAC Web site).
+
+## <a id="session-info">Session Information</a>
+
+The template will guide Chairs to provide the following information:
+
+* Title
+* Description. Please include the goals for the session.
+* Preference for 60- or 30-minute slot
+* Preference for small, medium, or large room
+* Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
+* Whether there will be any remote presenters.
+* Whether the session is open to public participation.
 
 # Preparation for the session
 ## Training
