@@ -2,7 +2,7 @@
 
 Starting in 2023, Session Chairs will propose sessions as issues in a GitHub repo created for that year's TPAC.
 
-* CREATE: To propose a session, create a new issue in that year's GitHub repo, following the session template (see below for [session information](#session-info)).
+* CREATE: To propose a session, create a new issue in that year's GitHub repo, following the session template (see below for expected [session information](#session-info)).
 * UPDATE: You can update your session description at any time, including after TPAC.
 
 We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the meeting planners:
