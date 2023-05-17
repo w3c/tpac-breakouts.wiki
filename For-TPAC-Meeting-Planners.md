@@ -22,15 +22,95 @@
 # Calendar
 
 * At least one month before TPAC
-  * Call for TPAC breakouts ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#call-for-tpac-breakouts-1-month-before))
+  * Call for TPAC breakouts ([[#Call for TPAC Breakouts|template]]))
 * 10 days before TPAC starts
   * Deadline for submitting initial list of proposals.
 * 1 week before TPAC starts
   * Assign initial list to a grid and add to calendar.
 * 6 days before TPAC starts
-  * Call for review of the draft grid ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#draft-breakout-schedule-available))
+  * Call for review of the draft grid ([[#Draft breakout schedule available|template]])
 * First day of TPAC (Monday)
-  * Send people the "final" breakout calendar ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#stable-breakout-schedule-available))
+  * Send people the "final" breakout calendar ([[#Stable breakout schedule available]])
 * Day of Breakouts
 * After TPAC:
-  * Ask people for links to minutes ([template](https://github.com/w3c/tpac-breakouts/wiki/Email-Templates-and-other-Communications#post-tpac-thank-you-and-request-for-minutes))
+  * Ask people for links to minutes ([[#Post-TPAC thank you and request for minutes]])
+
+Note: the templates below should be made more specific with links to TPAC pages or instructions about how session chairs can record information (depending on tools).
+
+# Email/Communications templates
+
+## Call for TPAC Breakouts
+**Date**: One month before TPAC
+**Subject**: Call for TPAC YYYY Breakout sessions
+**To**: chairs@w3.org
+
+See [2022 call for breakouts](https://lists.w3.org/Archives/Member/chairs/2022JulSep/0055.html)
+
+
+## Draft breakout schedule available
+**Subject**: Initial schedule for W3C TPAC breakout sessions<br/>
+**To**: TPAC registrants registered to attend in person
+
+Dear TPAC participants,
+
+I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
+ &lt;URL&gt;
+
+This schedule may still evolve per:<br/>
+ https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
+
+With your W3C account, you can subscribe to sessions of interest. You will receive notifications of any scheduling or
+room changes. To subscribe to sessions of interest, see:<br/>
+ &lt;URL&gt;
+
+## Stable breakout schedule available
+**Subject**: Getting ready for W3C TPAC breakouts next week<br/>
+**To**: Session chairs
+
+Dear TPAC Breakout Chairs,
+
+First, thank you for proposing a session at this year's TPAC! I'm pleased to announce a stable schedule for sessions on Wednesday:<br/>
+&lt;URL&gt;
+
+We've endeavored to accommodate timing requests and to avoid conflicts; for more information, see:<br/>
+ https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
+
+Anyone who wishes to subscribe to your session to receive notice of scheduling/room changes may do so in the W3C calendar:<br/>
+&lt;URL&gt;
+
+The sessions are also available on the TPAC web site:<br/>
+&lt;URL&gt;
+
+Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know.
+Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We will do our best.
+
+PREPARATION
+
+To help you prepare for your session, please see our good practice documentation:<br/>
+https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
+
+If none of the proposers in your session will be physically present, please let me know to ensure someone local will be available to help with the logistics for the local participants.
+
+If or when you have materials (e.g., slides) that can be linked from your session, please let me know so that I update your session entry accordingly.
+
+DURING THE MEETING
+
+Given the hybrid nature of the event, we strongly encourage you to make use of the IRC channel that is document in the entry for your session to make sure all participants are aligned within a single system. You're encouraged to use IRC for minutes taking, but if you aren't, please make sure to share the minutes of your session afterwards.
+ https://www.w3.org/Project/IRC/
+ https://bocoup.com/blog/how-to-scribe-at-tpac
+
+I'll follow up with you after TPAC regarding minutes and next steps. 
+
+Thanks again for leading a session!
+
+## Post-TPAC thank you and request for minutes 
+**Subject**: TPAC breakouts follow-up<br/>
+**To**: Session chairs
+
+Dear TPAC Breakout Chairs,
+
+Thank you for recently running a TPAC breakout session! We would like to make it easy for the
+people who participated in your breakout and the broader W3C community to find out how it went:
+
+* MEETING RECORD: Please let me know whether there are minutes, notes, slides, or other deliverables that we can make available from the TPAC meeting materials.
+* FOLLOW-UP: Is there is a specific place (e.g., a mailing list or a GitHub repository) where we should direct interested parties for follow up discussions?
