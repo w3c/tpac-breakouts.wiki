@@ -110,7 +110,11 @@ Thanks again for leading a session!
 Dear TPAC Breakout Chairs,
 
 Thank you for recently running a TPAC breakout session! We would like to make it easy for the
-people who participated in your breakout and the broader W3C community to find out how it went:
+people who participated in your breakout and the broader W3C community to find out how it went.
+To that end:
 
-* MEETING RECORD: Please let me know whether there are minutes, notes, slides, or other deliverables that we can make available from the TPAC meeting materials.
-* FOLLOW-UP: Is there is a specific place (e.g., a mailing list or a GitHub repository) where we should direct interested parties for follow up discussions?
+* Please update your session description on GitHub with links to any minutes, notes, slides, or other materials. Alternatively, you can send them to me and I will update your session.
+
+* If interest parties would like to follow up after your discussion, where should we direct them? You can update your session description with information in the field labeled "For follow-up:"
+
+Thank you!
