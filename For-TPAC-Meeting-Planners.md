@@ -87,7 +87,7 @@ Please be mindful that there are only limited adjustments that can be made given
 
 PREPARATION
 
-To help you prepare for your session, please see our good practice documentation:<br/>
+To help you prepare for your session, please see our training materials and good practice documentation:<br/>
 https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs
 
 If none of the proposers in your session will be physically present, please let me know to ensure someone local will be available to help with the logistics for the local participants.
