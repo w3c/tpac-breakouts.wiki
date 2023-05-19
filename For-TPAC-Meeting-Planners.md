@@ -6,6 +6,8 @@
   * Gather sessions
   * Train session organizers (chairing, tools, accessibility)
   * Strategy Team (or CG) should work so that hot topics are surfaced at TPAC.
+  * Create the GitHub repo for this year's TPAC.
+  * Create the W3C Calendar for this year's TPAC.
 * Close to TPAC:
   * Schedule sessions (rooms and sizes, slot lengths, tagging for themes, timing constraints, avoiding conflicts, mergers, ...)
 * During TPAC:
