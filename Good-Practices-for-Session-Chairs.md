@@ -38,6 +38,9 @@ The template will guide Chairs to provide the following information:
    * Takes notes in real time (e.g., on IRC) or use transcriptions (e.g., in Zoom)
    * Speak slowly and clearly, avoid idioms and jargon
    * Invite people to participate
+* For scribes:
+   * [How to scribe at TPAC](https://bocoup.com/blog/how-to-scribe-at-tpac)
+   * [Using IRC at W3C](https://www.w3.org/Project/IRC/)
 
 ## Remote Participation
 * Do not share Zoom links publicly to avoid disruptions.
