@@ -83,7 +83,7 @@ The sessions are also available on the TPAC web site:<br/>
 &lt;URL&gt;
 
 Please review that your session is correctly represented and that the proposed time will work for you. If not, please let us know.
-Please be mindful that there are only limited adjustments that can be made given the time and space constraints. We will do our best.
+Please be mindful that there are only limited adjustments that can be made given the time and space constraints.
 
 PREPARATION
 
