@@ -42,8 +42,8 @@ Note: the templates below should be made more specific with links to TPAC pages 
 # Email/Communications templates
 
 ## Call for TPAC Breakouts
-**Date**: One month before TPAC
-**Subject**: Call for TPAC YYYY Breakout sessions
+**Date**: One month before TPAC<br/>
+**Subject**: Call for TPAC YYYY Breakout sessions<br/>
 **To**: chairs@w3.org
 
 See [2022 call for breakouts](https://lists.w3.org/Archives/Member/chairs/2022JulSep/0055.html)
