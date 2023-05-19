@@ -59,8 +59,7 @@ I'm pleased to announce an initial schedule for TPAC breakout sessions:<br/>
 This schedule may still evolve per:<br/>
  https://github.com/w3c/tpac-breakouts/wiki/Policies#scheduling-and-and-room-assignments
 
-With your W3C account, you can subscribe to sessions of interest. You will receive notifications of any scheduling or
-room changes. To subscribe to sessions of interest, see:<br/>
+With your W3C account, you can subscribe to sessions of interest in the W3C calendar. You will receive notifications of any scheduling or room changes. To subscribe to sessions of interest, see:<br/>
  &lt;URL&gt;
 
 ## Stable breakout schedule available
