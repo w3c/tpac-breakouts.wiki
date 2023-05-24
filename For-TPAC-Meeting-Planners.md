@@ -141,7 +141,9 @@ Based on our experience with TPAC 2023 breakouts.
 * Rename the default view "By view". 
   * Under "Board" set "Column by" to be Room. Sort by slot.
   * Make "Labels" a visible field; unselect "Room"
-* Create a second view "By slot"
+* Create a "By slot" view
   * Under "Board" set "Column by" to be Slot. Sort by Room.
   * Make "Labels" a visible field; select "Room" and "Labels"
+* Create a "Flat list" view
+  * Adjust column headings to show Title, Room, Slot, Labels
 * Be sure to Save views  
