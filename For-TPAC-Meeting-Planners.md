@@ -157,4 +157,13 @@ Due to GitHub:
 
 ## Labels
 
-* Create labels in the repo (not the Project)
+Create labels in the repo (not the Project)
+
+* Session. This is used to distinguish session proposals from any other issues people may raise in this repo. The Session label is added via the template.
+* For tracks. Create a series of labels with this syntax: "track: <name>". 
+* For data validation. Create a series of labels with this syntax: "error: <format>". This allows jobs to validate the data and to label fields that need attention.
+* For preference validation. Create a series of labels with this syntax: "warning: <format>". This allows jobs to determine whether there are preferences (e.g., session slot preference) that are not respected in the data.
+* Set label colors:
+  * Tracks: Blue
+  * Errors: Red
+  * Warnings: Yellow
