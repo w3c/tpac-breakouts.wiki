@@ -121,7 +121,7 @@ Thank you!
 
 # Setting up the Breakouts Repo 
 
-Based on our experience with TPAC 2023 breakouts.
+Based on our experience with [TPAC 2023 breakouts](https://github.com/w3c/tpac2023-breakouts/).
 
 * Name: w3c/tpacYYYY-breakouts
 * We started in Private mode to experiment
