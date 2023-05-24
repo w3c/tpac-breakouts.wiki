@@ -30,6 +30,10 @@ The template will guide Chairs to provide the following information:
 * Whether there will be any remote presenters.
 * Whether the session is open to public participation.
 
+## How to Retract a Session
+
+If, at any time prior to the day of breakouts, the Chairs wish to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
+
 # Preparation for the session
 ## Training
 * [Inclusive Facilitation Training](https://www.w3.org/2021/10/TPAC/demos/inclusive-facilitation.html)
