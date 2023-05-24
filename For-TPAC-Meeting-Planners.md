@@ -121,7 +121,12 @@ Thank you!
 
 # Setting up the Breakouts Repo 
 
-The following is based on our experience with TPAC 2023 breakouts
+Based on our experience with TPAC 2023 breakouts.
 
 * Name: w3c/tpacYYYY-breakouts
 * We started in Private mode to experiment
+* We created a Project (global to W3C namespace), named "TPAC YYYY breakout sessions"
+* Status field settings
+  * Delete the default status views (todo, in progress, done)
+  * Create two new fields: room (type: single select), slot (type: single select)
+
