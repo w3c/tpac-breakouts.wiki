@@ -118,3 +118,10 @@ To that end:
 * If interest parties would like to follow up after your discussion, where should we direct them? You can update your session description with information in the field labeled "For follow-up:"
 
 Thank you!
+
+# Setting up the Breakouts Repo 
+
+The following is based on our experience with TPAC 2023 breakouts
+
+* Name: w3c/tpacYYYY-breakouts
+* We started in Private mode to experiment
