@@ -147,3 +147,10 @@ Based on our experience with [TPAC 2023 breakouts](https://github.com/w3c/tpac20
 * Create a "Flat list" view
   * Adjust column headings to show Title, Room, Slot, Labels
 * Be sure to Save views  
+
+# Using views to organize sessions
+
+Due to GitHub:
+
+* In the Room view, you can move sessions from room to room, but you cannot reorder the slot times.
+* In the Slot view, you can move sessions from slot to slot, but you cannot change the room.
