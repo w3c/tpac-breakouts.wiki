@@ -125,6 +125,9 @@ Based on our experience with TPAC 2023 breakouts.
 
 * Name: w3c/tpacYYYY-breakouts
 * We started in Private mode to experiment
+
+## Project
+
 * We created a Project (global to W3C namespace), named "TPAC YYYY breakout sessions"
 * Status field settings
   * Delete the default status views (todo, in progress, done)
@@ -132,4 +135,13 @@ Based on our experience with TPAC 2023 breakouts.
   * Populate the field options with values (room names, time slots).
   * After saving an option, edit it to change label color. In the description of rooms, use the
     description field to provide the capacity (e.g., "Capacity: 30").
-  
+## Views
+
+* Rename the default view "By view". 
+  * Under "Board" set "Column by" to be Room. Sort by slot.
+  * Make "Labels" a visible field; unselect "Room"
+* Create a second view "By slot"
+  * Under "Board" set "Column by" to be Slot. Sort by Room.
+  * Make "Labels" a visible field; select "Room" and "Labels"
+ 
+
