@@ -135,6 +135,7 @@ Based on our experience with TPAC 2023 breakouts.
   * Populate the field options with values (room names, time slots).
   * After saving an option, edit it to change label color. In the description of rooms, use the
     description field to provide the capacity (e.g., "Capacity: 30").
+
 ## Views
 
 * Rename the default view "By view". 
@@ -143,5 +144,4 @@ Based on our experience with TPAC 2023 breakouts.
 * Create a second view "By slot"
   * Under "Board" set "Column by" to be Slot. Sort by Room.
   * Make "Labels" a visible field; select "Room" and "Labels"
- 
-
+* Be sure to Save views  
