@@ -167,3 +167,5 @@ Create labels in the repo (not the Project)
   * Tracks: Blue
   * Errors: Red
   * Warnings: Yellow
+
+## Issue template
