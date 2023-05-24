@@ -129,5 +129,7 @@ Based on our experience with TPAC 2023 breakouts.
 * Status field settings
   * Delete the default status views (todo, in progress, done)
   * Create two new fields: room (type: single select), slot (type: single select)
-  * Populate the fields with values (room names, time slots)
-
+  * Populate the field options with values (room names, time slots).
+  * After saving an option, edit it to change label color. In the description of rooms, use the
+    description field to provide the capacity (e.g., "Capacity: 30").
+  
