@@ -33,7 +33,9 @@ The template will guide Chairs to provide the following information:
 ## How to Update a Session
 
 * A template form is available at issue creation time.
-* For subsequent updates, we recommend comments on the issue (to help preserve the data structures created by the templates).
+* For subsequent updates, please use comments on the issue. For example:
+   * To give more information about the session
+   * To add a link for the agenda
 
 ## How to Retract a Session
 
@@ -78,7 +80,12 @@ If, at any time prior to the day of breakouts, the Chairs wish to retract their 
 
 # After the session
 
-* See [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
+* Please use issue comments for links to materials and information, such as:
+   * Minutes
+   * Slides
+   * Where conversation about the topic will continue
+
+Please also see [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
 
 # FAQ
 
