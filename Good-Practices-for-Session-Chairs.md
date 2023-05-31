@@ -40,6 +40,11 @@ A template form is available at issue creation time. For subsequent updates, ple
 
 If, at any time prior to the day of breakouts, the Chairs wish to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
 
+# How the Session Information is Used
+
+* We use the information available in each session description to generate entries in a TPAC calendar. 
+* In addition, the information will be used to generate a grid view of the sessions.
+
 # Preparation for the session
 ## Training
 * [Inclusive Facilitation Training](https://www.w3.org/2021/10/TPAC/demos/inclusive-facilitation.html)
