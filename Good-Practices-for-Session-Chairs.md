@@ -30,6 +30,11 @@ The template will guide Chairs to provide the following information:
 * Whether there will be any remote presenters.
 * Whether the session is open to public participation.
 
+## How to Update a Session
+
+* A template form is available at issue creation time.
+* For subsequent updates, we recommend comments on the issue (to help preserve the data structures created by the templates).
+
 ## How to Retract a Session
 
 If, at any time prior to the day of breakouts, the Chairs wish to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
