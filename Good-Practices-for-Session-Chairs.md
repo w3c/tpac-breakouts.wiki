@@ -32,10 +32,9 @@ The template will guide Chairs to provide the following information:
 
 ## How to Update a Session
 
-* A template form is available at issue creation time.
-* For subsequent updates, please use comments on the issue. For example:
+A template form is available at issue creation time. For subsequent updates, please use comments on the issue. For example:
    * To give more information about the session
-   * To add a link for the agenda
+   * To add a link to the agenda
 
 ## How to Retract a Session
 
@@ -80,7 +79,7 @@ If, at any time prior to the day of breakouts, the Chairs wish to retract their 
 
 # After the session
 
-* Please use issue comments for links to materials and information, such as:
+Please use issue comments for links to materials and information, such as:
    * Minutes
    * Slides
    * Where conversation about the topic will continue
