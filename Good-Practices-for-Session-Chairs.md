@@ -84,6 +84,8 @@ Please use issue comments for links to materials and information, such as:
    * Slides
    * Where conversation about the topic will continue
 
+@@TODO: structure this information and provide documentation or an example for how to edit.
+
 Please also see [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
 
 # FAQ
