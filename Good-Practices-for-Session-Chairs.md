@@ -64,6 +64,9 @@ If, at any time prior to the day of breakouts, the Chairs wish to retract their 
 
 # Running the session
 ## At the beginning of the session
+* Remind people of participation policies:
+   * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
+   * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * Give context
    * What is the nature of your session (presentation or discussion or other)?
    * What are your goals?
