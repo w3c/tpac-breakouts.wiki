@@ -129,6 +129,7 @@ Based on our experience with [TPAC 2023 breakouts](https://github.com/w3c/tpac20
 ## Project
 
 * We created a Project (global to W3C namespace), named "TPAC YYYY breakout sessions"
+* Use the short description for important metadata about the meeting (for integration with the W3C calendar). Example metadata described in the code: meeting identifier (get this from Systems Team for a given meeting), date of the breakout sessions, timezone. See code for the up-to-date list of metadata.
 * Status field settings
   * Delete the default status views (todo, in progress, done)
   * Create two new fields: room (type: single select), slot (type: single select)
