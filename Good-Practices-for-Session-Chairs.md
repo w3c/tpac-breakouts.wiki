@@ -48,6 +48,7 @@ If, at any time prior to the day of breakouts, the Chairs wish to retract their 
 
 # Preparation for the session
 ## Training
+* Familiarize yourself with [participation policies](https://github.com/w3c/tpac-breakouts/wiki/Policies#participation).
 * [Inclusive Facilitation Training](https://www.w3.org/2021/10/TPAC/demos/inclusive-facilitation.html)
 * To encourage international participation / managing language barriers, please prepare to:
    * Summarize from time to time, check for understanding, clarify when necessary.
