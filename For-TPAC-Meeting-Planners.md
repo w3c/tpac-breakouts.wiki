@@ -15,7 +15,7 @@
   * Help those running sessions (IRC or other, minutes)
   * Strategy Team (or CG) should be aware of breakouts and attend critical ones.
 * After TPAC:
-  * Communicate (feedback, gather minutes, gather "next steps" links)
+  * Communicate (feedback, gather minutes, "next steps" as GitHub discussion)
   * Strategy Team (or CG) should review breakouts
 * Throughout:
   * Collaborate with meeting planners (space, communications)
