@@ -62,11 +62,6 @@ Please:
 
 If, at any time prior to the day of breakouts, the Chair wishes to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
 
-# How the Session Information is Used
-
-* We use the information available in each session description to generate entries in a TPAC calendar. 
-* In addition, the information will be used to generate a grid view of the sessions.
-
 # Preparation for the session
 ## Training
 * Familiarize yourself with [participation policies](https://github.com/w3c/tpac-breakouts/wiki/Policies#participation).
