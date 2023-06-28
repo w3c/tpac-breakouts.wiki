@@ -92,8 +92,6 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 ## At the end of the session
-* End 5 minutes before the following session.
-   * that allows for travel time to the next session.
 * Discuss a summary before the discussion ends
    * Create public minutes (e.g., in IRC "rrsagent, make logs public" and at the end of the session "rssagent, make minutes"); or you can add a summary directly as part of your session proposal. 
       * Notes: your minutes will be linked roughly every hour in the breakout session grid.
