@@ -71,13 +71,12 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * Takes notes in real time (e.g., on IRC) or use transcriptions (e.g., in Zoom)
    * Speak slowly and clearly, avoid idioms and jargon
    * Invite people to participate
-* For scribes:
+* <a id="scribe">For scribes</a>:
    * [How to scribe at TPAC](https://bocoup.com/blog/how-to-scribe-at-tpac)
    * [Using IRC at W3C](https://www.w3.org/Project/IRC/)
 
 ## Remote Participation
 * Do not share Zoom links publicly to avoid disruptions.
-
 
 # Running the session
 ## At the beginning of the session
@@ -90,7 +89,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * What minimal background must people know in order to follow the discussion?
 * Find a scribe (not required to be W3C staff)
    * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
-   * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [RRSAgent instructions](http://www.w3.org/2002/03/RRSAgent) for more.
+   * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [#scribes](information for scribes).
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 ## At the end of the session
 * End 5 minutes before the following session.
