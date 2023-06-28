@@ -71,7 +71,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * Takes notes in real time (e.g., on IRC) or use transcriptions (e.g., in Zoom)
    * Speak slowly and clearly, avoid idioms and jargon
    * Invite people to participate
-* <a id="scribe">For scribes</a>:
+* <a id="scribes">For scribes</a>:
    * [How to scribe at TPAC](https://bocoup.com/blog/how-to-scribe-at-tpac)
    * [Using IRC at W3C](https://www.w3.org/Project/IRC/)
 
