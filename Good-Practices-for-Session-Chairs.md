@@ -73,7 +73,7 @@ If, at any time prior to the day of breakouts, the Chairs wish to retract their 
    * What are your goals?
    * What minimal background must people know in order to follow the discussion?
 * Find a scribe (not required to be W3C staff)
-   * The scribe should (but is not required to) take minutes in IRC channel named in your session description.
+   * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
    * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [RRSAgent instructions](http://www.w3.org/2002/03/RRSAgent) for more.
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 ## At the end of the session
