@@ -17,6 +17,8 @@ The meeting planners anticipate using the data provided to generate additional v
 
 See [issue 4](https://github.com/w3c/tpac-breakouts/issues/17) regarding how to communicate Zoom info.
 
+**Note**: Do not close your session issue, otherwise it will disappear from the list of breakouts!
+
 ## <a id="session-info">Session Information</a>
 
 The template will guide Chairs to provide the following information:
