@@ -43,7 +43,10 @@ avoid editing the markdown directly except to add links. For example:
    * To give more information about the session
    * To add a link to the agenda
 
-Please **do not** add Zoom information to your session description. Zoom information for breakout rooms will be managed separately by the meeting planners.
+Please:
+
+* Do not break the formatting of the issue established by the template.
+* Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the meeting planners and will be available via the TPAC breakout calendar.
 
 ## How to Retract a Session
 
