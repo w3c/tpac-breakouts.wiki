@@ -48,7 +48,7 @@ Please:
 * Do not break the formatting of the issue established by the template.
 * Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the meeting planners and will be available via the TPAC breakout calendar.
 
-## How to Retract a Session
+## How to Withdraw a Session
 
 If, at any time prior to the day of breakouts, the Chair wishes to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
 
