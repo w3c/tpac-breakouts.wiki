@@ -21,14 +21,20 @@ The meeting planners anticipate using the data provided to generate additional v
 
 The template will guide Chairs to provide the following information:
 
-* Chairs. The person proposing the session is assumed to be a Chair. For any other chairs, provide their GitHub identities.
-* Title
-* Description. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a TPAC breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
-* Goal for the session.
-* Preference for 60- or 30-minute slot
-* Preference for room size
-* Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
-* Whether the session is open to public participation (the default expectation).
+* Session details
+  * Title
+  * Description. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a TPAC breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
+  * Goal for the session.
+  * Chairs. The person proposing the session is assumed to be a Chair. For any other chairs, provide their GitHub identities.
+  * IRC channel
+  * Whether the session is open to public participation (the default expectation).
+* Session preferences
+  * 60- or 30-minute slot
+  * Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
+  * Estimated number of attendees
+* Meeting materials
+  * Links for agenda, slides, etc.
+  * Link to minutes
 
 ## How to Update a Session
 
