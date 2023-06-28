@@ -21,7 +21,7 @@ The meeting planners anticipate using the data provided to generate additional v
 
 The template will guide Chairs to provide the following information:
 
-* Chairs (using their GitHub identities)
+* Chairs. The person proposing the session is assumed to be a Chair. For any other chairs, provide their GitHub identities.
 * Title
 * Description. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a TPAC breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
 * Goal for the session.
