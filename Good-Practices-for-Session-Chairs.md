@@ -93,11 +93,10 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 ## At the end of the session
 * Discuss a summary before the discussion ends
-   * What to cover:
-      * Main points of discussion, consensus, or disagreement?
-      * What are the next steps (possibly none)?
-      * Who is responsible for carrying them out? (Could be a person from the session, or a group where work is ongoing, a new community group, the staff, etc.)
-* Save the minutes ("rrsagent, make minutes"). The minutes will be public by default.
+   * Main points of discussion, consensus, or disagreement?
+   * What are the next steps (possibly none)?
+   * Who is responsible for carrying them out? (Could be a person from the session, or a group where work is ongoing, a new community group, the staff, etc.)
+* Save the minutes ("rrsagent, make minutes"). If your session is public, the minutes will be public. If your session is not public, the minutes will be W3C Member-only.
 
 # After the session
 
