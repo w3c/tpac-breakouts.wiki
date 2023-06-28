@@ -4,7 +4,7 @@
 
 # Participation
 
-Each TPAC has a page devoted to breakout session participation policies; please consult that page first.
+Each TPAC Web site has pages devoted to breakout session participation policies; please consult that page first.
 
 Note also:
 
@@ -15,7 +15,7 @@ Note also:
 ## W3C participation policies ##
 * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
 * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* [Health rules](https://github.com/w3c/TPAC2022-Health-rules)
+* See also the health rules specific to that year's TPAC.
 
 # Scheduling and Room Assignments
 ## Scheduling order of preference
