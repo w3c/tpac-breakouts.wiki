@@ -15,7 +15,7 @@ The meeting planners anticipate using the data provided to generate additional v
 * A W3C calendar of TPAC breakouts
 * A grid view (likely integrated into the TPAC Web site).
 
-**Note**: Do not close your session issue, otherwise it will disappear from the list of breakouts!
+**FAQ**: When should I close my session issue? The answer is "never" unless you wish to withdraw your session proposal.
 
 ## <a id="session-info">Session Information</a>
 
@@ -25,10 +25,9 @@ The template will guide Chairs to provide the following information:
 * Title
 * Description, including the goals for the session. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a TPAC breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
 * Preference for 60- or 30-minute slot
-* Preference for small, medium, or large room
+* Preference for room size
 * Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
-* Whether there will be any remote presenters.
-* Whether the session is open to public participation.
+* Whether the session is open to public participation (the default expectation).
 
 ## How to Update a Session
 
@@ -36,6 +35,8 @@ A template form is available at issue creation time. For subsequent updates, ple
 avoid editing the markdown directly except to add links. For example:
    * To give more information about the session
    * To add a link to the agenda
+
+Please **do not** add Zoom information to your session description. Zoom information for breakout rooms will be managed separately by the meeting planners.
 
 ## How to Retract a Session
 
