@@ -15,8 +15,6 @@ The meeting planners anticipate using the data provided to generate additional v
 * A W3C calendar of TPAC breakouts
 * A grid view (likely integrated into the TPAC Web site).
 
-**FAQ**: When should I close my session issue? The answer is "never" unless you wish to withdraw your session proposal.
-
 ## <a id="session-info">Session Information</a>
 
 The template will guide Chairs to provide the following information:
@@ -106,6 +104,10 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 Please also see [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
 
 # FAQ
+
+## When should I close my session issue? 
+
+Never, unless you wish to withdraw your session proposal.
 
 ## Why does each TPAC have its own GitHub repo?
 
