@@ -4,11 +4,11 @@
 
 # Participation
 
-For TPAC 2023, see [breakout session participation](https://www.w3.org/2023/09/TPAC/participation.html#breakout) including information about remote participation.
+Each TPAC has a page devoted to breakout session participation policies; please consult that page first.
 
 Note also:
 
-* Unless explicitly requested by the session chair, sessions are not open to non-TPAC participants.
+* By default, sessions are open to non-TPAC participants.
 * It is preferable but not required that the session chair participate in person (when a session is hybrid).
 * There is no requirement that W3C staff participate in a breakout session.
 
