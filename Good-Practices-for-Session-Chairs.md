@@ -98,7 +98,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 
 # After the session
 
-* The meeting planners will add a link to IRC minutes after the session (unless you beat us to it). If you did not in reality use IRC for minutes, please replace that link with a link to the real minutes.
+* The meeting planners will add a link to IRC minutes after the session (unless you beat us to it). If you did not in reality use IRC for minutes, please replace the link we provide with the correct link.
 * Use issue comments to provide a meeting summary and next steps (e.g., where discussion continues)
 
 Please also see [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
