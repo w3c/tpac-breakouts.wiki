@@ -44,7 +44,7 @@ The meeting planners use these GitHub labels as follows:
 
 * The "Session" label simply means this is a TPAC breakout session (as opposed to a real "issue").
 * We use labels to assign sessions to one or more tracks (established by the meeting planners).
-* We have tools to validate session data and scheduling information. These tools generate errors and warnings that are reflected in labels.
+* We have tools to validate session data and detect scheduling conflicts. These tools generate errors and warnings that are reflected in labels.
 
 ## How to Update a Session
 
