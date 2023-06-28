@@ -37,5 +37,5 @@ TPAC breakout organizers observe this order of preference when scheduling:
 # Session deliverables
 
 * Each session chair is responsible for ensuring that session highlights (at least) are captured in (at least) text.
-* Each session chair is responsible for providing a link to the meeting record via the session description.
+* Each session chair is responsible for ensuring there is a link to the meeting record via the session description.
 * When a meeting record is not available on w3.org, W3C may create a copy on w3.org for persistence.
