@@ -32,7 +32,7 @@ The template will guide Chairs to provide the following information:
   * 60- or 30-minute slot
   * Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
   * Estimated number of attendees
-* Meeting materials
+* Meeting materials 
   * Links for agenda, slides, etc.
   * Link to minutes
 
@@ -47,7 +47,7 @@ Please **do not** add Zoom information to your session description. Zoom informa
 
 ## How to Retract a Session
 
-If, at any time prior to the day of breakouts, the Chairs wish to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
+If, at any time prior to the day of breakouts, the Chair wishes to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
 
 # How the Session Information is Used
 
