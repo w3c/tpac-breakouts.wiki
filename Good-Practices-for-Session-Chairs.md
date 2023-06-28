@@ -36,6 +36,16 @@ The template will guide Chairs to provide the following information:
   * Links for agenda, slides, etc.
   * Link to minutes
 
+### How we use GitHub labels
+
+The meeting planners use GitHub labels as follows:
+
+* The "Session" label simply means this is a TPAC breakout session (as opposed to a real "issue").
+* We use labels to assign sessions to one or more tracks (established by the meeting planners).
+* We have tools to validate session data and scheduling information. These tools generate errors and warnings that are reflected in labels.
+
+These labels are only editable and settable by the meeting planners.
+
 ## How to Update a Session
 
 A template form is available at issue creation time. For subsequent updates, please use comments on the issue and
