@@ -15,8 +15,6 @@ The meeting planners anticipate using the data provided to generate additional v
 * A W3C calendar of TPAC breakouts
 * A grid view (likely integrated into the TPAC Web site).
 
-See [issue 4](https://github.com/w3c/tpac-breakouts/issues/17) regarding how to communicate Zoom info.
-
 **Note**: Do not close your session issue, otherwise it will disappear from the list of breakouts!
 
 ## <a id="session-info">Session Information</a>
