@@ -1,13 +1,13 @@
 # Topics
 
 * Before TPAC
-  * Define Policies (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy)
-  * Reach out to last year's session planners to gather any additional feedback.
+  * Define/Refine [policies](Policies) (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy)
+  * Reach out to last year's breakout session planners to gather any additional feedback.
+  * Work with the systems team to create a breakout sessions in W3C Calendar for this year's TPAC (should appear under `https://www.w3.org/calendar/tpacYYYY/breakout-sessions/` with `YYYY` the current year)
+  * [Create the GitHub repo and project](#setting-up-the-breakouts-repo-and-project) for this year's TPAC.
   * Gather sessions
   * Train session organizers (chairing, tools, accessibility)
   * Strategy Team (or CG) should work so that hot topics are surfaced at TPAC.
-  * Create the GitHub repo for this year's TPAC.
-  * Create the W3C Calendar for this year's TPAC.
 * Close to TPAC:
   * Schedule sessions (rooms and sizes, slot lengths, tagging for themes, timing constraints, avoiding conflicts, mergers, ...)
 * During TPAC:
@@ -23,38 +23,50 @@
 
 # Calendar and Communications
 
-* For sample calendar, see [TPAC 2023 calendar](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#calendar)
+* For sample calendar, see [TPAC 2023 meeting planners calendar](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#calendar)
 * For sample communications, see [TPAC 2023 communications](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#communications)
 
-# Setting up the Breakouts Repo 
+
+# Setting up the Breakouts Repo and Project
 
 Based on our experience with [TPAC 2023 breakouts](https://github.com/w3c/tpac2023-breakouts/).
 
-* Name: w3c/tpacYYYY-breakouts
-* We started in Private mode to experiment
+The general idea is to create a dedicated GitHub repository and a project for this year's TPAC. The GitHub repository serves multiple purposes:
 
-## Project
+1. Gather breakout session proposals and encourage discussions on them. This is for everyone.
+2. Validate breakout session proposals (topics, description format, constraints, preferences). This is for meeting planners.
+3. Host automated and semi-automated jobs to validate session proposals, suggest a grid, fill out the breakout sessions W3C calendar, setup IRC bots, etc. This is also for meeting planners.
 
-* We created a Project (global to W3C namespace), named "TPAC YYYY breakout sessions"
-* Use the short description for important metadata about the meeting (for integration with the W3C calendar). Example metadata described in the code: meeting identifier (get this from Systems Team for a given meeting), date of the breakout sessions, timezone. See code for the up-to-date list of metadata.
-* Status field settings
-  * Delete the default status views (todo, in progress, done)
-  * Create two new fields: room (type: single select), slot (type: single select)
-  * Populate the field options with values (room names, time slots).
-  * After saving an option, edit it to change label color. In the description of rooms, use the
-    description field to provide the capacity (e.g., "Capacity: 30").
+Through the project, meeting planners can assign breakout rooms and slots to session proposals, and visualize the resulting grid.
 
-## Views
+Follow these steps to set things up.
 
-* Rename the default view "By view". 
-  * Under "Board" set "Column by" to be Room. Sort by slot.
-  * Make "Labels" a visible field; unselect "Room"
-* Create a "By slot" view
-  * Under "Board" set "Column by" to be Slot. Sort by Room.
-  * Make "Labels" a visible field; select "Room" and "Labels"
-* Create a "Flat list" view
-  * Adjust column headings to show Title, Room, Slot, Labels
-* Be sure to Save views  
+## Create the breakouts repo
+
+Naming suggestion: `w3c/tpacYYYY-breakouts` with `YYYY` the current year.
+
+## Create the project
+
+* Create the project
+  * Go to the [list of W3C projects](https://github.com/orgs/w3c/projects/)
+  * Click on the "New project" button
+  * Set `TPAC YYYY breakout sessions` as project name with `YYYY` the current year. Type of project does not matter much. "Table" project is fine.
+* Adjust project settings
+  * Go to the project's settings through the hamburger menu icon on the right.
+  * Edit the project's short description. It must contain: `meeting: TPAC YYYY, date: YYYY-MM-DD, timezone: [timezone]`, with `YYYY` the current year, `YYYY-MM-DD` the date when breakout sessions will take place and `[timezone]` TPAC's timezone, e.g., `Europe/Madrid`. This information is used by tools to manage the W3C calendar.
+  * Make the project public through the "Danger zone".
+  * Add a new `Room` field through the "+ New field" button, field type "Single select". List TPAC breakout room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
+  * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms, slots must be known before attempting to create a grid.
+* Create views:
+  * Rename the default view `By view`
+    * Under "Board" set "Column by" to be `Room`. Sort by `Slot`
+    * Make `Labels` a visible field; unselect `Room`
+  * Create a `By slot` view
+    * Under "Board" set "Column by" to be `Slot`. Sort by `Room`
+    * Make `Labels` a visible field; select `Room` and `Labels`
+  * Create a `Flat list` view
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`
+  * Be sure to Save views
 
 ### Using views to organize sessions
 
@@ -63,15 +75,55 @@ Due to GitHub:
 * In the Room view, you can move sessions from room to room, but you cannot reorder the slot times.
 * In the Slot view, you can move sessions from slot to slot, but you cannot change the room.
 
-## Labels
+### Other notes on the project
 
-Create labels in the repo (not the Project)
+* While the project will de facto be tied to the repository, projects are at the organizational level on GitHub.
+* The project's `Status` field serves no purpose but it cannot be removed (you may still remove the options it contains)
 
-* Session. This is used to distinguish session proposals from any other issues people may raise in this repo. The Session label is added via the template.
-* For tracks. Create a series of labels with this syntax: "track: <name>". 
-* For data validation. Create a series of labels with this syntax: "error: <format>". This allows jobs to validate the data and to label fields that need attention.
-* For preference validation. Create a series of labels with this syntax: "warning: <format>". This allows jobs to determine whether there are preferences (e.g., session slot preference) that are not respected in the data.
-* Set label colors:
-  * Tracks: Blue
-  * Errors: Red
-  * Warnings: Yellow
+## Copy the code to the repo
+
+Latest version of the code should be in past year's repository. Get it from there. You should typically end up with the following structure:
+
+* `.github`
+  * `ISSUE_TEMPLATE`
+    * `session.yml`
+  * `workflows`
+    * a bunch of `.yml` files
+* `tools`
+  * `lib`
+    * a bunch of `.mjs` files
+  * a bunch of `.mjs` files
+* `.gitignore`
+* `README.md`
+* `package-lock.json`
+* `package.json`
+
+Adjust the contents of the README to this year's TPAC.
+
+## Setup action secrets and variables
+
+* Go to the repo "Settings"
+* Under "Secrets and Variables", click on "Actions"
+* Select the "Secrets" tab:
+  * Create a new repository secret named `GRAPHQL_TOKEN`, set to a valid [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `project` scope and `public_repo` scope. This secret is used to retrieve information from GitHub and update it on GitHub
+  * Create a new repository secret named `W3C_API_KEY`, set to a valid [W3C API token](https://www.w3.org/users/myprofile/apikeys). The API key is used to retrieve information about session chairs from the W3C API.
+  * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository secret named `W3C_PASSWORD`, set to the W3C team password of the person, identified by the `W3C_LOGIN` variable defined below, on behalf of which the calendar entries will be edited.
+* Select the "Variables" tab:
+  * Create a new repository variable named `PROJECT_NUMBER`, set to the number of the project you created. That number appears in the URL of the project's pages, e.g., `https://github.com/orgs/w3c/projects/xx`
+  * Create a new repository variable named `CHAIR_W3CID`, initially set to `{}`. That variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity.
+  * Create a new repository variable named `ROOM_ZOOM`, initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
+  * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN`, set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
+
+## Initialize labels
+
+* Go the repo's "Actions" tab
+* Select the "Initialize labels" job
+* Run the job through the "Run workflow" menu to setup the list of labels in the repo used to report potential issues with session proposals.
+
+For info, labels are defined in the `tools/manage-repo-label.mjs` file. They are of different kinds depending on their prefix:
+
+* `error: <name>`: something is wrong with the proposal. This needs fixing.
+* `warning: <name>`: nothing blocking but some preference could not be fulfilled or some secondary piece of info is missing.
+* `check: <name>`: meeting planners should check the relevant part of the session proposal and either act on it or remove the label if that part looks fine.
+* `track: <name>`: to identify sessions that belong to a given track.
+* `session`: this is used to distinguish session proposals from any other issues people may raise in this repo. The `session` label is added via the template.
