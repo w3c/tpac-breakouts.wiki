@@ -109,21 +109,22 @@ Adjust the contents of the README to this year's TPAC.
   * Create a new repository secret named `W3C_API_KEY`, set to a valid [W3C API token](https://www.w3.org/users/myprofile/apikeys). The API key is used to retrieve information about session chairs from the W3C API.
   * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository secret named `W3C_PASSWORD`, set to the W3C team password of the person, identified by the `W3C_LOGIN` variable defined below, on behalf of which the calendar entries will be edited.
 * Select the "Variables" tab:
-  * Create a new repository variable named `PROJECT_NUMBER`, set to the number of the project you created. That number appears in the URL of the project's pages, e.g., `https://github.com/orgs/w3c/projects/xx`
-  * Create a new repository variable named `CHAIR_W3CID`, initially set to `{}`. That variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity.
-  * Create a new repository variable named `ROOM_ZOOM`, initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
-  * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN`, set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
+  * Create a new repository variable named `PROJECT_NUMBER` set to the number of the project you created. That number appears in the URL of the project's pages, e.g., `https://github.com/orgs/w3c/projects/xx`
+  * (Optional) Create a new repository variable named `PROJECT_OWNER` set to the name of the repository owner. Default value if this variable is not defined is `w3c` which should be what you need.
+  * Create a new repository variable named `CHAIR_W3CID` initially set to `{}`. That variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity.
+  * Create a new repository variable named `ROOM_ZOOM` initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
+  * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
 
 ## Initialize labels
 
 * Go the repo's "Actions" tab
 * Select the "Initialize labels" job
-* Run the job through the "Run workflow" menu to setup the list of labels in the repo used to report potential issues with session proposals.
+* Run the job (on the `main` branch) through the "Run workflow" menu to setup the list of labels in the repo used to report potential issues with session proposals.
 
 For info, labels are defined in the `tools/manage-repo-label.mjs` file. They are of different kinds depending on their prefix:
 
 * `error: <name>`: something is wrong with the proposal. This needs fixing.
-* `warning: <name>`: nothing blocking but some preference could not be fulfilled or some secondary piece of info is missing.
+* `warning: <name>`: nothing blocking but some requested preference could not be fulfilled or some secondary piece of info is missing.
 * `check: <name>`: meeting planners should check the relevant part of the session proposal and either act on it or remove the label if that part looks fine.
 * `track: <name>`: to identify sessions that belong to a given track.
 * `session`: this is used to distinguish session proposals from any other issues people may raise in this repo. The `session` label is added via the template.
