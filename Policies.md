@@ -1,5 +1,5 @@
 # Who can propose a session
-* TPAC registrants
+* TPAC registrants. It is ok for people who plan to register (but have not yet done so) to propose a session.
 
 # Session scope
 * Sessions are intended to be for community discussion of topics, whether existing or new.
