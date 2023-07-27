@@ -1,5 +1,8 @@
 # Who can propose a session
-* TPAC registrants. It is ok for people who plan to register (but have not yet done so) to propose a session.
+
+TPAC registrants can propose breakout sessions. It is ok for people who plan to register (but have not yet done so) to propose a session.
+
+Sessions do not require formal approval; W3C meeting planners do our best to schedule all proposed sessions. See more below on [scheduling and room assignments](scheduling-and-room-assignments).
 
 # Session scope
 * Sessions are intended to be for community discussion of topics, whether existing or new.
