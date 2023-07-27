@@ -45,6 +45,8 @@ Follow these steps to set things up.
 
 Naming suggestion: `w3c/tpacYYYY-breakouts` with `YYYY` the current year.
 
+Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the repository.
+
 ## Create the project
 
 * Create the project
@@ -55,6 +57,7 @@ Naming suggestion: `w3c/tpacYYYY-breakouts` with `YYYY` the current year.
   * Go to the project's settings through the hamburger menu icon on the right.
   * Edit the project's short description. It must contain: `meeting: TPAC YYYY, date: YYYY-MM-DD, timezone: [timezone]`, with `YYYY` the current year, `YYYY-MM-DD` the date when breakout sessions will take place and `[timezone]` TPAC's timezone, e.g., `Europe/Madrid`. This information is used by tools to manage the W3C calendar.
   * Make the project public through the "Danger zone".
+  * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
   * Add a new `Room` field through the "+ New field" button, field type "Single select". List TPAC breakout room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
   * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms, slots must be known before attempting to create a grid.
 * Create views:
@@ -105,7 +108,7 @@ Adjust the contents of the README to this year's TPAC.
 * Go to the repo "Settings"
 * Under "Secrets and Variables", click on "Actions"
 * Select the "Secrets" tab:
-  * Create a new repository secret named `GRAPHQL_TOKEN`, set to a valid [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `project` scope and `public_repo` scope. This secret is used to retrieve information from GitHub and update it on GitHub
+  * Create a new repository secret named `GRAPHQL_TOKEN`, set to a valid [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `project` scope and `public_repo` scope, created on the [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) account. This secret is used to retrieve information from GitHub and update it on GitHub.
   * Create a new repository secret named `W3C_API_KEY`, set to a valid [W3C API token](https://www.w3.org/users/myprofile/apikeys). The API key is used to retrieve information about session chairs from the W3C API.
   * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository secret named `W3C_PASSWORD`, set to the W3C team password of the person, identified by the `W3C_LOGIN` variable defined below, on behalf of which the calendar entries will be edited.
 * Select the "Variables" tab:
@@ -114,6 +117,8 @@ Adjust the contents of the README to this year's TPAC.
   * Create a new repository variable named `CHAIR_W3CID` initially set to `{}`. That variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity.
   * Create a new repository variable named `ROOM_ZOOM` initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
   * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
+
+**Note:** We recommend attaching the Personal Access Token to [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot), and not to your own GitHub user account, so that it is clear to session proposers that validation operations get done by a bot, and are not the result of some manual processing. To gain access to the [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) account, get in touch with [**@tidoust**](https://github.com/tidoust).
 
 ## Initialize labels
 
