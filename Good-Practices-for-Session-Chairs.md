@@ -107,6 +107,10 @@ Please also see [policies about session deliverables](https://github.com/w3c/tpa
 
 # FAQ
 
+## Issue labels suggest there is a problem. Do I have to take action?
+
+No. These labels are for the meeting planners. They will reach out to you if they have any questions.
+
 ## When should I close my session issue? 
 
 Never, unless you wish to withdraw your session proposal.
