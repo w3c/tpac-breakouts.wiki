@@ -45,3 +45,12 @@ TPAC breakout organizers observe this order of preference when scheduling:
 * Each session chair is responsible for ensuring that session highlights (at least) are captured in (at least) text.
 * Each session chair is responsible for ensuring there are minutes. The meeting planners will work with session chairs to ensure that the session descriptions include a link to the minutes.
 * When a meeting record is not available on w3.org, W3C may create a copy on w3.org for persistence.
+
+# Recording Sessions
+
+Some participants cannot participate in sessions that are recorded, or prefer not to. As a result,
+we have the following policies regarding video or audio recording of sessions:
+
+* Session Chairs may only record presenters, and only with their permission.
+* Session Chairs should not record presenters if there are people who wish to participate (either in person or remotely) but cannot if the session is recorded.
+* Session discussion must not be recorded.
