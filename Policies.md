@@ -55,3 +55,4 @@ we have the following policies regarding video or audio recording of sessions:
 * Session Chairs should not record presenters if there are people at the meeting who wish to participate (either in person or remotely) but cannot if the session is recorded.
 * Session discussion must not be recorded.
 * Video and audio recordings must be accessible. See W3C's [Making Audio and Video Media Accessible ](https://www.w3.org/WAI/media/av/).
+   * Recommendation: Use the Zoom captions feature.
