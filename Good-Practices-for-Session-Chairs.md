@@ -63,6 +63,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 # Preparation for the session
 ## Training
 * Familiarize yourself with [participation policies](https://github.com/w3c/tpac-breakouts/wiki/Policies#participation).
+* If you wish to record the session, review the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
 * [Making Events Accessible](https://www.w3.org/WAI/teach-advocate/accessible-presentations/): Checklist for meetings, conferences, training, and presentations that are remote/virtual, in-person, or hybrid
 * [Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/)
 * [Meeting Facilitation Training](https://www.w3.org/events/happenings/2023/meeting-facilitation-training/)
@@ -84,6 +85,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 * Remind people of participation policies:
    * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
    * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
+* If recording the session, be sure to follow the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
 * Give context
    * What is the nature of your session (presentation or discussion or other)?
    * What are your goals?
