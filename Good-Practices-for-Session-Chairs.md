@@ -86,14 +86,14 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
    * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
 * If recording the session, be sure to follow the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
-* Give context
-   * What is the nature of your session (presentation or discussion or other)?
-   * What are your goals?
-   * What minimal background must people know in order to follow the discussion?
 * Find a scribe (not required to be W3C staff)
    * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
    * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
+* When opening the meeting, provide context:
+   * What is the nature of your session (presentation or discussion or other)?
+   * What are your goals?
+   * What minimal background must people know in order to follow the discussion?
 ## At the end of the session
 * Discuss a summary before the discussion ends
    * Main points of discussion, consensus, or disagreement?
