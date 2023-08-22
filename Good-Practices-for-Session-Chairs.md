@@ -112,7 +112,7 @@ Please also see [policies about session deliverables](https://github.com/w3c/tpa
 
 ## Issue labels suggest there is a problem. Do I have to take action?
 
-No. These labels are for the meeting planners. They will reach out to you if they have any questions.
+No. These labels are for the meeting planners. They will reach out to you if they have any questions. (In the future we may change the implementation of hints for meeting planners to avoid labels that are causing confusion.)
 
 ## When should I close my session issue? 
 
