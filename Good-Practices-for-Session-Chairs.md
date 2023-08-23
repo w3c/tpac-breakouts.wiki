@@ -104,6 +104,10 @@ Please also see [policies about session deliverables](https://github.com/w3c/tpa
 
 # FAQ
 
+## What if there are more proposals than rooms.
+
+We don't think that will happen (because we have lots of rooms). 
+
 ## When should I close my session issue? 
 
 Never, unless you wish to withdraw your session proposal.
