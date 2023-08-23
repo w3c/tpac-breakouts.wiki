@@ -36,13 +36,7 @@ The template will guide Chairs to provide the following information:
 
 ### How we use GitHub labels
 
-Once you create a session description, you may see a number of GitHub labels attached to your issue. These are for use by the meeting planners and are not settable by TPAC participants.
-
-The meeting planners use these GitHub labels as follows:
-
-* The "Session" label simply means this is a TPAC breakout session (as opposed to a real "issue").
-* We use labels to assign sessions to one or more tracks (established by the meeting planners).
-* We have tools to validate session data and detect scheduling conflicts. These tools generate errors and warnings that are reflected in labels.
+Once you create a session description, you will see a "session" label attached to your issue. 
 
 ## How to Update a Session
 
@@ -109,10 +103,6 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 Please also see [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
 
 # FAQ
-
-## Issue labels suggest there is a problem. Do I have to take action?
-
-No. These labels are for the meeting planners. They will reach out to you if they have any questions. (In the future we may change the implementation of hints for meeting planners to avoid labels that are causing confusion.)
 
 ## When should I close my session issue? 
 
