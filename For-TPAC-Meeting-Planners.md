@@ -145,3 +145,32 @@ Adjust the contents of the README to this year's TPAC.
 * Run the job (on the `main` branch) through the "Run workflow" menu to setup the list of labels in the repo used to report potential issues with session proposals.
 
 For info, labels are defined in the `tools/manage-repo-label.mjs` file. The project only needs a `session` label, which is used to distinguish session proposals from any other issues people may raise in the repo. The `session` label is added via the template. You may create labels to manage tracks. These labels must start with `track: `, e.g., `track: media`.
+
+# Session validation
+
+The description of a breakout session needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
+
+Jobs validate sessions and report errors, warnings and things to check. These reports are stored using the "Error", "Warning" and "Check" custom project fields, allowing meeting organizers to track what needs fixing. Possible values are described below.
+
+## Errors
+
+* **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
+* **chairs**: Cannot retrieve the W3C account of a session chair. Adjust the `CHAIR_W3CID` variable accordingly.
+* **conflict**: One of the issues listed as a conflicting session is not a breakout session proposal. Drop it from the list.
+* **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description.
+* **scheduling**: Session scheduled in the same room and at the same time as another session. Pick up another slot or another room.
+
+## Warnings
+
+* **agenda**: No agenda link whereas session is around the corner (or past already). Check with session chairs.
+* **capacity**: Session room is smaller than requested capacity. Pick up another room if possible.
+* **conflict**: Session scheduled at the same time as another session identified as conflicting. Pick up another slot if possible.
+* **duration**: Session scheduled during a 30mn slot but 60mn was preferred. Pick up another slot if possible.
+* **minutes**: No link to the minutes whereas session is past. Check with session chairs.
+* **minutes origin**: Minutes are not stored on `www.w3.org`. Publish minutes on W3C's web site.
+* **track**: Session scheduled at the same time as another session in the same track. Pick up another slot if possible.
+
+## Checks
+
+* **instructions**: Proposal has instructions for meeting planners. Check and remove flag once addressed.
+* **irc channel**: IRC channel name was generated from the title. Check and remove flag once addressed.
