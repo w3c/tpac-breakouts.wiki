@@ -60,16 +60,35 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
   * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
   * Add a new `Room` field through the "+ New field" button, field type "Single select". List TPAC breakout room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
   * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms, slots must be known before attempting to create a grid.
+  * Add a new `Error` field through the "+ New field" button, field type "Text".
+  * Add a new `Warning` field through the "+ New field" button, field type "Text".
+  * Add a new `Check` field through the "+ New field" button, field type "Text".
 * Create views:
   * Rename the default view `By view`
-    * Under "Board" set "Column by" to be `Room`. Sort by `Slot`
+    * Make sure layout is "Board"
+    * Under "Configuration", set "Column by" to be `Room`. Sort by `Slot`
     * Make `Labels` a visible field; unselect `Room`
   * Create a `By slot` view
-    * Under "Board" set "Column by" to be `Slot`. Sort by `Room`
+    * Make sure layout is "Board"
+    * Under "Configuration", set "Column by" to be `Slot`. Sort by `Room`
     * Make `Labels` a visible field; select `Room` and `Labels`
   * Create a `Flat list` view
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`
-  * Be sure to Save views
+    * Make sure layout is "Table"
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
+  * Create an `Errors` view
+    * Make sure layout is "Table"
+    * Under "Configuration", set "Group by" to be "Error"
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
+  * Create a `Warnings` view
+    * Make sure layout is "Table"
+    * Under "Configuration", set "Group by" to be "Warning"
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
+  * Create a `Checks` view
+    * Make sure layout is "Table"
+    * Under "Configuration", set "Group by" to be "Check"
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
+  * Be sure to Save views as you create them
+  * Note that you may use "Duplicate view" to speed up the creation of the last views a bit
 
 ### Using views to organize sessions
 
@@ -125,10 +144,4 @@ Adjust the contents of the README to this year's TPAC.
 * Select the "Initialize labels" job
 * Run the job (on the `main` branch) through the "Run workflow" menu to setup the list of labels in the repo used to report potential issues with session proposals.
 
-For info, labels are defined in the `tools/manage-repo-label.mjs` file. They are of different kinds depending on their prefix:
-
-* `error: <name>`: something is wrong with the proposal. This needs fixing.
-* `warning: <name>`: nothing blocking but some requested preference could not be fulfilled or some secondary piece of info is missing.
-* `check: <name>`: meeting planners should check the relevant part of the session proposal and either act on it or remove the label if that part looks fine.
-* `track: <name>`: to identify sessions that belong to a given track.
-* `session`: this is used to distinguish session proposals from any other issues people may raise in this repo. The `session` label is added via the template.
+For info, labels are defined in the `tools/manage-repo-label.mjs` file. The project only needs a `session` label, which is used to distinguish session proposals from any other issues people may raise in the repo. The `session` label is added via the template. You may create labels to manage tracks. These labels must start with `track: `, e.g., `track: media`.
