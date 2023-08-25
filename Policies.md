@@ -14,7 +14,7 @@ Each TPAC Web site has pages devoted to breakout session participation policies;
 
 Note also:
 
-* By default, sessions are open to non-TPAC participants.
+* By default, sessions are open to non-TPAC registrants (but all participants must have a W3C account).
 * It is preferable but not required that the session chair participate in person (when a session is hybrid).
 * There is no requirement that W3C staff participate in a breakout session.
 
