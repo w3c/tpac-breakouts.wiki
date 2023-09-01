@@ -72,7 +72,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * [Using IRC at W3C](https://www.w3.org/Project/IRC/)
 
 ## Remote Participation
-* Do not share Zoom links publicly to avoid disruptions.
+* Do not share Zoom links publicly on social media to avoid disruptions.
 
 # Running the session
 ## At the beginning of the session
