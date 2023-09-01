@@ -78,8 +78,10 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 ## At the beginning of the session
 * Remind people of participation policies:
    * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
-   * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-* If recording the session, be sure to follow the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
+   * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-
+  guidance)
+   * This year's health policies.
+   * If recording the session, the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
 * Find a scribe (not required to be W3C staff)
    * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
    * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
