@@ -158,6 +158,7 @@ Jobs validate sessions and report errors, warnings and things to check. These re
 * **chairs**: Cannot retrieve the W3C account of a session chair. Adjust the `CHAIR_W3CID` variable accordingly.
 * **conflict**: One of the issues listed as a conflicting session is not a breakout session proposal. Drop it from the list.
 * **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description.
+* **irc**: IRC channel conflicts with another session scheduled in the same time slot. Use different IRC channels.
 * **scheduling**: Session scheduled in the same room and at the same time as another session. Pick up another slot or another room.
 
 ## Warnings
