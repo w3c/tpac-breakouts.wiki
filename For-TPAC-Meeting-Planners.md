@@ -63,6 +63,7 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
   * Add a new `Error` field through the "+ New field" button, field type "Text".
   * Add a new `Warning` field through the "+ New field" button, field type "Text".
   * Add a new `Check` field through the "+ New field" button, field type "Text".
+  * Add a new `Note` field through the "+ New field" button, field type "Text".
 * Create views:
   * Rename the default view `By view`
     * Make sure layout is "Board"
@@ -74,7 +75,7 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
     * Make `Labels` a visible field; select `Room` and `Labels`
   * Create a `Flat list` view
     * Make sure layout is "Table"
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Note`
   * Create an `Errors` view
     * Make sure layout is "Table"
     * Under "Configuration", set "Group by" to be "Error"
@@ -152,6 +153,8 @@ The description of a breakout session needs to follow a specific structure so th
 
 Jobs validate sessions and report errors, warnings and things to check. These reports are stored using the "Error", "Warning" and "Check" custom project fields, allowing meeting organizers to track what needs fixing. Possible values are described below.
 
+You may use the "Note" custom project field to store meeting planner notes on the session.
+
 ## Errors
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
@@ -163,13 +166,14 @@ Jobs validate sessions and report errors, warnings and things to check. These re
 
 ## Warnings
 
-* **agenda**: No agenda link whereas session is around the corner (or past already). Check with session chairs.
 * **capacity**: Session room is smaller than requested capacity. Pick up another room if possible.
 * **conflict**: Session scheduled at the same time as another session identified as conflicting. Pick up another slot if possible.
 * **duration**: Session scheduled during a 30mn slot but 60mn was preferred. Pick up another slot if possible.
 * **minutes**: No link to the minutes whereas session is past. Check with session chairs.
-* **minutes origin**: Minutes are not stored on `www.w3.org`. Publish minutes on W3C's web site.
+* **minutes origin**: Minutes are not stored on `www.w3.org` or `lists.w3.org`. Publish minutes on W3C's web site.
 * **track**: Session scheduled at the same time as another session in the same track. Pick up another slot if possible.
+
+Some warnings cannot be fixed: a session may have no minutes, there may be too many sessions in a track to avoid scheduling conflicts, there may be no room left to meet the requested capacity, etc. To tell the validation logic to stop reporting a warning, add a "-warning:[value]" instruction to the "Note" custom project field. For instance, to drop the "minutes" warning, add "-warning:minutes" to the "Note" field.
 
 ## Checks
 
