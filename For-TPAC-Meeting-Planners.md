@@ -1,10 +1,11 @@
 # Topics
 
-* Before TPAC
+* Early Prep
   * Define/Refine [policies](Policies) (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy)
-  * Reach out to last year's breakout session planners to gather any additional feedback.
+  * Find volunteers to be session buddies for first time chairs (possibly starting from last year's pool of chairs).
   * Work with the systems team to create a breakout sessions in W3C Calendar for this year's TPAC (should appear under `https://www.w3.org/calendar/tpacYYYY/breakout-sessions/` with `YYYY` the current year)
   * [Create the GitHub repo and project](#setting-up-the-breakouts-repo-and-project) for this year's TPAC.
+* Three months before TPAC:
   * Gather sessions
   * Train session organizers (chairing, tools, accessibility)
   * Strategy Team (or CG) should work so that hot topics are surfaced at TPAC.
@@ -15,7 +16,7 @@
   * Help those running sessions (IRC or other, minutes)
   * Strategy Team (or CG) should be aware of breakouts and attend critical ones.
 * After TPAC:
-  * Communicate (feedback, gather minutes, "next steps" as GitHub discussion)
+  * Communicate (get feedback, gather minutes, "next steps" as GitHub discussion)
   * Strategy Team (or CG) should review breakouts
 * Throughout:
   * Collaborate with meeting planners (space, communications)
