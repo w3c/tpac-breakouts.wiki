@@ -66,7 +66,7 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
   * Add a new `Check` field through the "+ New field" button, field type "Text".
   * Add a new `Note` field through the "+ New field" button, field type "Text".
 * Create views:
-  * Rename the default view `By view`
+  * Rename the default view `By room`
     * Make sure layout is "Board"
     * Under "Configuration", set "Column by" to be `Room`. Sort by `Slot`
     * Make `Labels` a visible field; unselect `Room`
