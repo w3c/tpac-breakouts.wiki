@@ -77,6 +77,7 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
   * Create a `Flat list` view
     * Make sure layout is "Table"
     * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Note`
+  * Note that you may use "Duplicate view" to speed up the creation of the last views a bit
   * Create an `Errors` view
     * Make sure layout is "Table"
     * Under "Configuration", set "Group by" to be "Error"
@@ -90,8 +91,7 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
     * Under "Configuration", set "Group by" to be "Check"
     * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
   * Be sure to Save views as you create them
-  * Note that you may use "Duplicate view" to speed up the creation of the last views a bit
-
+ 
 ### Using views to organize sessions
 
 Due to GitHub:
