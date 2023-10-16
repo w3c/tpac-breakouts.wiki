@@ -126,6 +126,7 @@ Adjust the contents of the README to this year's TPAC.
 
 ## Copy wiki pages
 
+@@To complete
 
 ## Setup action secrets and variables
 
