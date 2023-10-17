@@ -126,7 +126,10 @@ Adjust the contents of the README to this year's TPAC.
 
 ## Copy wiki pages
 
-@@To complete
+Given the small number of wiki pages, we just copied last year's pages to this year's wiki. The resources of interest are:
+
+* Breakout time slots
+* Meeting planner resources, including a calendar for breakout-related activities and drafts of communications to the community.
 
 ## Setup action secrets and variables
 
