@@ -150,6 +150,9 @@ These are for François:
 * (Optional) Create a new repository variable named `PROJECT_OWNER` set to the name of the repository owner. Default value if this variable is not defined is `w3c` which should be what you need.
 * Create a new repository variable named `CHAIR_W3CID` initially set to `{}`. That variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity.
 * Create a new repository variable named `ROOM_ZOOM` initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
+
+This is for François:
+
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
 
 ## Initialize labels
