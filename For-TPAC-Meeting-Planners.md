@@ -137,6 +137,8 @@ For both Secrets and Actions:
 
 ### Secrets tab
 
+These are for François:
+
 * Create a new repository secret named `GRAPHQL_TOKEN`, set to a valid [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `project` scope and `public_repo` scope, created on the [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) account. This secret is used to retrieve information from GitHub and update it on GitHub.
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository secret named `W3C_PASSWORD`, set to the W3C team password of the person, identified by the `W3C_LOGIN` variable defined below, on behalf of which the calendar entries will be edited.
 
