@@ -124,6 +124,10 @@ Latest version of the code should be in past year's repository. Get it from ther
 
 Adjust the contents of the README to this year's TPAC.
 
+## Associate project to repo
+
+* Under the Projects tab, associate the repo to the project
+
 ## Copy wiki pages
 
 Given the small number of wiki pages, we just copied last year's pages to this year's wiki. The resources of interest are:
