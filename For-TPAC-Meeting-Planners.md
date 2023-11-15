@@ -120,6 +120,8 @@ Latest version of the code should be in past year's repository. Get it from ther
 
 Adjust the contents of the README to this year's TPAC.
 
+Note: Tools are shared among breakout year repos, and the source is in the tpac-breakouts repository.
+
 ## Associate project to repo
 
 * Under the Projects tab, associate the repo to the project
