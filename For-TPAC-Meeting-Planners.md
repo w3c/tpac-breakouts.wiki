@@ -113,10 +113,6 @@ Latest version of the code should be in past year's repository. Get it from ther
     * `session.yml`
   * `workflows`
     * a bunch of `.yml` files
-* `tools`
-  * `lib`
-    * a bunch of `.mjs` files
-  * a bunch of `.mjs` files
 * `.gitignore`
 * `README.md`
 * `package-lock.json`
