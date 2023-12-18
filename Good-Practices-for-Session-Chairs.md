@@ -43,7 +43,7 @@ Because breakout session tooling relies on issue formatting, we recommend that y
 > [!NOTE] 
 > Please **do not** add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
 
-### Update a Session Description after the Breakout
+### Add Meeting Record Information after the Breakout
 
 After the meeting, the W3C breakout planners will add a "Meeting Record" section to the end of the session description for links to minutes, slides, and any [video recordings](Policies#recording-sessions). The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
 
