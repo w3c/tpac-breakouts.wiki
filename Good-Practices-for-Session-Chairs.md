@@ -2,7 +2,7 @@
 
 Session Chairs propose sessions as issues in a GitHub repo created for the event (e.g., "TPAC 2023" or similar meeting).
 
-To propose a session, create a new issue in that year's GitHub repo, following the session template instructions (see below for expected [session information](#session-info)). You can update your session description at any time, including after the meeting (e.g,. to include links to minutes). Attendees can express support through emojis and use issue comments for discussion of the session.
+To propose a session, create a new issue in that event's GitHub repo, following the session template instructions (see below for expected [session information](#session-info)). You can update your session description at any time, including after the meeting (e.g,. to include links to minutes). Attendees can express support through emojis and use issue comments for discussion of the session.
 
 We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the W3C breakout planners:
 
@@ -27,28 +27,23 @@ The template will guide Chairs to provide the following information:
   * IRC channel
   * Whether the session is open to public participation (the default expectation).
 * Session preferences
-  * 60- or 30-minute slot
   * Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
-  * Estimated number of attendees
-* Meeting materials 
-  * Links for agenda, slides, etc.
-  * Link to minutes
+* Agenda
+  * This section can include agenda content (including links to any slides) or a link to an agenda.
 
 ### How we use GitHub labels
 
 Once you create a session description, you will see a "session" label attached to your issue. 
 
-## How to Update a Session
+## How to Update a Session Description before the Breakout
 
-A template form is available at issue creation time. For subsequent updates, please use comments on the issue and
-avoid editing the markdown directly except to add links. For example:
-   * To give more information about the session
-   * To add a link to the agenda
+Because breakout session tooling relies on issue formatting, and we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If feel it is necessary to edit the issue markdown directly, please only  make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
 
-Please:
+Please **do not** add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
 
-* Do not break the formatting of the issue established by the template.
-* Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
+## How to Update a Session Description after the Breakout
+
+After the meeting, the W3C breakout tooling will add a new section to the session description for links to minutes and any video recordings. The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
 
 ## How to Withdraw a Session
 
@@ -79,7 +74,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 * Remind people of participation policies:
    * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
    * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-   * This year's health policies.
+   * For TPAC, this year's health policies.
    * If recording the session, the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
 * Find a scribe (not required to be W3C staff)
    * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
