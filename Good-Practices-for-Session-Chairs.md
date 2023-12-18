@@ -47,7 +47,7 @@ After the meeting, the W3C breakout planners will add a section to the end of th
 
 ## How to Withdraw a Session
 
-If, at any time prior to the day of breakouts, the Chair wishes to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
+If at any time prior to the day of breakouts the Chair wishes to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
 
 # Preparation for the session
 ## Training
