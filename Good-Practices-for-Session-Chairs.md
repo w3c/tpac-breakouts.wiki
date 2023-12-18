@@ -36,7 +36,7 @@ A template will guide Chairs to provide the following information:
 
 ## How to Update a Session Description before the Breakout
 
-Because breakout session tooling relies on issue formatting, we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If feel it is necessary to edit the issue markdown directly, please only  make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
+Because breakout session tooling relies on issue formatting, we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If you feel it is necessary to edit the issue markdown directly, please only  make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
 
 Please **do not** add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
 
