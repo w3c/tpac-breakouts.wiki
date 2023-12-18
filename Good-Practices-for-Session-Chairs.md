@@ -42,7 +42,7 @@ Please **do not** add Zoom information to your session description. Zoom informa
 
 ## How to Update a Session Description after the Breakout
 
-After the meeting, the W3C breakout tooling will add a new section to the session description for links to minutes and any video recordings. The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
+After the meeting, the W3C breakout tooling will add a new section to the session description for links to minutes and any [video recordings](Policies#video-recordings). The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
 
 ## How to Withdraw a Session
 
