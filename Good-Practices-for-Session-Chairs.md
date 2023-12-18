@@ -31,7 +31,8 @@ A template will guide Chairs to provide the following information:
 * Agenda
   * This section can include agenda content (including links to any slides) or a link to an agenda.
 
-> [!NOTE] Once you create a session description, you will see a "session" label attached to your issue. 
+> [!NOTE] 
+> Once you create a session description, you will see a "session" label attached to your issue. 
 
 ## How to Update a Session Description before the Breakout
 
