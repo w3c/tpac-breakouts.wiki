@@ -56,7 +56,7 @@ Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access
   * Set `TPAC YYYY breakout sessions` as project name with `YYYY` the current year. Type of project does not matter much. "Table" project is fine.
 * Adjust project settings
   * Go to the project's settings through the hamburger menu icon on the right.
-  * Edit the project's short description. It must contain: `meeting: TPAC YYYY, date: YYYY-MM-DD, timezone: [timezone]`, with `YYYY` the current year, `YYYY-MM-DD` the date when breakout sessions will take place and `[timezone]` TPAC's timezone, e.g., `Europe/Madrid` or `America/Los_Angeles`. This information is used by tools to manage the W3C calendar.
+  * Edit the project's short description. It must contain: `meeting: TPAC YYYY, date: YYYY-MM-DD, timezone: [timezone], calendar: [calendar]`, with `YYYY` the current year, `YYYY-MM-DD` the date when breakout sessions will take place, `[timezone]` TPAC's timezone, e.g., `Europe/Madrid` or `America/Los_Angeles`, and `[calendar]` the calendar entry status to use (one of `no`, `draft`, `tentative` or `confirmed`). This information is used by tools to manage the W3C calendar.
   * Make the project public through the "Danger zone".
   * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
   * Add a new `Room` field through the "+ New field" button, field type "Single select". List TPAC breakout room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
