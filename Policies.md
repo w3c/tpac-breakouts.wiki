@@ -2,7 +2,7 @@
 
 Meeting registrants (e.g., TPAC registrants) can propose breakout sessions. It is ok for people who plan to register (but have not yet done so) to propose a session.
 
-Sessions do not require formal approval; W3C meeting planners endeavor to schedule all proposed sessions. See more below on [scheduling and room assignments](#scheduling-and-room-assignments).
+Sessions do not require formal approval; W3C breakout planners endeavor to schedule all proposed sessions. See more below on [scheduling and room assignments](#scheduling-and-room-assignments).
 
 # Session scope
 * Sessions are intended to be for community discussion of topics, whether existing or new.
@@ -25,7 +25,7 @@ Note also:
 
 # Scheduling and Room Assignments
 ## Scheduling order of preference
-W3C breakout organizers observe this order of preference when scheduling:
+W3C breakout planners observe this order of preference when scheduling:
 
 * Any reserved tracks (e.g., governance for TPAC 2023 starting with AC open sessions)
 * Meeting sponsor proposals received before the proposal deadline.
@@ -33,7 +33,7 @@ W3C breakout organizers observe this order of preference when scheduling:
 * Proposals received before the proposal deadline without timing constraints.
 * Other proposals. These are considered when there are remaining slots, and we will do our best to schedule them based on the remaining slots.
 
-## Other scheduling considerations for W3C event planners.
+## Other scheduling considerations for W3C breakout planners.
 
 * Avoid too many sessions in parallel; instead create more slots (e.g., 60- and 30-minute slots).
 * Seek a "best fit" between sessions and room, given session description attendance estimates and other information.
@@ -43,7 +43,7 @@ W3C breakout organizers observe this order of preference when scheduling:
 # Session deliverables
 
 * Each session chair is responsible for ensuring that session highlights (at least) are captured in (at least) text.
-* Each session chair is responsible for ensuring there are minutes. The meeting planners will work with session chairs to ensure that the session descriptions include a link to the minutes.
+* Each session chair is responsible for ensuring there are minutes. The W3C breakout planners will work with session chairs to ensure that the session descriptions include a link to the minutes.
 * When a meeting record is not available on w3.org, W3C may create a copy on w3.org for persistence.
 
 # Recording Sessions
@@ -54,4 +54,4 @@ we have the following policies regarding video or audio recording of sessions:
 * Session Chairs may only record presenters, and only with their permission.
 * Session Chairs should not record presenters if people at the meeting who wish to participate (either in person or remotely) express concerns.
 * Session discussion must not be recorded.
-* To make video and audio recordings accessible (see [Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/)), session Chairs should use recording facilities provided by Zoom, which include automatic generation of captions. After the event, W3C breakout organizers will publish video and audio recordings on w3.org (essentially "as-is") with captions and a transcript. W3C breakout organizers may reach out to Session Chairs to help improve the quality of the captions. If Chairs decide to use another recording mechanism, they must provide the video and audio recordings, *with captions*, to W3C breakout organizers.
+* To make video and audio recordings accessible (see [Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/)), session Chairs should use recording facilities provided by Zoom, which include automatic generation of captions. After the event, W3C breakout planners will publish video and audio recordings on w3.org (essentially "as-is") with captions and a transcript. W3C breakout planners may reach out to Session Chairs to help improve the quality of the captions. If Chairs decide to use another recording mechanism, they must provide the video and audio recordings, *with captions*, to W3C breakout planners.
