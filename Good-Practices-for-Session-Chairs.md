@@ -34,14 +34,16 @@ A template will guide Chairs to provide the following information:
 > [!NOTE] 
 > Once you create a session description, you will see a "session" label attached to your issue. 
 
-## How to Update a Session Description before the Breakout
+## How to Update a Session 
+
+### Update a Session Description before the Breakout
 
 Because breakout session tooling relies on issue formatting, we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If you feel it is necessary to edit the issue markdown directly, please only  make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
 
 > [!NOTE] 
 > Please **do not** add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
 
-## How to Update a Session Description after the Breakout
+### Update a Session Description after the Breakout
 
 After the meeting, the W3C breakout planners will add a section to the end of the session description for links to minutes and any [video recordings](Policies#recording-sessions). The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
 
