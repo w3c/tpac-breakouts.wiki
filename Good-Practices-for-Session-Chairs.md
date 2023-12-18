@@ -17,7 +17,7 @@ The W3C breakout planners anticipate using the data provided to generate additio
 
 ## <a id="session-info">Session Information</a>
 
-The template will guide Chairs to provide the following information:
+A template will guide Chairs to provide the following information:
 
 * Session details
   * Title
