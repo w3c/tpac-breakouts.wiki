@@ -1,8 +1,8 @@
 # How to Propose a Session
 
-Starting in 2023, Session Chairs will propose sessions as issues in a GitHub repo created for that year's TPAC.
+Session Chairs propose sessions as issues in a GitHub repo created for the event (e.g., "TPAC 2023" or similar meeting).
 
-To propose a session, create a new issue in that year's GitHub repo, following the session template instructions (see below for expected [session information](#session-info)). You can update your session description at any time, including after TPAC (e.g,. to include links to minutes). TPAC attendees can express support through emojis and use issue comments for discussion of the session.
+To propose a session, create a new issue in that year's GitHub repo, following the session template instructions (see below for expected [session information](#session-info)). You can update your session description at any time, including after the meeting (e.g,. to include links to minutes). Attendees can express support through emojis and use issue comments for discussion of the session.
 
 We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the meeting planners:
 
@@ -12,8 +12,8 @@ We have adopted this approach so that Session Chairs can edit nearly all of thei
 
 The meeting planners anticipate using the data provided to generate additional views for meeting attendees, including:
 
-* A W3C calendar of TPAC breakouts
-* A grid view (likely integrated into the TPAC Web site).
+* A W3C calendar of breakouts
+* A grid view (likely integrated into the event Web site).
 
 ## <a id="session-info">Session Information</a>
 
@@ -21,7 +21,7 @@ The template will guide Chairs to provide the following information:
 
 * Session details
   * Title
-  * Description. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a TPAC breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
+  * Description. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
   * Goal for the session.
   * Chairs. The person proposing the session is assumed to be a Chair. For any other chairs, provide their GitHub identities.
   * IRC channel
@@ -48,7 +48,7 @@ avoid editing the markdown directly except to add links. For example:
 Please:
 
 * Do not break the formatting of the issue established by the template.
-* Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the meeting planners and will be available via the TPAC breakout calendar.
+* Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the meeting planners and will be available via the breakout calendar.
 
 ## How to Withdraw a Session
 
@@ -83,7 +83,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * If recording the session, the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
 * Find a scribe (not required to be W3C staff)
    * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
-   * The TPAC meeting planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
+   * The W3C meeting planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 * When opening the meeting, provide context:
    * What is the nature of your session (presentation or discussion or other)?
@@ -113,6 +113,6 @@ We don't think that will happen (because we have lots of rooms).
 
 Never, unless you wish to withdraw your session proposal.
 
-## Why does each TPAC have its own GitHub repo?
+## Why does each meeting have its own GitHub repo?
 
-We expect time slots, room names, and track labels to change each year.
+We expect time slots, room names, and track labels to change each meeting.
