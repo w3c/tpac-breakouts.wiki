@@ -4,13 +4,13 @@ Session Chairs propose sessions as issues in a GitHub repo created for the event
 
 To propose a session, create a new issue in that year's GitHub repo, following the session template instructions (see below for expected [session information](#session-info)). You can update your session description at any time, including after the meeting (e.g,. to include links to minutes). Attendees can express support through emojis and use issue comments for discussion of the session.
 
-We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the meeting planners:
+We have adopted this approach so that Session Chairs can edit nearly all of their session description at any time. However, the following information will **not** be editable by session chairs and will only be editable by the W3C breakout planners:
 
 * Session room
 * Session time slot 
 * Track(s) the session is part of
 
-The meeting planners anticipate using the data provided to generate additional views for meeting attendees, including:
+The W3C breakout planners anticipate using the data provided to generate additional views for meeting attendees, including:
 
 * A W3C calendar of breakouts
 * A grid view (likely integrated into the event Web site).
@@ -48,7 +48,7 @@ avoid editing the markdown directly except to add links. For example:
 Please:
 
 * Do not break the formatting of the issue established by the template.
-* Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the meeting planners and will be available via the breakout calendar.
+* Do not add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
 
 ## How to Withdraw a Session
 
@@ -83,7 +83,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
    * If recording the session, the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
 * Find a scribe (not required to be W3C staff)
    * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
-   * The W3C meeting planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
+   * The W3C breakout planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
    * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
 * When opening the meeting, provide context:
    * What is the nature of your session (presentation or discussion or other)?
@@ -98,7 +98,7 @@ If, at any time prior to the day of breakouts, the Chair wishes to retract their
 
 # After the session
 
-* The meeting planners will add a link to IRC minutes after the session (unless you beat us to it). If you did not in reality use IRC for minutes, please replace the link we provide with the correct link.
+* The W3C breakout planners will add a link to IRC minutes after the session (unless you beat us to it). If you did not in reality use IRC for minutes, please replace the link we provide with the correct link.
 * Use issue comments to provide a meeting summary and next steps (e.g., where discussion continues)
 
 Please also see [policies about session deliverables](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-deliverables).
