@@ -24,28 +24,30 @@ A template will guide Chairs to provide the following information:
   * Description. Please use simple markdown (inline formatting, no headings). **Note**: Please ensure that the session is [in scope for a breakout](https://github.com/w3c/tpac-breakouts/wiki/Policies#session-scope).
   * Goal for the session.
   * Chairs. The person proposing the session is assumed to be a Chair. For any other chairs, provide their GitHub identities.
-  * IRC channel
   * Whether the session is open to public participation (the default expectation).
+* Logistics
+  * IRC channel
 * Session preferences
   * Any scheduling constraints (e.g., required time of day or time slot to avoid; sessions not to schedule at same time)
 * Agenda
   * This section can include agenda content (including links to any slides) or a link to an agenda.
 
-> [!NOTE] 
-> Once you create a session description, you will see a "session" label attached to your issue. 
+### Information Automatically Added to your Session Description
+
+Once you have created a session description, the W3C breakout planners will add some information. Please do not edit this information:
+
+* The "session" label.
+* Once the session has been scheduled, a link to the calendar entry. The calendar entry will include instructions for remote participation (e.g., Zoom information). Please **do not** add Zoom information yourself to your session description.
 
 ## How to Update a Session 
 
 ### Update a Session Description before the Breakout
 
-Because breakout session tooling relies on issue formatting, we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If you feel it is necessary to edit the issue markdown directly, please only  make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
+Because breakout session tooling relies on issue formatting, we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If you feel it is necessary to edit the issue markdown directly, please only make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
 
-> [!NOTE] 
-> Please **do not** add Zoom information to your session description. Zoom information for breakout rooms is managed by the W3C breakout planners and will be available via the breakout calendar.
+### Add Meeting Materials after the Breakout
 
-### Add Meeting Record Information after the Breakout
-
-After the meeting, the W3C breakout planners will add a "Meeting Record" section to the end of the session description for links to minutes, slides, and any [video recordings](Policies#recording-sessions). The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
+After the meeting, the W3C breakout planners will add a "Meeting Materials" section to the end of the session description for links to minutes, slides, and any [video recordings](Policies#recording-sessions). The W3C breakout planners may add some links to this section (e.g., where IRC minutes have been generated automatically or for video recordings), and may reach out to the Session Chairs to provide missing information. 
 
 ## How to Withdraw a Session
 
