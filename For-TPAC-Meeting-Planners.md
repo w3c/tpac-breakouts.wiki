@@ -46,7 +46,7 @@ Follow these steps to set things up.
 
 Naming suggestion: `w3c/tpacYYYY-breakouts` with `YYYY` the current year.
 
-Give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the repository.
+Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository.
 
 ## Create the project
 
