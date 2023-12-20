@@ -118,7 +118,7 @@ Latest version of the code should be in past year's repository. Get it from ther
 * `package-lock.json`
 * `package.json`
 
-Adjust the contents of the README to this year's TPAC.
+Adjust the contents of the README to match the event (especially the README.md and session.yml).
 
 Note: Tools are shared among breakout year repos, and the source is in the tpac-breakouts repository.
 
