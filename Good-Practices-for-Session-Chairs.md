@@ -54,6 +54,10 @@ After the meeting, the W3C breakout planners will add a "Meeting Materials" sect
 If at any time prior to the day of breakouts the Chair wishes to retract their session, they simply close the issue (optionally leaving rationale in the issue discussion).
 
 # Preparation for the session
+## Outreach
+* Each session chair should help ensure the success of the session by reaching out to potential participants (independent of the general messages sent out by the W3C staff).
+* If there are key participants for your session, reach out to them in advance to raise awareness and possibly to coordinate scheduling.
+
 ## Training
 * Familiarize yourself with [participation policies](https://github.com/w3c/tpac-breakouts/wiki/Policies#participation).
 * If you wish to record the session, review the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
