@@ -133,7 +133,7 @@ Given the small number of wiki pages, we just copied last year's pages to this y
 * Breakout time slots
 * Meeting planner resources, including a calendar for breakout-related activities and drafts of communications to the community.
 
-## Setup action secrets and variables
+## Setup action secrets and variables, labels
 
 For both Secrets and Actions:
 
@@ -155,7 +155,9 @@ For both Secrets and Actions:
 * Create a new repository variable named `ROOM_ZOOM` initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
 
-## Initialize labels
+### Initialize labels
+
+The person who sets up the secrets and variables also needs to set up the labels.
 
 * Make sure that the `GRAPHQL_TOKEN` is set (see above)
 * Go the repo's "Actions" tab
