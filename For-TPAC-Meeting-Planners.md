@@ -118,7 +118,9 @@ Latest version of the code should be in past year's repository. Get it from ther
 * `package-lock.json`
 * `package.json`
 
-Adjust the contents of the README to match the event (especially the README.md and session.yml).
+Adjust the contents of the `README.md` file to match the event.
+
+Adjust the contents of the issue template (the `session.yml` file) to match the event, but please note that substantive changes to the issue template probably require also adjusting underlying tools.
 
 Note: Tools are shared among breakout year repos, and the source is in the tpac-breakouts repository.
 
@@ -192,9 +194,24 @@ You may use the "Note" custom project field to store meeting planner notes on th
 * **minutes origin**: Minutes are not stored on `www.w3.org` or `lists.w3.org`. Publish minutes on W3C's web site.
 * **track**: Session scheduled at the same time as another session in the same track. Pick up another slot if possible.
 
-Some warnings cannot be fixed: a session may have no minutes, there may be too many sessions in a track to avoid scheduling conflicts, there may be no room left to meet the requested capacity, etc. To tell the validation logic to stop reporting a warning, add a "-warning:[value]" instruction to the "Note" custom project field. For instance, to drop the "minutes" warning, add "-warning:minutes" to the "Note" field.
+Some warnings cannot be fixed: a session may have no minutes, there may be too many sessions in a track to avoid scheduling conflicts, there may be no room left to meet the requested capacity, etc. To tell the validation logic to stop reporting a warning, add a `-warning:[value]` instruction to the "Note" custom project field. For instance, to drop the "minutes" warning, add `-warning:minutes` to the "Note" field.
 
 ## Checks
 
 * **instructions**: Proposal has instructions for meeting planners. Check and remove flag once addressed.
 * **irc channel**: IRC channel name was generated from the title. Check and remove flag once addressed.
+
+# Plenary meetings
+
+To enable plenary meetings at the event (larger and broader audience, to raise awareness on a series of sessions):
+
+1. Make sure that the `session.yml` file contains a `type` selection field that lets proposers choose between breakouts and plenary types, as [done for Breakouts day 2024](https://github.com/w3c/breakouts-day-2024/blob/92ae4b05e00d6d70a66b1152a23908ed1437f80a/.github/ISSUE_TEMPLATE/session.yml?plain=1#L32-L42)
+1. If the name of the plenary room is different from "Plenary", add `plenary room: [room]` to the project's short description, e.g., `plenary room: BigGreatRoom`.
+1. If the number of sessions in a plenary meeting is different from 5, add `plenary holds: [nb]` to the project's short description, e.g., `plenary holds: 6`.
+1. If the IRC channel for plenary meetings is different from `#plenary`, add `plenary channel: [channel]` to the project's short description, e.g., `plenary channel: #brilliant-ideas`.
+
+The scheduler will automatically assign a plenary meeting to an available slot and avoid scheduling breakout sessions in parallel with any other sessions. To force a specific slot, assign it to one of the sessions in the plenary before you run the scheduler.
+
+The scheduler will create one calendar event per plenary meeting, linked from all sessions in the plenary meeting.
+
+Sessions in a plenary meeting are listed in the agenda of the calendar event in the order of their issue number. To specify a different order, add `order: [pos]` instructions to the "Note" custom project field of each session in the plenary, where `order: 1` signals the first position (sessions without an explicit order are listed last, in the order of their issue number).
