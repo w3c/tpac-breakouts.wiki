@@ -56,6 +56,7 @@ In general:
 * It is a goal that only presentations be recorded, not discussion.
 * Session Chairs should therefore only record presenters, and only with their permission.
 * Session Chairs should **not** record presenters if people at the meeting who wish to participate (either in person or remotely) express concerns.
+* W3C meeting planners may choose to truncate or to not publish a recording that includes discussion.
 
 When a session is organized as a presentation followed by discussion:
 
