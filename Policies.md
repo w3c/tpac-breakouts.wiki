@@ -48,10 +48,25 @@ W3C breakout planners observe this order of preference when scheduling:
 
 # Recording Sessions
 
-Some participants cannot participate in sessions that are recorded, or prefer not to. As a result,
-we have the following policies regarding video or audio recording of sessions:
+Some participants cannot participate in sessions that are recorded, or prefer not to. Out of respect to those participants,
+we have the following policies regarding video or audio recording of sessions.
 
-* Session Chairs may only record presenters, and only with their permission.
-* Session Chairs should not record presenters if people at the meeting who wish to participate (either in person or remotely) express concerns.
-* Session discussion must not be recorded.
+In general:
+
+* It is a goal that only presentations be recorded, not discussion.
+* Session Chairs should therefore only record presenters, and only with their permission.
+* Session Chairs should **not** record presenters if people at the meeting who wish to participate (either in person or remotely) express concerns.
+
+When a session is organized as a presentation followed by discussion:
+
+* Only the presentation should be recorded.
+* The presenter should request that questions be held until after the presentation.
+* People who ask clarifying questions during the presentation will be recorded. People who do not wish to be recorded should refrain from asking clarifying questions until the recording has stopped.
+
+When a session is intended to be more interactive, with presentation and discussion simultaneously:
+
+* The session should not be recorded. 
+
+Regarding the accessibility of all recordings:
+
 * To make video and audio recordings accessible (see [Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/)), session Chairs should use recording facilities provided by Zoom, which include automatic generation of captions. After the event, W3C breakout planners will publish video and audio recordings on w3.org (essentially "as-is") with captions and a transcript. W3C breakout planners may reach out to Session Chairs to help improve the quality of the captions. If Chairs decide to use another recording mechanism, they must provide the video and audio recordings, *with captions*, to W3C breakout planners.
