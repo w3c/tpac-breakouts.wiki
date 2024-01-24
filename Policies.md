@@ -60,8 +60,8 @@ In general:
 When a session is organized as a presentation followed by discussion:
 
 * Only the presentation should be recorded.
-* The presenter should request that questions be held until after the presentation.
-* People who ask clarifying questions during the presentation will be recorded. People who do not wish to be recorded should refrain from asking clarifying questions until the recording has stopped.
+* Session chairs should request that questions be held until after the presentation.
+*  Session chairs should make it clear that clarifying questions during the presentation will be recorded and recommend that people who do not wish to be recorded refrain from asking clarifying questions until the recording has stopped.
 
 When a session is intended to be more interactive, with presentation and discussion simultaneously:
 
