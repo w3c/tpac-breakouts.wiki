@@ -90,6 +90,12 @@ Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.co
     * Make sure layout is "Table"
     * Under "Configuration", set "Group by" to be "Check"
     * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
+  * Create a `Notes` view
+    * Make sure layout is "Table"
+    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Notes`
+    * Fields: Title, Note, Warning
+    * Under "Configuration", set "Sort by" to be "Note"
+
   * Be sure to Save views as you create them
  
 ### Using views to organize sessions
