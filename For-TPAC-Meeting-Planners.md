@@ -220,5 +220,6 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 ## Auto scheduling
 
+* Copy GitHub repository variables to local config.json
 * Run "npm ci" in the repo directory for the breakouts.
 * Run "npx suggest-grid.mjs"
