@@ -215,3 +215,10 @@ The scheduler will automatically assign a plenary meeting to an available slot a
 The scheduler will create one calendar event per plenary meeting, linked from all sessions in the plenary meeting.
 
 Sessions in a plenary meeting are listed in the agenda of the calendar event in the order of their issue number. To specify a different order, add `order: [pos]` instructions to the "Note" custom project field of each session in the plenary, where `order: 1` signals the first position (sessions without an explicit order are listed last, in the order of their issue number).
+
+# Create a schedule
+
+## Auto scheduling
+
+* Run "npm ci" in the repo directory for the breakouts.
+* Run "npx suggest-grid.mjs"
