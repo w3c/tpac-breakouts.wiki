@@ -39,7 +39,15 @@ Once you have created a session description, the W3C breakout planners will add 
 * The "session" label.
 * Once the session has been scheduled, a link to the calendar entry. The calendar entry will include instructions for remote participation (e.g., Zoom information). Please **do not** add Zoom information yourself to your session description.
 
-## How to Update a Session 
+## How to Update a Session Description
+
+When you create a session, it is handled as the first comment of a new GitHub issue. To edit the description, you need to edit this comment as follows:
+
+* Your (GitHub) name appears at the start of the comment that represents the session description.
+* To the right of your name is a gray bar, and at the right side of this bar there are three dots: "...". 
+* Select the three dots and then "Edit" from the menu.
+* Edit the session description.
+* Save your changes by pushing the "Update comment" button.
 
 ### Update a Session Description before the Breakout
 
