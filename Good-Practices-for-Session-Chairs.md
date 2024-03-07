@@ -41,7 +41,7 @@ Once you have created a session description, the W3C breakout planners will add 
 
 ## How to Update a Session Description
 
-When you create a session, it is handled as the first comment of a new GitHub issue. To edit the description, you need to edit this comment as follows:
+When you create a session, it is handled as **the first comment** of a new GitHub issue. To edit the description, you need to edit **this first comment** as follows:
 
 * Your (GitHub) name appears at the start of the comment that represents the session description.
 * To the right of your name is a gray bar, and at the right side of this bar there are three dots: "...". 
@@ -51,7 +51,9 @@ When you create a session, it is handled as the first comment of a new GitHub is
 
 ### Update a Session Description before the Breakout
 
-Because breakout session tooling relies on issue formatting, we recommend that you avoid editing an issue. Instead, we recommend using comments on the issue for clarifications, additional information, and discussion. If you feel it is necessary to edit the issue markdown directly, please only make edits to text content or to add links; please leave all headings intact and leave other formatting intact.
+You may edit the issue at any time before the meeting, e.g., to adjust the description or set the agenda. Once the event's calendar is available, changes made to the first comment will propagate to the calendar and the event's page automatically within an hour.
+
+Because breakout session tooling relies on issue formatting, we recommend that you only make edits to text content or to add links; please leave all headings intact and leave other formatting intact. You may use additional comments on the issue for clarifications, additional information, and discussion.
 
 ### Add Meeting Materials after the Breakout
 
