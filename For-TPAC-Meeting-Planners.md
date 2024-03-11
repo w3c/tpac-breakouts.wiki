@@ -229,3 +229,11 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * Copy GitHub repository variables to local config.json
 * Run "npm ci" in the repo directory for the breakouts.
 * Run "npx suggest-grid" (If you update the tool, run "npm update").
+
+# Cancel a session
+
+Until such time as this is automated:
+
+* Close the GitHub issue
+* Delete it from the project
+* If the session has already been published to the calendar (with status "confirmed") edit the calendar directly to change status to "canceled"
