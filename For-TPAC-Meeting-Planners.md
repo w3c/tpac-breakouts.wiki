@@ -232,8 +232,4 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 # Cancel a session
 
-Until such time as this is automated:
-
-* Close the GitHub issue
-* Delete it from the project
-* If the session has already been published to the calendar (with status "confirmed") edit the calendar directly to change status to "canceled"
+Not yet automated; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
