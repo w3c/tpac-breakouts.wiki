@@ -12,6 +12,7 @@
 * Close to TPAC:
   * Schedule sessions (rooms and sizes, slot lengths, tagging for themes, timing constraints, avoiding conflicts, mergers, ...)
   * Socialize breakouts to reach full w3c community (slack events channel? social media?)
+  * Socialize draft schedule with staff to perceive any conflicts; ask them to sign up for sessions.
 * During TPAC:
   * Last-minute management of sessions (scheduling or room changes)
   * Help those running sessions (IRC or other, minutes)
