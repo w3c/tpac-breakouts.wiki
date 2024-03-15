@@ -11,6 +11,7 @@
   * Strategy Team (or CG) should work so that hot topics are surfaced at TPAC.
 * Close to TPAC:
   * Schedule sessions (rooms and sizes, slot lengths, tagging for themes, timing constraints, avoiding conflicts, mergers, ...)
+  * Socialize breakouts to reach full w3c community (slack? social media?)
 * During TPAC:
   * Last-minute management of sessions (scheduling or room changes)
   * Help those running sessions (IRC or other, minutes)
