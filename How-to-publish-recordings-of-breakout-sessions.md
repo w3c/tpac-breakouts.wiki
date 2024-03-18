@@ -1,4 +1,4 @@
-Presentations made during breakout sessions may be recorded. Instructions below are targeted at meeting organizers and explain how these recordings may be published along with transcripts.
+Presentations made during breakout sessions may be recorded (per our [recording policy](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions). The following instructions for meeting organizers explain how to publish these recordings and their transcripts.
 
 
 ## Overall steps
@@ -14,7 +14,7 @@ Presentations made during breakout sessions may be recorded. Instructions below 
 
 ## Request access to the recordings
 
-Recordings are only accessible by people with sysadmin rights on the W3C Zoom account (e.g., Vivien or Ralph). Meetings organizers need to request sysadmins access to the recordings.
+Recordings are only accessible by people with sysadmin rights on the W3C Zoom account (e.g., Vivien or Ralph). Meeting organizers need to request sysadmins access to the recordings.
 
 Zoom sends an email to meeting organizers whenever a sysadmin shares a recording with them. The email contains a link to the recording and a passcode.
 
@@ -28,7 +28,7 @@ Recordings need to be mapped to breakouts. The idea is to create a folder for ea
 
 Recording links in the emails take you to a Zoom page with a player. Recording files can be retrieved from the download link at the top right of the page.
 
-Recordings are per room and there may be more than one recording per room. The page lets you visualize and download all recordings available for the room... but it is good at hiding the fact that multiple recordings are available. If multiple recordings are available, the main media player has "Next recording" and "previous recording" links next to the play button, to navigate the different recordings.
+Recordings are per room and there may be more than one recording per room. The page lets you visualize and download all recordings available for the room, but it is good at hiding the fact that multiple recordings are available. If multiple recordings are available, the main media player has "Next recording" and "previous recording" links next to the play button, to navigate the different recordings.
 
 Each recording is composed of a set of files:
 - **`GMTYYYYMMDD-HHMMSS_Recording_wwwwxhhhh.mp4`**: a video of the shared screen(s) along with an overlay of the speaker(s)
@@ -44,12 +44,12 @@ Some other files may appear from time to time. For example, some recordings have
 
 In theory, only the first two files are of interest: the video of the shared screen(s) along with an overlay of the speaker(s), and the transcript. Videos of the other participants should typically **not** be published.
 
-**Note:** The captions were automatically generated. That process does not yield good results on technical discussions that include acronyms and specific terms. Ideally, session chairs would review the captions and provide fixes.
+**Note:** The captions were automatically generated. That process does not yield good results on technical discussions that include acronyms and specific terms. Ideally, session chairs should review the captions and provide fixes.
 
 
 ## Truncate recordings
 
-It is very likely that recordings will start before the presentation starts and end after the presentation is over. In many cases, participants forget to stop recordings after the presentation, even the recording policy is explicit that the discussion should not be recorded.
+It is very likely that recordings will start before the presentation starts and end after the presentation is over. In many cases, participants forget to stop recordings after the presentation (although the recording policy is explicit that the discussion should not be recorded).
 
 For each recording, you'll need to identify start and end points, e.g., `00:07-18:35` to start after 7 seconds and end at 18 minutes and 35 seconds. You may then run the truncation command, which will take care of truncating the video **and** the transcript.
 
@@ -69,7 +69,7 @@ npx truncate-recording 22 00:05 - tpac2023
 
 **Important:** The prefix matters because it is going to be used afterwards to retrieve the list of videos uploaded to Cloudflare. Use a unique identifier such as `breakouts-day-2024`.
 
-Recordings may need to be truncated at multiple locations, for instance because the presentation was in two parts, with discussions in between. When that happens, the best is to create the multiple parts independently, and to merge the results afterwards. That is going to be more manual for now!
+Recordings may need to be truncated at multiple locations, for instance because the presentation was in two parts, with discussion in between. When that happens, the best is to create the multiple parts independently, and to merge the results afterwards. That is going to be more manual for now!
 
 
 ## Upload videos to Cloudflare
@@ -83,7 +83,7 @@ Once truncated, the resulting videos can be uploaded to Cloudflare. That obvious
 
 Once videos have been uploaded **and** processed (in other words, when they are flagged as "ready" on Cloudflare's admin interface), you may access the details of each video and upload the English captions file for each of them.
 
-**Important:** Do not change the names of the videos. As mentioned above, the prefix will be used to tell whether a recording page needs to be created for a Cloudflare video or not.
+**Important:** Do not change the names of the videos. As mentioned above, the prefix will be used to tell whether or not a recording page needs to be created for a Cloudflare video.
 
 
 ## Create recording pages
