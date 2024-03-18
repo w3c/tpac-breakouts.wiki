@@ -20,6 +20,7 @@
 * After TPAC:
   * Communicate (get feedback, gather minutes, "next steps" as GitHub discussion)
   * Strategy Team (or CG) should review breakouts
+  * [Publish any recordings](https://github.com/w3c/tpac-breakouts/wiki/How-to-publish-recordings-of-breakout-sessions)
 * Throughout:
   * Collaborate with meeting planners (space, communications)
   * Maintain tools (IRC bots, calendar)
