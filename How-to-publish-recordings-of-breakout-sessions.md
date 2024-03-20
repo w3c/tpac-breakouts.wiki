@@ -107,6 +107,9 @@ Beware though, the tool requires a number of environment variables to be set, in
 
 The tool creates recording pages in the recording folder.
 
+### Edit Transcript
+
+If it is necessary to edit the transcript (e.g., to fix acronyms), edit the source WebVTT document so that the edits survive regeneration of the pages and captions.
 
 ## Publish recording pages
 
