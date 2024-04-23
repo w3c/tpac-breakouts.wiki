@@ -1,4 +1,31 @@
-# Topics
+# Principles
+
+The tools in this repository can be used to organize:
+* group meetings during W3C TPAC events; or
+* breakout sessions during W3C breakouts events.
+
+The general idea is to create a dedicated GitHub repository and a GitHub project per event. For W3C TPAC events, the purpose of the GitHub repository is to gather the list of groups that will meet. For W3C breakouts events, the purpose of the GitHub repository is to gather the list of breakout session proposals. In both cases, the list is managed as a set of open issues in the repository, to allow proposers and organizers to adjust things as needed over time, and encourage discussions.
+
+On top of issues, the GitHub repository will contain:
+1. an issue template that provides the issue form for people who create issues;
+2. a series of jobs to automate (or semi-automate) event management;
+3. a README to set expectations.
+
+The GitHub repository will not contain actual code, the jobs directly reference the `w3c/tpac-breakouts` repository to access the tools.
+
+The jobs are used to validate group meetings (group names, requested times, room capacity) or breakout session proposals (topics, description format, constraints, preferences), suggest a schedule, synchronize the list of group meetings and sessions with an underlying W3C calendar, setup IRC bots, etc. The jobs are for meeting planners.
+
+The jobs run in the name of the [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot). That is on purpose, to make it clear that possible updates were made through some automated process.
+
+The GitHub project is used to assign data (what GitHub calls [fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/understanding-fields)) to GitHub repository issues. Through the GitHub project, meeting planners can assign and manage rooms, days, and slots to group meetings and session proposals, visualize validation issues, and take a peak at the resulting grid.
+
+> [!Note]
+A breakouts event may be associated with a W3C TPAC event but, as far as the tools are concerned, both events need to be organized separately (one repository and one project for each of them).
+
+
+# Organization topics
+
+The organization of W3C TPAC events is out of scope for this documentation. For W3C breakouts events, the following considerations are based on our experience with organizing such events in 2023 and 2024:
 
 * Early Prep
   * Define/Refine [policies](Policies) (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy)
@@ -25,58 +52,44 @@
   * Collaborate with meeting planners (space, communications)
   * Maintain tools (IRC bots, calendar)
 
-# Calendar and Communications
+## Calendar and Communications
 
-* For sample calendar, see [TPAC 2023 meeting planners calendar](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#calendar)
-* For sample communications, see [TPAC 2023 communications](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#communications)
+* For sample calendar, see [TPAC 2023 breakouts planners calendar](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#calendar)
+* For sample communications, see [TPAC 2023 breakouts communications](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#communications)
 
 
-# Setting up the Breakouts Repo and Project
+# Setting up the GitHub repository and project for the event
 
-Based on our experience with [TPAC 2023 breakouts](https://github.com/w3c/tpac2023-breakouts/).
-
-The general idea is to create a dedicated GitHub repository and a project for this year's TPAC. The GitHub repository serves multiple purposes:
-
-1. Gather breakout session proposals and encourage discussions on them. This is for everyone.
-2. Validate breakout session proposals (topics, description format, constraints, preferences). This is for meeting planners.
-3. Host automated and semi-automated jobs to validate session proposals, suggest a grid, fill out the breakout sessions W3C calendar, setup IRC bots, etc. This is also for meeting planners.
-
-Through the project, meeting planners can assign breakout rooms and slots to session proposals, and visualize the resulting grid.
-
-Follow these steps to set things up.
-
-## Create the breakouts repo
-
-Naming suggestion: `w3c/tpacYYYY-breakouts` with `YYYY` the current year.
-
-Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository.
-
-## Create the project
+## Create the GitHub project
 
 * Create the project
   * Go to the [list of W3C projects](https://github.com/orgs/w3c/projects/)
   * Click on the "New project" button
-  * Set `TPAC YYYY breakout sessions` as project name with `YYYY` the current year. Type of project does not matter much. "Table" project is fine.
+  * Set a project name. The type of project does not matter much. A "Table" project is fine. Naming suggestions: `TPAC YYYY meetings`, `TPAC YYYY breakout sessions` or `Breakouts Day YYYY`, with `YYYY` the current year, depending on the event being organized.
 * Adjust project settings
   * Go to the project's settings through the hamburger menu icon on the right.
-  * Edit the project's short description. It must contain: `meeting: TPAC YYYY, date: YYYY-MM-DD, timezone: [timezone], calendar: [calendar]`, with `YYYY` the current year, `YYYY-MM-DD` the date when breakout sessions will take place, `[timezone]` TPAC's timezone, e.g., `Europe/Madrid` or `America/Los_Angeles`, and `[calendar]` the calendar entry status to use (one of `no`, `draft`, `tentative` or `confirmed`). This information is used by tools to manage the W3C calendar.
-  * Make the project public through the "Danger zone".
+  * Edit the project's short description as [described below](#short-description). This information is used by tools.
+  * Consider making the project public through the "Danger zone". That is not mandatory. Experience suggests that proposers do not really like to see internals, especially if these internals include validation errors and warnings.
   * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
-  * Add a new `Room` field through the "+ New field" button, field type "Single select". List TPAC breakout room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
-  * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms, slots must be known before attempting to create a grid.
+  * Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
+  * Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a grid. The list will contain only one option for single day events!
+  * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a grid.
+  * If the sessions can be scheduled more than one slot during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
   * Add a new `Error` field through the "+ New field" button, field type "Text".
   * Add a new `Warning` field through the "+ New field" button, field type "Text".
   * Add a new `Check` field through the "+ New field" button, field type "Text".
   * Add a new `Note` field through the "+ New field" button, field type "Text".
-* Create views:
+* Create views (views are not mandatory but may prove useful):
   * Rename the default view `By room`
     * Make sure layout is "Board"
     * Under "Configuration", set "Column by" to be `Room`. Sort by `Slot`
     * Make `Labels` a visible field; unselect `Room`
+    * Note the view is going to be essentially useless if you created a `Meeting` field.
   * Create a `By slot` view
     * Make sure layout is "Board"
     * Under "Configuration", set "Column by" to be `Slot`. Sort by `Room`
     * Make `Labels` a visible field; select `Room` and `Labels`
+    * Note the view is going to be essentially useless if you created a `Meeting` field.
   * Create a `Flat list` view
     * Make sure layout is "Table"
     * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Note`
@@ -98,9 +111,25 @@ Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.co
     * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Notes`
     * Fields: Title, Note, Warning
     * Under "Configuration", set "Sort by" to be "Note"
-
   * Be sure to Save views as you create them
- 
+
+### Short description
+
+The project's short description can be updated through the project's Settings page. We're using the description to set useful project's metadata that tools need. The description must be a comma separated list of key/value pairs. Possible keys are:
+
+* **`meeting`** (required): the name of the "Big meeting" linked to the event in the W3C calendar, typically "TPAC YYYY" for TPAC events. For example, see "Big meeting" in the [calendar entry](https://www.w3.org/events/meetings/b8617206-4c2b-4355-80da-fcf4eb628d1a/) associated with one of TPAC 2023 breakout sessions. If there is no "Big meeting" for the event in the W3C calendar yet, get in touch with the Systems team. You may enter a temporary value in the meantime, but synchronization with the calendar will not work.
+* **`timezone`** (required): the timezone of the event. For example, "Europe/Madrid", "America/Los_Angeles", or "Etc/UTC". See [TZ identifiers](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) for a list of possible values.
+* **`type`** (optional, default value is "breakouts"): what issues represent. One of "breakouts" or "group".
+* **`calendar`** (optional, default value is "no"): the status that calendar entries should have in the calendar. One of "no", "draft", "tentative" or "confirmed". The "no" value means that the code will not touch the W3C calendar at all. That is typically useful when you start gathering issues and do not yet want to propagate scheduling information to a W3C calendar.
+* **`rooms`** (optional, default value is "show"): whether to set the room location (and associated Zoom information) of a meeting in calendar entries. One of "show" or "hide". Setting the value to "hide" can be useful initially if you want to propagate the overall schedule but do not want actual rooms to be known because they may still change.
+* **`plenary room`** (optional, default value is "plenary"): the name of the room that can be used for plenary sessions. This is only useful for breakouts events and if you envision that there will be "plenary" sessions.
+* **`plenary holds`** (optional, default value is 5): number of breakout sessions that a plenary meeting may contain.
+
+Examples of descriptions:
+* `meeting: TPAC 2023, timezone: Europe/Madrid`: breakouts event in Spain, calendar updates disabled
+* `meeting: TPAC 2024, timezone: America/Los_Angeles, type: group, calendar: confirmed`: group meeting on the West Coast, calendar entries to be confirmed.
+* `meeting: W3C Breakouts Day 2024, timezone: Etc/UTC, calendar: tentative, rooms: hide, plenary room: Ukulele, plenary holds: 3`: virtual breakouts event, tentative calendar entries without room info, plenary room name is Ukulele and can hold 3 sessions per slot.
+
 ### Using views to organize sessions
 
 Due to GitHub:
@@ -108,10 +137,22 @@ Due to GitHub:
 * In the Room view, you can move sessions from room to room, but you cannot reorder the slot times.
 * In the Slot view, you can move sessions from slot to slot, but you cannot change the room.
 
+> [!Note]
+If you created a `Meeting` field, in other words, if a session or group can meet during more than one slot, the views are going to be useless to review the grid. See below for an alternate mechanism.
+
 ### Other notes on the project
 
 * While the project will de facto be tied to the repository, projects are at the organizational level on GitHub.
 * The project's `Status` field serves no purpose but it cannot be removed (you may still remove the options it contains)
+
+## Create the GitHub repository
+
+Naming suggestions:
+* For a W3C TPAC event, `w3c/tpacYYYY-meetings` with `YYYY` the current year. For example, [`w3c/tpac2024-meetings`](https://github.com/w3c/tpac2024-meetings)
+* For a breakouts event linked to TPAC, `w3c/tpacYYYY-breakouts` with `YYYY` the current year. For example, [`w3c/tpac2023-breakouts`](https://github.com/w3c/tpac2023-breakouts/)
+* For a breakouts event on its own, `w3c/breakouts-day-YYYY` with `YYYY` the current year. For example, [`w3c/breakouts-day-2024`](https://github.com/w3c/breakouts-day-2024)
+
+Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through "Settings > Collaborators and teams" menu.
 
 ## Copy the code to the repo
 
@@ -131,34 +172,34 @@ Adjust the contents of the `README.md` file to match the event.
 
 Adjust the contents of the issue template (the `session.yml` file) to match the event, but please note that substantive changes to the issue template probably require also adjusting underlying tools.
 
-Note: Tools are shared among breakout year repos, and the source is in the tpac-breakouts repository.
+Note: Tools are shared among breakout year repos, and the source is in the `w3c/tpac-breakouts` repository.
 
-## Associate project to repo
+### Associate project to repo
 
 * Under the Projects tab, associate the repo to the project
 
-## Copy wiki pages
+### Copy wiki pages
 
 Given the small number of wiki pages, we just copied last year's pages to this year's wiki. The resources of interest are:
 
 * Breakout time slots
 * Meeting planner resources, including a calendar for breakout-related activities and drafts of communications to the community.
 
-## Setup action secrets and variables, labels
+### Setup action secrets and variables, labels
 
 For both Secrets and Actions:
 
 * Go to the repo "Settings"
 * Under "Secrets and Variables", click on "Actions"
 
-### Secrets tab
+#### Secrets tab
 
 * Ask François ([**@tidoust**](https://github.com/tidoust)) to create a new repository secret named `GRAPHQL_TOKEN`, set to a valid [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `repo` (`public_repo` is enough if repository is public, not if the repository is private) and `project` scopes, created on the [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) account. This secret is used to retrieve information from GitHub and update information on GitHub. Most jobs will fail to run without that secret.
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository secret named `W3C_PASSWORD`, set to the W3C team password of the person, identified by the `W3C_LOGIN` variable defined below, on behalf of which the calendar entries will be edited. This step can be done at a later time, once you start integrating with the W3C calendar.
 
 **Note:** We recommend attaching the Personal Access Token to [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot), and not to your own GitHub user account, so that it is clear to session proposers that validation operations get done by a bot, and are not the result of some manual processing. The [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) account is currently managed by François ([**@tidoust**](https://github.com/tidoust)).
 
-### Variables tab
+#### Variables tab
 
 * Create a new repository variable named `PROJECT_NUMBER` set to the number of the project you created. That number appears in the URL of the project's pages, e.g., `https://github.com/orgs/w3c/projects/xx`
 * (Optional) Create a new repository variable named `PROJECT_OWNER` set to the name of the repository owner. Default value if this variable is not defined is `w3c` which should be what you need.
@@ -166,7 +207,7 @@ For both Secrets and Actions:
 * Create a new repository variable named `ROOM_ZOOM` initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
 
-### Initialize labels
+#### Initialize labels
 
 The person who sets up the secrets and variables also needs to set up the labels.
 
