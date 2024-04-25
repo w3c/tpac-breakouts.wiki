@@ -222,11 +222,11 @@ For info, the project only needs a `session` label, which is used to distinguish
 
 The jobs are used to validate group meetings or breakout session proposals, synchronize the information in the repository and project with the W3C calendar, setup IRC bots, etc.
 
-## Validate breakout session and update calendar
+## Validate session and update W3C calendar
 
 The description of a breakout session or group meeting issue needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
 
-The "Validate breakout session and update calendar" job runs whenever an issue gets created or edited. As its name suggests, its name is twofolds:
+The "Validate session and update W3C calendar" job runs whenever an issue gets created or edited. As its name suggests, its name is twofolds:
 1. Validate the breakout session or group meeting, reporting errors, warnings and things to check in the "Error", "Warnings" and "Check" custom project fields. This allows meeting organizers to track what needs fixing through the project's user interface. Possible values are described below.
 2. Synchronize the information in the issue with the W3C calendar. That step only happens if the project's [short description](#short-description) enables calendar synchronization (`calendar` key set to something else than `no`), if the issue does not have any validation error, and if the issue is scheduled already.
 
@@ -260,13 +260,17 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 * **instructions**: Proposal has instructions for meeting planners. Check and remove flag once addressed.
 * **irc channel**: IRC channel name was generated from the title. Check and remove flag once addressed.
 
-## Manually validate breakout session issue
+## Manually validate session
 
 This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate a session manually, which is useful if a scheduling conflict was fixed. You will need to provide the issue number of the session to re-validate.
 
-Manual session validation does not synchronize the calendar. Run the "Update TPAC calendar based on sessions info" job to do that.
+Manual session validation does not synchronize the W3C calendar. Run the "Manually update W3C calendar" job to do that.
 
-## Update TPAC calendar based on sessions info
+## Manually validate all sessions
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate the whole schedule, or to re-validate everything. Validation does not touch the W3C calendar. Run the "Manually update W3C calendar" job to do that.
+
+## Manually update W3C calendar
 
 This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to synchronize the contents of the repository with the W3C calendar. Depending on the parameters provided, the job can either synchronize a specific session (identified by its nuber) or the entire list. Synchronizing the entire list may take a few minutes.
 
@@ -274,10 +278,6 @@ The job will typically need to run to fill the calendar in the first place once 
 
 > [!Note]
 Sessions that have validation errors cannot be synchronized with the calendar.
-
-## Validate breakout session grid
-
-This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate the whole schedule, or to re-validate everything.
 
 # Plenary meetings
 
