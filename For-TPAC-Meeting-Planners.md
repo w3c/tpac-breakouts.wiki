@@ -218,15 +218,24 @@ The person who sets up the secrets and variables also needs to set up the labels
 
 For info, the project only needs a `session` label, which is used to distinguish session proposals from any other issues people may raise in the repo. The `session` label is added via the template. You may create labels to manage tracks. These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
 
-# Session validation
+# Jobs for meeting planners
 
-The description of a breakout session needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
+The jobs are used to validate group meetings or breakout session proposals, synchronize the information in the repository and project with the W3C calendar, setup IRC bots, etc.
 
-Jobs validate sessions and report errors, warnings and things to check. These reports are stored using the "Error", "Warning" and "Check" custom project fields, allowing meeting organizers to track what needs fixing. Possible values are described below.
+## Validate breakout session and update calendar
 
+The description of a breakout session or group meeting issue needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
+
+The "Validate breakout session and update calendar" job runs whenever an issue gets created or edited. As its name suggests, its name is twofolds:
+1. Validate the breakout session or group meeting, reporting errors, warnings and things to check in the "Error", "Warnings" and "Check" custom project fields. This allows meeting organizers to track what needs fixing through the project's user interface. Possible values are described below.
+2. Synchronize the information in the issue with the W3C calendar. That step only happens if the project's [short description](#short-description) enables calendar synchronization (`calendar` key set to something else than `no`), if the issue does not have any validation error, and if the issue is scheduled already.
+
+For breakouts events, upon issue creation, the job also adds a message from the bot to thank the session proposer and set expectations.
+
+> [!Note]
 You may use the "Note" custom project field to store meeting planner notes on the session.
 
-## Errors
+### Errors
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
 * **chairs**: Cannot retrieve the W3C account of a session chair. Adjust the `CHAIR_W3CID` variable accordingly.
@@ -235,7 +244,7 @@ You may use the "Note" custom project field to store meeting planner notes on th
 * **irc**: IRC channel conflicts with another session scheduled in the same time slot. Use different IRC channels.
 * **scheduling**: Session scheduled in the same room and at the same time as another session. Pick up another slot or another room.
 
-## Warnings
+### Warnings
 
 * **capacity**: Session room is smaller than requested capacity. Pick up another room if possible.
 * **conflict**: Session scheduled at the same time as another session identified as conflicting. Pick up another slot if possible.
@@ -246,10 +255,29 @@ You may use the "Note" custom project field to store meeting planner notes on th
 
 Some warnings cannot be fixed: a session may have no minutes, there may be too many sessions in a track to avoid scheduling conflicts, there may be no room left to meet the requested capacity, etc. To tell the validation logic to stop reporting a warning, add a `-warning:[value]` instruction to the "Note" custom project field. For instance, to drop the "minutes" warning, add `-warning:minutes` to the "Note" field.
 
-## Checks
+### Checks
 
 * **instructions**: Proposal has instructions for meeting planners. Check and remove flag once addressed.
 * **irc channel**: IRC channel name was generated from the title. Check and remove flag once addressed.
+
+## Manually validate breakout session issue
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate a session manually, which is useful if a scheduling conflict was fixed. You will need to provide the issue number of the session to re-validate.
+
+Manual session validation does not synchronize the calendar. Run the "Update TPAC calendar based on sessions info" job to do that.
+
+## Update TPAC calendar based on sessions info
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to synchronize the contents of the repository with the W3C calendar. Depending on the parameters provided, the job can either synchronize a specific session (identified by its nuber) or the entire list. Synchronizing the entire list may take a few minutes.
+
+The job will typically need to run to fill the calendar in the first place once meeting planners are confident that the schedule is good enough to share.
+
+> [!Note]
+Sessions that have validation errors cannot be synchronized with the calendar.
+
+## Validate breakout session grid
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate the whole schedule, or to re-validate everything.
 
 # Plenary meetings
 
@@ -270,9 +298,25 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 ## Auto scheduling
 
-* Copy GitHub repository variables to local config.json
-* Run "npm ci" in the repo directory for the breakouts.
-* Run "npx suggest-grid" (If you update the tool, run "npm update").
+To create and visualize a schedule, you will need to run tools on your local machine.
+
+Pre-requisites (to be done only once):
+- Install [Node.js](https://nodejs.org/en) (LTS version or a more recent version)
+- Install the [`gh` CLI](https://cli.github.com/)
+- Clone the GitHub repository to a local directory, through `git clone git@github.com:w3c/xxx.git`, replacing `xxx` with the name of the repository you created for the event.
+
+Prepare the environment (you may need to redo some of these steps from time to time):
+* Retrieve the latest version of the repository code otherwise, through `github pull origin main` (depending on the name you gave to the Git remote).
+* Make sure you're logged in for the `gh` CLI, running `gh auth login` and following instructions
+* If you don't have one at hand, create a [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `repo` (`public_repo` is enough if repository is public, not if the repository is private) and `project` scopes, under your GitHub profile ("Settings > Developer Settings").
+* Run "npm ci" in the local directory to install required dependencies.
+* If not already done, create a local `config.json` file in your local repo directory. Make sure the file contains an object with a `GRAPHQL_TOKEN` key set to the Personal Access Token you created. Resulting file should look like: `{ "GRAPHQL_TOKEN": "..." }`
+
+Create a possible schedule and save the result in an HTML page:
+* Run `npx suggest-grid > grid.html`
+
+If the just want to visualize the current schedule in an HTML page:
+* Run `npx view-event > grid.html`
 
 # Cancel a session
 
