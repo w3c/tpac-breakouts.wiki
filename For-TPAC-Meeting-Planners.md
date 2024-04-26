@@ -74,7 +74,7 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
   * Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
   * Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a grid. The list will contain only one option for single day events!
   * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a grid.
-  * If the sessions can be scheduled more than one slot during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
+  * If the sessions can be scheduled more than once during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
   * Add a new `Error` field through the "+ New field" button, field type "Text".
   * Add a new `Warning` field through the "+ New field" button, field type "Text".
   * Add a new `Check` field through the "+ New field" button, field type "Text".
@@ -279,6 +279,129 @@ The job will typically need to run to fill the calendar in the first place once 
 > [!Note]
 Sessions that have validation errors cannot be synchronized with the calendar.
 
+# Local tools for meeting planners
+
+The good thing about jobs is that they can be triggered from the user interface on GitHub without having to install anything. No technical knowledge required! Now, some of the tools have not been turned into jobs yet (including grid scheduling!), and it can sometimes be more convenient to run tools locally for immediate feedback. This section explains how to do so. No need for deep technical expertise, but a bit of familiarity with command-line interfaces, Git and Node.js probably helps.
+
+## Pre-requisites
+
+The following tools must be installed on your computer:
+- [Git](https://git-scm.com/).
+- [Node.js](https://nodejs.org/en) ([current LTS or a more recent version](https://nodejs.org/en/about/previous-releases))
+- The [`gh` CLI](https://cli.github.com/). Make sure you're logged in, running `gh auth login`.
+
+You may now clone the GitHub repository of the event to a local directory and install dependencies, through the following commands (replacing `xxx` with the name of the repository you created for the event):
+
+```bash
+git clone git@github.com:w3c/xxx.git
+cd xxx
+npm ci
+```
+
+> [!Note]
+You do not need to clone the `w3c/tpac-breakouts` repository. The tools are installed as dependencies.
+
+Next, you need to create a [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic), with `repo` (`public_repo` is enough if repository is public, not if the repository is private) and `project` scopes. This can be done through your profile page on GitHub (under "Settings > Developer Settings").
+
+Save the token to a local `config.json` file in the directory where you cloned the repository. The file should look like:
+
+```json
+{
+    "GRAPHQL_TOKEN": "..."
+}
+```
+
+Tools tend to evolve rapidly. To make sure that you're using the latest version of the tools, we recommend that you refresh the contents of the repository and re-install dependencies before you run the tools:
+
+```bash
+git pull origin main
+npm ci
+```
+
+If you want to bump the version of the tools used by the repository yourself, you may run:
+
+```bash
+npm update
+git add package-lock.json
+git commit -m "Bump tools"
+git push origin main
+```
+
+## Visualize the current schedule
+
+For breakouts events, the project views ("By room", "By slot") are useful to visualize the current schedule. These views are totally useless for group meetings events though, because the schedule of a group needs to be captured in the `meeting` field in that case, which is an opaque string for GitHub. The `view-event` tool can be used to create an HTML page that contains the current schedule, and additional information about sessions.
+
+To run the tool and save the result to a `grid.html` file:
+
+```bash
+npx view-event > grid.html
+```
+
+## Create a schedule
+
+The `suggest-grid` tool creates a possible schedule grid for the event. The tool reports an HTML page that contains the resulting grid and additional information about sessions. The tool does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`meeting`, `room`, `day`, `slot`) on GitHub.
+
+Internally, the tool starts by randomizing the list of issues. This is done both to give equal weight to issues (no reason why first created issues would take precedence for instance) and to suggest different schedules with each and every run. The tool reports the short string that was used to seed this randomizing process. To make the tool deterministic and re-create the same schedule, just pass the same seed to the tool.
+
+> [!Note]
+Passing the seed just guarantees that the sessions will be listed in a particular order at the beginning of the scheduling process. The created schedule may differ if other changes were made in between runs. For example, if a conflict was fixed or an additional issue created.
+
+Some examples:
+
+* Run `npx suggest-grid > grid.html` to create a schedule locally and save the HTML page to a file.
+* Run `npx suggest-grid all none false myseed` to create a schedule locally with the seed `myseed` that preserves meetings information already assigned to session issues.
+* Run `npx suggest-grid all none apply myseed` to create a schedule with the seed `myseed` that preserves meetings information already assigned to session issues, and to update the session issues with the created schedule.
+
+## Validate a session
+
+The `validate-session` tool is the tool run by the [Manually validate session](#manually-validate-session) job. To run it, just pass the session issue number.
+
+```bash
+npx validate-session 61
+```
+
+## Validate all sessions
+
+The `validate-grid` tool is the tool run by the [Manually validate all sessions](#manually-validate-all-sessions) job. By default, the tool only validates the schedule but you may tell it to validate everything.
+
+```bash
+npx validate-grid
+npx validate-grid everything
+```
+
+## Update W3C calendar
+
+The `update-calendar` tool is the tool run by the [Manually update W3C calendar](#manually-update-w3c-calendar) job. It allows you to synchronize the contents of the GitHub repository with the W3C calendar.
+
+The tool may synchronize a specific session, or all of them. You may also pass a calendar status (`draft`, `tentative` or `confirmed`) to override the project's `calendar` setting.
+
+To interact with the W3C calendar, the tool needs to be able to impersonate you. For that to be possible, you need to set two environment variables locally (either as real environment variables or as entries in the `config.json` file):
+* `W3C_LOGIN` with your W3C login
+* `W3C_PASSWORD` with your W3C password
+
+> [!Note]
+Writing down your W3C password in plain text is obviously not a fantastic feature. We'll try to improve tools. In the meantime, take care of your credentials!
+
+
+```bash
+npx update-calendar 61
+npx update-calendar all
+npx update-calendar 42 tentative
+npx update-calendar all confirmed
+```
+
+## List session chairs
+
+The `list-chairs` tool returns information about session chairs, including W3C IDs, and emails whenever possible. This tool is only useful for breakouts events. The tool returns private information about session chairs (email, mapping between GitHub account and W3C ID). That information is retrieved from team-only pages on the W3C web site. As with the [Update W3C calendar](#update-w3c-calendar), this means that you need to set two environment variables locally (either as real environment variables or as entries in the `config.json` file) so that the tool can impersonate you when it accesses the team-only pages:
+* `W3C_LOGIN` with your W3C login
+* `W3C_PASSWORD` with your W3C pasword
+
+To get the list:
+
+```bash
+npx list-chairs
+```
+
 # Plenary meetings
 
 To enable plenary meetings at the event (larger and broader audience, to raise awareness on a series of sessions):
@@ -293,30 +416,6 @@ The scheduler will automatically assign a plenary meeting to an available slot a
 The scheduler will create one calendar event per plenary meeting, linked from all sessions in the plenary meeting.
 
 Sessions in a plenary meeting are listed in the agenda of the calendar event in the order of their issue number. To specify a different order, add `order: [pos]` instructions to the "Note" custom project field of each session in the plenary, where `order: 1` signals the first position (sessions without an explicit order are listed last, in the order of their issue number).
-
-# Create a schedule
-
-## Auto scheduling
-
-To create and visualize a schedule, you will need to run tools on your local machine.
-
-Pre-requisites (to be done only once):
-- Install [Node.js](https://nodejs.org/en) (LTS version or a more recent version)
-- Install the [`gh` CLI](https://cli.github.com/)
-- Clone the GitHub repository to a local directory, through `git clone git@github.com:w3c/xxx.git`, replacing `xxx` with the name of the repository you created for the event.
-
-Prepare the environment (you may need to redo some of these steps from time to time):
-* Retrieve the latest version of the repository code otherwise, through `github pull origin main` (depending on the name you gave to the Git remote).
-* Make sure you're logged in for the `gh` CLI, running `gh auth login` and following instructions
-* If you don't have one at hand, create a [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic) with `repo` (`public_repo` is enough if repository is public, not if the repository is private) and `project` scopes, under your GitHub profile ("Settings > Developer Settings").
-* Run "npm ci" in the local directory to install required dependencies.
-* If not already done, create a local `config.json` file in your local repo directory. Make sure the file contains an object with a `GRAPHQL_TOKEN` key set to the Personal Access Token you created. Resulting file should look like: `{ "GRAPHQL_TOKEN": "..." }`
-
-Create a possible schedule and save the result in an HTML page:
-* Run `npx suggest-grid > grid.html`
-
-If the just want to visualize the current schedule in an HTML page:
-* Run `npx view-event > grid.html`
 
 # Cancel a session
 
