@@ -6,8 +6,9 @@ The tools in this repository can be used to organize:
 
 At a high level, the tools support the following flow:
 
-* Proposals by the community for a set of meetings.
-* Schedulings of all those proposed meetings, assigning them to rooms/dates/time slots, doing a "best fit" between the preferences of the proponents and available resources (e.g., available rooms and their capacities). The tool supports both "automatic scheduling" mode and manual overrides.
+* Proposals for meetings from the community.
+* Validation of the information provided in these proposals.
+* Scheduling of all those proposed meetings, assigning them to rooms/dates/time slots, doing a "best fit" between the preferences of the proponents and available resources (e.g., available rooms and their capacities). The tool supports both "automatic scheduling" mode and manual overrides.
 * Pushing the resulting schedule to a W3C calendar.
 * Generating other pages (e.g., for an event site) from the calendar.
 
