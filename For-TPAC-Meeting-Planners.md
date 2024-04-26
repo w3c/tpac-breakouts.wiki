@@ -279,9 +279,27 @@ The job will typically need to run to fill the calendar in the first place once 
 > [!Note]
 Sessions that have validation errors cannot be synchronized with the calendar.
 
+## Manually view current schedule
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to visualize the current schedule in an HTML page.
+
+There is no direct way to create an HTML page as an output of a job on GitHub. To work around that, the job produces what GitHub calls an *artifact*, which is a ZIP file that contains the HTML page and that gets attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
+
+## Manually create a schedule
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to create a schedule for the entire event. The job requires a few parameters to run:
+
+* First parameter describes what previous meeting information the scheduling algorithm needs to preserve. This is useful when there already exists a partial schedule that you would like to complete. Default is to preserve everything.
+* If the first parameter says "preserve everything", second parameter describes exceptions to the rule, sessions for which existing meetings should be discarded.
+* Third parameter sets whether to suggest a schedule (default) or apply it. Applying it updates the information on GitHub. To be done with care once you're confident the schedule looks good!
+* Fourth parameter can be used to set the seed that is used to shuffle the list of sessions at the beginning of the scheduling algorithm. The fourth parameter is useful to re-generate the schedule of a previous run (the seed appears in the generated HTML page).
+
+The job reports the created schedule in an HTML page. As with the [Manually view current schedule](#manually-view-current-schedule) job, there is no direct way to create an HTML page as an output of a job on GitHub, so the job produces an *artifact* attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
+
+
 # Local tools for meeting planners
 
-The good thing about jobs is that they can be triggered from the user interface on GitHub without having to install anything. No technical knowledge required! Now, some of the tools have not been turned into jobs yet (including grid scheduling!), and it can sometimes be more convenient to run tools locally for immediate feedback. This section explains how to do so. No need for deep technical expertise, but a bit of familiarity with command-line interfaces, Git and Node.js probably helps.
+The good thing about jobs is that they can be triggered from the user interface on GitHub without having to install anything. No technical knowledge required! Now, some of the tools have not been turned into jobs yet, and it can sometimes be more convenient to run tools locally for immediate feedback. This section explains how to do so. No need for deep technical expertise, but a bit of familiarity with command-line interfaces, Git and Node.js probably helps.
 
 ## Pre-requisites
 
@@ -331,6 +349,8 @@ git push origin main
 
 For breakouts events, the project views ("By room", "By slot") are useful to visualize the current schedule. These views are totally useless for group meetings events though, because the schedule of a group needs to be captured in the `meeting` field in that case, which is an opaque string for GitHub. The `view-event` tool can be used to create an HTML page that contains the current schedule, and additional information about sessions.
 
+The `view-event` tool is the tool run by the [Manually view current schedule](#manually-view-current-schedule) job.
+
 To run the tool and save the result to a `grid.html` file:
 
 ```bash
@@ -340,6 +360,8 @@ npx view-event > grid.html
 ## Create a schedule
 
 The `suggest-grid` tool creates a possible schedule grid for the event. The tool reports an HTML page that contains the resulting grid and additional information about sessions. The tool does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`meeting`, `room`, `day`, `slot`) on GitHub.
+
+The `suggest-grid` tool is the tool run by the [Manually create a schedule](#manually-create-a-schedule) job.
 
 Internally, the tool starts by randomizing the list of issues. This is done both to give equal weight to issues (no reason why first created issues would take precedence for instance) and to suggest different schedules with each and every run. The tool reports the short string that was used to seed this randomizing process. To make the tool deterministic and re-create the same schedule, just pass the same seed to the tool.
 
