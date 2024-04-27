@@ -162,7 +162,7 @@ Naming suggestions:
 
 Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through "Settings > Collaborators and teams" menu.
 
-## Copy the code to the repo
+### Copy the code to the repo
 
 Latest version of the code should be in past year's repository. Get it from there. You should typically end up with the following structure:
 
