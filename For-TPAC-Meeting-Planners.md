@@ -211,9 +211,44 @@ For both Secrets and Actions:
 
 * Create a new repository variable named `PROJECT_NUMBER` set to the number of the project you created. That number appears in the URL of the project's pages, e.g., `https://github.com/orgs/w3c/projects/xx`
 * (Optional) Create a new repository variable named `PROJECT_OWNER` set to the name of the repository owner. Default value if this variable is not defined is `w3c` which should be what you need.
-* Create a new repository variable named `CHAIR_W3CID` initially set to `{}`. That variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity.
-* Create a new repository variable named `ROOM_ZOOM` initially set to `{}`. That variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `url`, `id` and `passcode` properties.
+* Create a new repository variable named `CHAIR_W3CID` initially set to `{}`.
+* Create a new repository variable named `ROOM_ZOOM` initially set to `{}`.
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
+
+For a breakouts event, the `CHAIR_W3CID` variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity, or because the person does not have a GitHub identity. If the person does not have a W3C account, use a `-1` value (or a string) to tell the code to ignore the problem. For example:
+
+```json
+{
+  "tidoust": 41989,
+  "Simone's cat": -1
+}
+```
+
+For group meetings, the `CHAIR_W3CID` variable is to contain the mapping between group names and their W3C IDs, when that mapping cannot be determined automatically, either because the name of the group is not exactly the same as the name of the group in the W3C database (and you do not want to use the real name for some reason) or because the group is not a W3C group, such as "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists". Use a `-1` value (or a string) for the latter case. For example:
+
+```json
+{
+  "PING": 52497,
+  "Web Platform Tests": -1,
+  "W3C Chapters and Evangelists": "BFF"
+}
+```
+
+You will typically need to adjust the `CHAIR_W3CID` variable over time, as new sessions or group meetings get created.
+
+The `ROOM_ZOOM` variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `link`, `id` and `passcode` properties. For example:
+
+```json
+{
+  "Ukulele": {
+    "id": "111 111 1111",
+    "passcode": "w3crocks",
+    "link": "https://w3c.zoom.us/j/11111111111?pwd=blahblahblahblahblah"
+  }
+}
+```
+
+The `ROOM_ZOOM` variable can be completed closer to the event. It is used to add Zoom links to the calendar entries.
 
 #### Initialize labels
 
@@ -246,11 +281,15 @@ You may use the "Note" custom project field to store meeting planner notes on th
 ### Errors
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
-* **chairs**: Cannot retrieve the W3C account of a session chair. Adjust the `CHAIR_W3CID` variable accordingly.
+* **group conflict**: Session scheduled at the same time as another session with an overlapping group. Adjust schedule.
+* **chairs**: Cannot retrieve the W3C account of a session chair. Look for the chair in the [W3C user database](https://www.w3.org/admin/users/list) and [adjust the `CHAIR_W3CID` variable](#variables-tab) accordingly.
+* **groups**: Two possibilities: either the group(s) cannot be identified from the session title, or the group already had a dedicated issue. For the former case, look for the group in the [W3C database](https://www.w3.org/admin/dashboard) and [adjust the `CHAIR_W3CID` variable](#variables-tab) accordingly. For the latter case, close the duplicate issue and re-validate.
 * **conflict**: One of the issues listed as a conflicting session is not a breakout session proposal. Drop it from the list.
-* **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description.
+* **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description, making sure that it respects the structure imposed by the issue template.
 * **irc**: IRC channel conflicts with another session scheduled in the same time slot. Use different IRC channels.
-* **scheduling**: Session scheduled in the same room and at the same time as another session. Pick up another slot or another room.
+* **scheduling**: Session scheduled in the same room and at the same time as another session. Error also reported for plenary meetings when they are not scheduled in the plenary room or when there are too many sessions scheduled in the same plenary meeting. Pick up another slot or another room.
+* **meeting format**: The `meeting` string could not be parsed as a list of meetings. Fix the string.
+* **meeting duplicate**: The `meeting` string contains two meetings that are at the exact same time. Remove the duplicate.
 
 ### Warnings
 
@@ -260,6 +299,8 @@ You may use the "Note" custom project field to store meeting planner notes on th
 * **minutes**: No link to the minutes whereas session is past. Check with session chairs.
 * **minutes origin**: Minutes are not stored on `www.w3.org` or `lists.w3.org`. Publish minutes on W3C's web site.
 * **track**: Session scheduled at the same time as another session in the same track. Pick up another slot if possible.
+* **times**: Session scheduled at different times than requested ones in the session description. Make sure that everyone is fine with the schedule.
+* **plenary**: Session scheduled in parallel with a plenary meeting. Make sure that is intended.
 
 Some warnings cannot be fixed: a session may have no minutes, there may be too many sessions in a track to avoid scheduling conflicts, there may be no room left to meet the requested capacity, etc. To tell the validation logic to stop reporting a warning, add a `-warning:[value]` instruction to the "Note" custom project field. For instance, to drop the "minutes" warning, add `-warning:minutes` to the "Note" field.
 
