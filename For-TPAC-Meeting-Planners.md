@@ -70,56 +70,64 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
 
 ## Create the GitHub project
 
-* Create the project
-  * Go to the [list of W3C projects](https://github.com/orgs/w3c/projects/)
-  * Click on the "New project" button
-  * Set a project name. The type of project does not matter much. A "Table" project is fine. Naming suggestions: `TPAC YYYY meetings`, `TPAC YYYY breakout sessions` or `Breakouts Day YYYY`, with `YYYY` the current year, depending on the event being organized.
-* Adjust project settings
-  * Go to the project's settings through the hamburger menu icon on the right.
-  * Edit the project's short description as [described below](#short-description). This information is used by tools.
-  * Consider making the project public through the "Danger zone". That is not mandatory. Experience suggests that proposers do not really like to see internals, especially if these internals include validation errors and warnings.
-  * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
-  * Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
-  * Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a grid. The list will contain only one option for single day events!
-  * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a grid.
-  * If the sessions can be scheduled more than once during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
-  * Add a new `Error` field through the "+ New field" button, field type "Text".
-  * Add a new `Warning` field through the "+ New field" button, field type "Text".
-  * Add a new `Check` field through the "+ New field" button, field type "Text".
-  * Add a new `Note` field through the "+ New field" button, field type "Text".
-* Create views (views are not mandatory but may prove useful):
-  * Rename the default view `By room`
-    * Make sure layout is "Board"
-    * Under "Configuration", set "Column by" to be `Room`. Sort by `Slot`
-    * Make `Labels` a visible field; unselect `Room`
-    * Note the view is going to be essentially useless if you created a `Meeting` field.
-  * Create a `By slot` view
-    * Make sure layout is "Board"
-    * Under "Configuration", set "Column by" to be `Slot`. Sort by `Room`
-    * Make `Labels` a visible field; select `Room` and `Labels`
-    * Note the view is going to be essentially useless if you created a `Meeting` field.
-  * Create a `Flat list` view
-    * Make sure layout is "Table"
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Note`
-  * Note that you may use "Duplicate view" to speed up the creation of the last views a bit
-  * Create an `Errors` view
-    * Make sure layout is "Table"
-    * Under "Configuration", set "Group by" to be "Error"
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
-  * Create a `Warnings` view
-    * Make sure layout is "Table"
-    * Under "Configuration", set "Group by" to be "Warning"
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
-  * Create a `Checks` view
-    * Make sure layout is "Table"
-    * Under "Configuration", set "Group by" to be "Check"
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`
-  * Create a `Notes` view
-    * Make sure layout is "Table"
-    * Adjust column headings to show `Title`, `Room`, `Slot`, `Labels`, `Error`, `Warning`, `Check`, `Notes`
-    * Fields: Title, Note, Warning
-    * Under "Configuration", set "Sort by" to be "Note"
-  * Be sure to Save views as you create them
+### Create the project
+
+* Go to the [list of W3C projects](https://github.com/orgs/w3c/projects/)
+* Click on the "New project" button
+* Set a project name. The type of project does not matter much. A "Table" project is fine. Naming suggestions: `TPAC YYYY meetings`, `TPAC YYYY breakout sessions` or `Breakouts Day YYYY`, with `YYYY` the current year, depending on the event being organized.
+
+### Adjust project settings
+
+* Go to the project's settings through the hamburger menu icon on the right.
+* Edit the project's short description as [described below](#short-description). This information is used by tools.
+* Consider making the project public through the "Danger zone". That is not mandatory. Experience suggests that proposers do not really like to see internals, especially if these internals include validation errors and warnings.
+* Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
+* Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
+* Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a grid. The list will contain only one option for single day events!
+* Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a grid.
+* If the sessions can be scheduled more than once during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
+* Add a new `Error` field through the "+ New field" button, field type "Text".
+* Add a new `Warning` field through the "+ New field" button, field type "Text".
+* Add a new `Check` field through the "+ New field" button, field type "Text".
+* Add a new `Note` field through the "+ New field" button, field type "Text".
+
+### Create views
+
+Views are not mandatory but are useful to manually adjust the schedule and to keep track of validation errors and warnings. Additionally, for breakouts events, the "By room" and "By slot" views can prove useful to take a peak at the current schedule. There is unfortunately no way to visualize the current schedule from project views for group meetings. You will have to use the [Manually view current schedule](#manually-view-current-schedule) job instead.
+
+To start with, rename the default view `Flat list` and make sure its layout is "Table". Adjust column headings:
+* For a breakouts event, show `Title`, `Labels`, `Room`, `Day`, `Slot`, `Error`, `Warning`, `Check`, `Note`.
+* For group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Error`, `Warning`, `Check`, `Note`.
+
+> [!Note]
+You may use the "Duplicate view" option from the "View options" menu of the `Flat list` view to speed up the creation of the following "Table" views.
+
+Create additional "Table" views:
+* Create an `Errors` view
+  * Under "Configuration", set "Group by" to be "Error"
+  * Adjust column headings as for the `Flat list` view
+* Create a `Warnings` view
+  * Under "Configuration", set "Group by" to be "Warning"
+  * Adjust column headings as for the `Flat list` view
+* Create a `Checks` view
+  * Under "Configuration", set "Group by" to be "Check"
+  * Adjust column headings as for the `Flat list` view
+* Create a `Notes` view
+  * Under "Configuration", set "Sort by" to be "Note"
+  * Adjust column headings as for the `Flat list` view
+
+For a breakouts event, you may also create the following views:
+* Create a `By room` view
+  * Make sure layout is "Board"
+  * Under "Configuration", set "Column by" to be `Room`. Sort by `Slot`
+  * Make `Labels` a visible field; unselect `Room`
+* Create a `By slot` view
+  * Make sure layout is "Board"
+  * Under "Configuration", set "Column by" to be `Slot`. Sort by `Room`
+  * Make `Labels` a visible field; select `Room` and `Labels`
+
+> [!Note]
+Be sure to "Save" views as you create them!
 
 ### Short description
 
