@@ -424,6 +424,31 @@ Some examples:
 * Run `npx suggest-grid all none false myseed` to create a schedule locally with the seed `myseed` that preserves meetings information already assigned to session issues.
 * Run `npx suggest-grid all none apply myseed` to create a schedule with the seed `myseed` that preserves meetings information already assigned to session issues, and to update the session issues with the created schedule.
 
+### Test schedule changes
+
+The `suggest-grid` tool may also be used to test changes that you might be tempted to make to an existing schedule. This proves very useful in practice because it is very easy to introduce conflicts when adjusting a schedule (see [How to](#how to)). To test changes, pass in a changes file as third parameter, for example:
+
+```bash
+npx suggest-grid all none changes.yml
+```
+
+But first you will need to create a suitable `changes.yml` file. That YAML file needs to contain the list of sessions for which you would like to change something, along with the list of changes that you would like to make. Session are identified by their issue number. Possible changes are field names followed by the new value. To reset all fields before applying the changes, add `reset: all`. To reset a particular field, mention it in the value the `reset` key. The following example changes the room and meetings of session `#18`, and resets all fields of session `#42` and sets a couple of meetings for it.
+
+```yaml
+18
+  room: Bambu
+  meeting:
+    - Monday, 09:30
+    - Monday, 11:00
+42
+  reset: all
+  meeting:
+    - Tuesday, 09:30, Ficus
+    - Tuesday, 11:00, Salon Ecija
+```
+
+The tool will apply these changes to the schedule it creates, and validate and report the resulting schedule. Once you are satisfied with the changes, you may apply them (manually, using project views).
+
 ## Validate a session
 
 The `validate-session` tool is the tool run by the [Manually validate session](#manually-validate-session) job. To run it, just pass the session issue number.
@@ -474,7 +499,52 @@ To get the list:
 npx list-chairs
 ```
 
-# Plenary meetings
+# How to
+
+## How to adjust the schedule for a breakouts event
+
+In a breakouts event, a session is scheduled when its `Room`, `Day` and `Slot` project fields are set. You may view and edit the fields through the project views. The project fields also appear on the right side of an issue on GitHub (or at the bottom on narrow screens).
+
+Updating the `Room`, `Day` or `Slot` field of a session effectively changes the schedule. Once you are done with the edits, you will need to:
+
+* re-validate the schedule, using the [Manually validate all sessions](#manually-validate-all-sessions) job. You may ask the job to only validate "scheduling".
+* propagate the updates to the W3C calendar, using the [Manually update W3C calendar](#manually-update-w3c-calendar) job.
+
+> [!Note]
+It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
+
+## How to adjust the schedule for group meetings
+
+For group meetings, a session is scheduled when its `Meeting` project field  is set to a valid list of meetings. You may view and edit the field through the project views. The `Meeting` field also appears on the right side of an issue on GitHub (or at the bottom on narrow screens).
+
+A valid list of meetings is a set of entries separated by `;` where each entry describes a room, day, and slot, separated by a comma. The order of entries in the list does not matter. The order of the room, day, and slot in each entry does not matter either. Spaces are not significant. The day may be specified as the day's label (e.g., "Monday") or using the date (e.g., "2023-09-11"). The slot may be specified through its full name (e.g., "11:00 - 12:00") but stating the slot's start time (e.g., "11:00") is enough.
+
+Some examples for an event with days "Monday (2023-09-11)", "Tuesday (2023-09-12)":
+* `Monday, 09:30, Salon Ecija`: one meeting on Monday at 09:30 in Salon Ecija
+* `2023-09-11, 09:30 - 11:00, Salon Ecija`: same as above
+* `Ficus,11:00,Monday; Tuesday,09:30,Bambu`: two meetings, one on Monday at 11:00 in Ficus, the other on Tuesday at 09:30 in Bambu
+
+The `Room`, `Day` and `Slot` project fields may still be used for group meetings but they just set the value to use when an entry in the `Meeting` field does not specify it. The `Room` field is particularly useful as groups tend to stay in the same room. It allows you to quickly visualize the room that a group will use, and to simplify the `Meeting` string. Beware though, if a group needs to use more than one room, the `Room` field will no longer show anything useful. For your own sanity, setting the `Day` and `Slot` fields for group meetings is **not** recommended. For example, if a group meets in "Bambu" on Monday and Tuesday mornings, you may want to end up with the following fields:
+
+* Room: `Bambu`
+* Meeting: `Monday, 09:30; Monday, 11:00; Tuesday, 09:30; Tuesday, 11:00`
+
+The above example creates the exact same meetings as if you had not set the `Room` field and had set the `Meeting` field to `Monday, 09:30, Bambu; Monday, 11:00, Bambu; Tuesday, 09:30, Bambu; Tuesday, 11:00, Bambu`.
+
+All individual slots need to be specified. In other words, there is no shortcut mechanism that can be used to say "the group meets throughout Monday". You need to list all Monday slots in the `Meeting` field. The synchronization with the W3C calendar is smart enough to combine contiguous slots in the same day into one and only calendar entry. For example, if there are 4 slots per day, starting at 09:30 and ending at 18:30, and the `Meeting` field lists them all for Monday, the code will only generate one calendar entry for the group on Monday from 09:30 to 18:30.
+
+Updating the `Meeting`, `Room` (`Day` and `Slot` as well, but that is not recommended) fields of a group session effectively changes the schedule. Once you are done with the edits, you will need to:
+
+* re-validate the schedule, using the [Manually validate all sessions](#manually-validate-all-sessions) job. You may ask the job to only validate "scheduling".
+* propagate the updates to the W3C calendar, using the [Manually update W3C calendar](#manually-update-w3c-calendar) job.
+
+> [!Note]
+It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
+
+## How to enable plenary meetings
+
+> [!Note]
+Changes made to the tools to handle group meetings partially broke the plenary meeting mechanism. If you need plenary meetings for your event, ask François ([**@tidoust**](https://github.com/tidoust)) to stop procrastinating.
 
 To enable plenary meetings at the event (larger and broader audience, to raise awareness on a series of sessions):
 
