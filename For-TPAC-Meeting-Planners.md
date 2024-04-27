@@ -252,14 +252,9 @@ The `ROOM_ZOOM` variable can be completed closer to the event. It is used to add
 
 #### Initialize labels
 
-The person who sets up the secrets and variables also needs to set up the labels.
+Go to the list of labels for the repository you created (through "Issues > Labels") and create a `session` label. The `session` label is used to distinguish session proposals from any other issues people may raise in the repo. The `session` label is added via the template.
 
-* Make sure that the `GRAPHQL_TOKEN` is set (see above)
-* Go the repo's "Actions" tab
-* Select the "Initialize labels" job
-* Run the job (on the `main` branch) through the "Run workflow" menu to setup the list of labels in the repo used to flag issues as session proposals.
-
-For info, the project only needs a `session` label, which is used to distinguish session proposals from any other issues people may raise in the repo. The `session` label is added via the template. You may create labels to manage tracks. These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
+You may create labels to manage tracks. These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
 
 # Jobs for meeting planners
 
