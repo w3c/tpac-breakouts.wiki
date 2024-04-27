@@ -96,6 +96,7 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
 Views are not mandatory but are useful to manually adjust the schedule and to keep track of validation errors and warnings. Additionally, for breakouts events, the "By room" and "By slot" views can prove useful to take a peak at the current schedule. There is unfortunately no way to visualize the current schedule from project views for group meetings. You will have to use the [Manually view current schedule](#manually-view-current-schedule) job instead.
 
 To start with, rename the default view `Flat list` and make sure its layout is "Table". Adjust column headings:
+
 * For a breakouts event, show `Title`, `Labels`, `Room`, `Day`, `Slot`, `Error`, `Warning`, `Check`, `Note`.
 * For group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Error`, `Warning`, `Check`, `Note`.
 
@@ -103,6 +104,7 @@ To start with, rename the default view `Flat list` and make sure its layout is "
 You may use the "Duplicate view" option from the "View options" menu of the `Flat list` view to speed up the creation of the following "Table" views.
 
 Create additional "Table" views:
+
 * Create an `Errors` view
   * Under "Configuration", set "Group by" to be "Error"
   * Adjust column headings as for the `Flat list` view
@@ -116,7 +118,11 @@ Create additional "Table" views:
   * Under "Configuration", set "Sort by" to be "Note"
   * Adjust column headings as for the `Flat list` view
 
+> [!Note]
+Be sure to "Save" views as you create them!
+
 For a breakouts event, you may also create the following views:
+
 * Create a `By room` view
   * Make sure layout is "Board"
   * Under "Configuration", set "Column by" to be `Room`. Sort by `Slot`
@@ -126,8 +132,10 @@ For a breakouts event, you may also create the following views:
   * Under "Configuration", set "Column by" to be `Slot`. Sort by `Room`
   * Make `Labels` a visible field; select `Room` and `Labels`
 
-> [!Note]
-Be sure to "Save" views as you create them!
+The "By room" and "By slot" views are only partially editable. Due to GitHub:
+
+* In the "By room" view, you can move sessions from room to room, but you cannot reorder the slot times.
+* In the "By slot" view, you can move sessions from slot to slot, but you cannot change the room.
 
 ### Short description
 
@@ -145,16 +153,6 @@ Examples of descriptions:
 * `meeting: TPAC 2023, timezone: Europe/Madrid`: breakouts event in Spain, calendar updates disabled
 * `meeting: TPAC 2024, timezone: America/Los_Angeles, type: group, calendar: confirmed`: group meeting on the West Coast, calendar entries to be confirmed.
 * `meeting: W3C Breakouts Day 2024, timezone: Etc/UTC, calendar: tentative, rooms: hide, plenary room: Ukulele, plenary holds: 3`: virtual breakouts event, tentative calendar entries without room info, plenary room name is Ukulele and can hold 3 sessions per slot.
-
-### Using views to organize sessions
-
-Due to GitHub:
-
-* In the Room view, you can move sessions from room to room, but you cannot reorder the slot times.
-* In the Slot view, you can move sessions from slot to slot, but you cannot change the room.
-
-> [!Note]
-If you created a `Meeting` field, in other words, if a session or group can meet during more than one slot, the views are going to be useless to review the grid. See below for an alternate mechanism.
 
 ### Other notes on the project
 
