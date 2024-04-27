@@ -93,7 +93,7 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
 
 ### Create views
 
-Views are not mandatory but are useful to manually adjust the schedule and to keep track of validation errors and warnings. Additionally, for breakouts events, the "By room" and "By slot" views can prove useful to take a peak at the current schedule. There is unfortunately no way to visualize the current schedule from project views for group meetings. You will have to use the [Manually view current schedule](#manually-view-current-schedule) job instead.
+Views are not mandatory but are useful to manually [adjust the schedule](#how-to-adjust-the-schedule) and to keep track of validation errors and warnings. Additionally, for breakouts events, the "By room" and "By slot" views can prove useful to take a peak at the current schedule. There is unfortunately no way to visualize the current schedule from project views for group meetings. You will have to use the [Manually view current schedule](#manually-view-current-schedule) job instead.
 
 To start with, rename the default view `Flat list` and make sure its layout is "Table". Adjust column headings:
 
@@ -282,14 +282,14 @@ You may use the "Note" custom project field to store meeting planner notes on th
 ### Errors
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
-* **group conflict**: Session scheduled at the same time as another session with an overlapping group. Adjust schedule.
+* **group conflict**: Session scheduled at the same time as another session with an overlapping group. [Adjust the groups schedule](#how-to-adjust-the-schedule-for-group-meetings).
 * **chairs**: Cannot retrieve the W3C account of a session chair. Look for the chair in the [W3C user database](https://www.w3.org/admin/users/list) and [adjust the `CHAIR_W3CID` variable](#variables-tab) accordingly.
 * **groups**: Two possibilities: either the group(s) cannot be identified from the session title, or the group already had a dedicated issue. For the former case, look for the group in the [W3C database](https://www.w3.org/admin/dashboard) and [adjust the `CHAIR_W3CID` variable](#variables-tab) accordingly. For the latter case, close the duplicate issue and re-validate.
 * **conflict**: One of the issues listed as a conflicting session is not a breakout session proposal. Drop it from the list.
 * **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description, making sure that it respects the structure imposed by the issue template.
 * **irc**: IRC channel conflicts with another session scheduled in the same time slot. Use different IRC channels.
-* **scheduling**: Session scheduled in the same room and at the same time as another session. Error also reported for plenary meetings when they are not scheduled in the plenary room or when there are too many sessions scheduled in the same plenary meeting. Pick up another slot or another room.
-* **meeting format**: The `meeting` string could not be parsed as a list of meetings. Fix the string.
+* **scheduling**: Session scheduled in the same room and at the same time as another session. Error also reported for plenary meetings when they are not scheduled in the plenary room or when there are too many sessions scheduled in the same plenary meeting. Pick up another slot or another room for the session.
+* **meeting format**: The `meeting` string could not be parsed as a list of meetings. Fix the string (see [How to adjust the schedule for group meetings](#how-to-adjust-the-schedule-for-group-meetings)).
 * **meeting duplicate**: The `meeting` string contains two meetings that are at the exact same time. Remove the duplicate.
 
 ### Warnings
@@ -426,7 +426,7 @@ Some examples:
 
 ### Test schedule changes
 
-The `suggest-grid` tool may also be used to test changes that you might be tempted to make to an existing schedule. This proves very useful in practice because it is very easy to introduce conflicts when adjusting a schedule (see [How to](#how to)). To test changes, pass in a changes file as third parameter, for example:
+The `suggest-grid` tool may also be used to test changes that you might be tempted to make to an existing schedule. This proves very useful in practice because it is very easy to introduce conflicts when [adjusting a schedule](#how-to-adjust-the-schedule)). To test changes, pass in a changes file as third parameter, for example:
 
 ```bash
 npx suggest-grid all none changes.yml
@@ -501,7 +501,18 @@ npx list-chairs
 
 # How to
 
-## How to adjust the schedule for a breakouts event
+## How to use these tools overall
+
+1. [Set things up](#setting-up-the-github-repository-and-project-for-the-event). At this stage, you should not try to enable synchronization with the W3C calendar (i.e., do not set the `calendar` setting in the [short description](#short-description)): there is nothing to schedule, there is no schedule, and you would not want to publicize it in any case.
+2. Collect breakouts/groups session proposals as open issues. Look for validation problems in project views and fix them (formatting problems, unknown groups or chairs, etc.).
+3. [Create and apply a first schedule grid](#manually-create-a-schedule). You may want to create and review multiple grids before you apply one! Fix conflicts when they arise. [Adjust the schedule](#how-to-adjust-the-schedule) as needed.
+4. Once you are happy with the schedule, you may want to enable synchronization with the W3C calendar. Set the `calendar` setting to `draft` first, [update the W3C calendar](#manually-update-w3c-calendar). Make sure the entries look good. Then set the setting to `tentative`, and update the W3C calendar again ("draft" calendar entries can be deleted, "tentative" calendar entries can only be canceled). If you do not want to propogate room names to the W3C calendar initially, add `rooms: hide` to the project's description.
+5. From then on, you can continue to adjust things: create new issues, change schedule, etc. At any time, you can [visualize the current schedule](#manually-view-current-schedule). Note [canceling a session](#cancel-a-session) is not automated yet and requires manual interventation to cancel calendar entries that might have already been created.
+6. Set the `calendar` setting to `confirmed` once you are confident that the schedule will not change anymore and [update the W3C calendar](#manually-update-w3c-calendar) again.
+
+## How to adjust the shedule
+
+### How to adjust the schedule for a breakouts event
 
 In a breakouts event, a session is scheduled when its `Room`, `Day` and `Slot` project fields are set. You may view and edit the fields through the project views. The project fields also appear on the right side of an issue on GitHub (or at the bottom on narrow screens).
 
@@ -513,7 +524,7 @@ Updating the `Room`, `Day` or `Slot` field of a session effectively changes the 
 > [!Note]
 It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
 
-## How to adjust the schedule for group meetings
+### How to adjust the schedule for group meetings
 
 For group meetings, a session is scheduled when its `Meeting` project field  is set to a valid list of meetings. You may view and edit the field through the project views. The `Meeting` field also appears on the right side of an issue on GitHub (or at the bottom on narrow screens).
 
