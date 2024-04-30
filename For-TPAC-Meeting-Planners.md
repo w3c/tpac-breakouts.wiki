@@ -557,6 +557,21 @@ Updating the `Meeting`, `Room` (`Day` and `Slot` as well, but that is not recomm
 > [!Note]
 It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
 
+## How to set the title of group meeting issues
+
+For a single group meeting, the issue title must be the name of the group that will meet, as it appears in the [W3C database](https://www.w3.org/admin/dashboard), group type included (e.g., `Community Group`, `Working Group`). The group type may be abbreviated (`BG`, `CG`, `IG`, `WG`) to keep the title shorter. Casing does not matter.
+
+For a joint meeting, the title must be the list of group names separated by a comma, `and` or `&`. The title must also end with `joint meeting`. Casing also does not matter.
+
+For example:
+
+* `Second Screen CG`
+* `WebTransport Working Group`
+* `Media WG & Web Real-Time Communitcations WG joint meeting`
+* `JSON for linking data CG, Web of Things WG, RDF Dataset Canonicalization and Hash WG Joint Meeting`
+
+Session validation fails when the name of a group cannot be identified as an existing W3C group. If the group is supposed to be a W3C group, check the group name and type against the [W3C database](https://www.w3.org/admin/dashboard) and fix the name accordingly. If the group is not a W3C group ("Web Platform Tests", "WHATWG") but should meet nevertheless, add the group to the `CHAIR_W3CID` variable to tell the validation logic that this is normal. See [Variables tab](#variables-tab) for details.
+
 ## How to enable plenary meetings
 
 > [!Note]
