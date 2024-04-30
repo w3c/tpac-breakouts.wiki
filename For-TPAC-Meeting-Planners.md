@@ -93,7 +93,7 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
 
 ### Create views
 
-Views are not mandatory but are useful to manually [adjust the schedule](#how-to-adjust-the-schedule) and to keep track of validation errors and warnings. Additionally, for breakouts events, the "By room" and "By slot" views can prove useful to take a peak at the current schedule. There is unfortunately no way to visualize the current schedule from project views for group meetings. You will have to use the [Manually view current schedule](#manually-view-current-schedule) job instead.
+Views are not mandatory but are useful to manually [adjust the schedule](#how-to-adjust-the-schedule) and to keep track of validation errors and warnings. Additionally, for breakouts events, the "By room" and "By slot" views can prove useful to take a peak at the current schedule. There is unfortunately no way to visualize the current schedule from project views for group meetings. You will have to use the [View current schedule](#view-current-schedule) job instead.
 
 To start with, rename the default view `Flat list` and make sure its layout is "Table". Adjust column headings:
 
@@ -266,6 +266,9 @@ You may create labels to manage tracks. These labels must start with `track: `, 
 
 The jobs are used to validate group meetings or breakout session proposals, synchronize the information in the repository and project with the W3C calendar, setup IRC bots, etc.
 
+> [!Note]
+Job names start with `[A]` to signal jobs that run automatically when some event is triggered (typically when an issue is created or edited), or `[M]` to signal jobs that need to be manually triggered.
+
 ## Validate session and update W3C calendar
 
 The description of a breakout session or group meeting issue needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
@@ -310,17 +313,17 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 * **instructions**: Proposal has instructions for meeting planners. Check and remove flag once addressed.
 * **irc channel**: IRC channel name was generated from the title. Check and remove flag once addressed.
 
-## Manually validate session
+## Validate a session
 
 This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate a session manually, which is useful if a scheduling conflict was fixed. You will need to provide the issue number of the session to re-validate.
 
-Manual session validation does not synchronize the W3C calendar. Run the "Manually update W3C calendar" job to do that.
+Manual session validation does not synchronize the W3C calendar. Run the [Update W3C calendar](#update-w3c-calendar) job to do that.
 
-## Manually validate all sessions
+## Validate all sessions
 
-This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate the whole schedule, or to re-validate everything. Validation does not touch the W3C calendar. Run the "Manually update W3C calendar" job to do that.
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to re-validate the whole schedule, or to re-validate everything. Validation does not touch the W3C calendar. Run the [Update W3C calendar](#update-w3c-calendar) job to do that.
 
-## Manually update W3C calendar
+## Update W3C calendar
 
 This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to synchronize the contents of the repository with the W3C calendar. Depending on the parameters provided, the job can either synchronize a specific session (identified by its nuber) or the entire list. Synchronizing the entire list may take a few minutes.
 
@@ -329,13 +332,13 @@ The job will typically need to run to fill the calendar in the first place once 
 > [!Note]
 Sessions that have validation errors cannot be synchronized with the calendar.
 
-## Manually view current schedule
+## View current schedule
 
 This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to visualize the current schedule in an HTML page.
 
 There is no direct way to create an HTML page as an output of a job on GitHub. To work around that, the job produces what GitHub calls an *artifact*, which is a ZIP file that contains the HTML page and that gets attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
 
-## Manually create a schedule
+## Create a schedule
 
 This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to create a schedule for the entire event. The job requires a few parameters to run:
 
@@ -344,7 +347,7 @@ This job can only be triggered manually through the "Run workflow" menu on the G
 * Third parameter sets whether to suggest a schedule (default) or apply it. Applying it updates the information on GitHub. To be done with care once you're confident the schedule looks good!
 * Fourth parameter can be used to set the seed that is used to shuffle the list of sessions at the beginning of the scheduling algorithm. The fourth parameter is useful to re-generate the schedule of a previous run (the seed appears in the generated HTML page).
 
-The job reports the created schedule in an HTML page. As with the [Manually view current schedule](#manually-view-current-schedule) job, there is no direct way to create an HTML page as an output of a job on GitHub, so the job produces an *artifact* attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
+The job reports the created schedule in an HTML page. As with the [View current schedule](#view-current-schedule) job, there is no direct way to create an HTML page as an output of a job on GitHub, so the job produces an *artifact* attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
 
 
 # Local tools for meeting planners
@@ -399,7 +402,7 @@ git push origin main
 
 For breakouts events, the project views ("By room", "By slot") are useful to visualize the current schedule. These views are totally useless for group meetings events though, because the schedule of a group needs to be captured in the `meeting` field in that case, which is an opaque string for GitHub. The `view-event` tool can be used to create an HTML page that contains the current schedule, and additional information about sessions.
 
-The `view-event` tool is the tool run by the [Manually view current schedule](#manually-view-current-schedule) job.
+The `view-event` tool is the tool run by the [View current schedule](#view-current-schedule) job.
 
 To run the tool and save the result to a `grid.html` file:
 
@@ -411,7 +414,7 @@ npx view-event > grid.html
 
 The `suggest-grid` tool creates a possible schedule grid for the event. The tool reports an HTML page that contains the resulting grid and additional information about sessions. The tool does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`meeting`, `room`, `day`, `slot`) on GitHub.
 
-The `suggest-grid` tool is the tool run by the [Manually create a schedule](#manually-create-a-schedule) job.
+The `suggest-grid` tool is the tool run by the [Create a schedule](#create-a-schedule) job.
 
 Internally, the tool starts by randomizing the list of issues. This is done both to give equal weight to issues (no reason why first created issues would take precedence for instance) and to suggest different schedules with each and every run. The tool reports the short string that was used to seed this randomizing process. To make the tool deterministic and re-create the same schedule, just pass the same seed to the tool.
 
@@ -447,13 +450,13 @@ But first you will need to create a suitable `changes.yml` file. That YAML file 
     - Tuesday, 11:00, Salon Ecija
 ```
 
-Conveniently, the HTML page generated by the [view current schedule](#manually-view-current-schedule) and the [create a schedule](#manually-create-a-schedule) jobs ends with a serialization of the grid data as YAML. You may copy-and-paste that data into a `changes.yml` file, optionally amend it, and provide it as input to the `suggest-grid` tool to re-create the grid.
+Conveniently, the HTML page generated by the [view current schedule](#view-current-schedule) and the [create a schedule](#create-a-schedule) jobs ends with a serialization of the grid data as YAML. You may copy-and-paste that data into a `changes.yml` file, optionally amend it, and provide it as input to the `suggest-grid` tool to re-create the grid.
 
 The tool will apply these changes to the schedule it creates, and validate and report the resulting schedule. Once you are satisfied with the changes, you may apply them (manually, using project views).
 
 ## Validate a session
 
-The `validate-session` tool is the tool run by the [Manually validate session](#manually-validate-session) job. To run it, just pass the session issue number.
+The `validate-session` tool is the tool run by the [Validate a session](#validate-a-session) job. To run it, just pass the session issue number.
 
 ```bash
 npx validate-session 61
@@ -461,7 +464,7 @@ npx validate-session 61
 
 ## Validate all sessions
 
-The `validate-grid` tool is the tool run by the [Manually validate all sessions](#manually-validate-all-sessions) job. By default, the tool only validates the schedule but you may tell it to validate everything.
+The `validate-grid` tool is the tool run by the [Validate all sessions](#validate-all-sessions) job. By default, the tool only validates the schedule but you may tell it to validate everything.
 
 ```bash
 npx validate-grid
@@ -470,7 +473,7 @@ npx validate-grid everything
 
 ## Update W3C calendar
 
-The `update-calendar` tool is the tool run by the [Manually update W3C calendar](#manually-update-w3c-calendar) job. It allows you to synchronize the contents of the GitHub repository with the W3C calendar.
+The `update-calendar` tool is the tool run by the [Update W3C calendar](#update-w3c-calendar) job. It allows you to synchronize the contents of the GitHub repository with the W3C calendar.
 
 The tool may synchronize a specific session, or all of them. You may also pass a calendar status (`draft`, `tentative` or `confirmed`) to override the project's `calendar` setting.
 
@@ -507,10 +510,10 @@ npx list-chairs
 
 1. [Set things up](#setting-up-the-github-repository-and-project-for-the-event). At this stage, you should not try to enable synchronization with the W3C calendar (i.e., do not set the `calendar` setting in the [short description](#short-description)): there is nothing to schedule, there is no schedule, and you would not want to publicize it in any case.
 2. Collect breakouts/groups session proposals as open issues. Look for validation problems in project views and fix them (formatting problems, unknown groups or chairs, etc.).
-3. [Create and apply a first schedule grid](#manually-create-a-schedule). You may want to create and review multiple grids before you apply one! Fix conflicts when they arise. [Adjust the schedule](#how-to-adjust-the-schedule) as needed.
-4. Once you are happy with the schedule, you may want to enable synchronization with the W3C calendar. Set the `calendar` setting to `draft` first, [update the W3C calendar](#manually-update-w3c-calendar). Make sure the entries look good. Then set the setting to `tentative`, and update the W3C calendar again ("draft" calendar entries can be deleted, "tentative" calendar entries can only be canceled). If you do not want to propogate room names to the W3C calendar initially, add `rooms: hide` to the project's description.
-5. From then on, you can continue to adjust things: create new issues, change schedule, etc. At any time, you can [visualize the current schedule](#manually-view-current-schedule). Note [canceling a session](#cancel-a-session) is not automated yet and requires manual interventation to cancel calendar entries that might have already been created.
-6. Set the `calendar` setting to `confirmed` once you are confident that the schedule will not change anymore and [update the W3C calendar](#manually-update-w3c-calendar) again.
+3. [Create and apply a first schedule grid](#create-a-schedule). You may want to create and review multiple grids before you apply one! Fix conflicts when they arise. [Adjust the schedule](#how-to-adjust-the-schedule) as needed.
+4. Once you are happy with the schedule, you may want to enable synchronization with the W3C calendar. Set the `calendar` setting to `draft` first, [update the W3C calendar](#update-w3c-calendar). Make sure the entries look good. Then set the setting to `tentative`, and update the W3C calendar again ("draft" calendar entries can be deleted, "tentative" calendar entries can only be canceled). If you do not want to propogate room names to the W3C calendar initially, add `rooms: hide` to the project's description.
+5. From then on, you can continue to adjust things: create new issues, change schedule, etc. At any time, you can [visualize the current schedule](#view-current-schedule). Note [canceling a session](#cancel-a-session) is not automated yet and requires manual interventation to cancel calendar entries that might have already been created.
+6. Set the `calendar` setting to `confirmed` once you are confident that the schedule will not change anymore and [update the W3C calendar](#update-w3c-calendar) again.
 
 ## How to adjust the shedule
 
@@ -520,8 +523,8 @@ In a breakouts event, a session is scheduled when its `Room`, `Day` and `Slot` p
 
 Updating the `Room`, `Day` or `Slot` field of a session effectively changes the schedule. Once you are done with the edits, you will need to:
 
-* re-validate the schedule, using the [Manually validate all sessions](#manually-validate-all-sessions) job. You may ask the job to only validate "scheduling".
-* propagate the updates to the W3C calendar, using the [Manually update W3C calendar](#manually-update-w3c-calendar) job.
+* re-validate the schedule, using the [Validate all sessions](#validate-all-sessions) job. You may ask the job to only validate "scheduling".
+* propagate the updates to the W3C calendar, using the [Update W3C calendar](#update-w3c-calendar) job.
 
 > [!Note]
 It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
@@ -548,8 +551,8 @@ All individual slots need to be specified. In other words, there is no shortcut 
 
 Updating the `Meeting`, `Room` (`Day` and `Slot` as well, but that is not recommended) fields of a group session effectively changes the schedule. Once you are done with the edits, you will need to:
 
-* re-validate the schedule, using the [Manually validate all sessions](#manually-validate-all-sessions) job. You may ask the job to only validate "scheduling".
-* propagate the updates to the W3C calendar, using the [Manually update W3C calendar](#manually-update-w3c-calendar) job.
+* re-validate the schedule, using the [Validate all sessions](#validate-all-sessions) job. You may ask the job to only validate "scheduling".
+* propagate the updates to the W3C calendar, using the [Update W3C calendar](#update-w3c-calendar) job.
 
 > [!Note]
 It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
