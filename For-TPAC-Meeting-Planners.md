@@ -217,11 +217,11 @@ For both Secrets and Actions:
 
 * Create a new repository variable named `PROJECT_NUMBER` set to the number of the project you created. That number appears in the URL of the project's pages, e.g., `https://github.com/orgs/w3c/projects/xx`
 * (Optional) Create a new repository variable named `PROJECT_OWNER` set to the name of the repository owner. Default value if this variable is not defined is `w3c` which should be what you need.
-* Create a new repository variable named `CHAIR_W3CID` initially set to `{}`.
+* Create a new repository variable named `W3CID_MAP` initially set to `{}`.
 * Create a new repository variable named `ROOM_ZOOM` initially set to `{}`.
 * Unless you prefer to run the tool that uploads breakout sessions info to the W3C calendar locally, create a new repository variable named `W3C_LOGIN` set to the W3C login of the person on behalf of which the calendar entries will be edited, e.g., `fd`. The `W3C_PASSWORD` secret must be set to the W3C password of the person identified by the `W3C_LOGIN` variable.
 
-For a breakouts event, the `CHAIR_W3CID` variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity, or because the person does not have a GitHub identity. If the person does not have a W3C account, use a `-1` value (or a string) to tell the code to ignore the problem. For example:
+For a breakouts event, the `W3CID_MAP` variable is to contain the mapping between GitHub identities or names of sessions chairs and their W3C IDs, when that mapping cannot be determined automatically, typically because the person did not associate their W3C account with their GitHub identity, or because the person does not have a GitHub identity. If the person does not have a W3C account, use a `-1` value (or a string) to tell the code to ignore the problem. For example:
 
 ```json
 {
@@ -230,7 +230,7 @@ For a breakouts event, the `CHAIR_W3CID` variable is to contain the mapping betw
 }
 ```
 
-For group meetings, the `CHAIR_W3CID` variable is to contain the mapping between group names and their W3C IDs, when that mapping cannot be determined automatically, either because the name of the group is not exactly the same as the name of the group in the W3C database (and you do not want to use the real name for some reason) or because the group is not a W3C group, such as "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists". Use a `-1` value (or a string) for the latter case. For example:
+For group meetings, the `W3CID_MAP` variable is to contain the mapping between group names and their W3C IDs, when that mapping cannot be determined automatically, either because the name of the group is not exactly the same as the name of the group in the W3C database (and you do not want to use the real name for some reason) or because the group is not a W3C group, such as "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists". Use a `-1` value (or a string) for the latter case. For example:
 
 ```json
 {
@@ -240,7 +240,7 @@ For group meetings, the `CHAIR_W3CID` variable is to contain the mapping between
 }
 ```
 
-You will typically need to adjust the `CHAIR_W3CID` variable over time, as new sessions or group meetings get created.
+You will typically need to adjust the `W3CID_MAP` variable over time, as new sessions or group meetings get created.
 
 The `ROOM_ZOOM` variable is to contain the mapping between room names and Zoom meeting coordinates. Zoom coordinates can either be a URL, or an object with `link`, `id` and `passcode` properties. For example:
 
@@ -286,8 +286,8 @@ You may use the "Note" custom project field to store meeting planner notes on th
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
 * **group conflict**: Session scheduled at the same time as another session with an overlapping group. [Adjust the groups schedule](#how-to-adjust-the-schedule-for-group-meetings).
-* **chairs**: Cannot retrieve the W3C account of a session chair. Look for the chair in the [W3C user database](https://www.w3.org/admin/users/list) and [adjust the `CHAIR_W3CID` variable](#variables-tab) accordingly.
-* **groups**: Two possibilities: either the group(s) cannot be identified from the session title, or the group already had a dedicated issue. For the former case, look for the group in the [W3C database](https://www.w3.org/admin/dashboard) and [adjust the `CHAIR_W3CID` variable](#variables-tab) accordingly. For the latter case, close the duplicate issue and re-validate.
+* **chairs**: Cannot retrieve the W3C account of a session chair. Look for the chair in the [W3C user database](https://www.w3.org/admin/users/list) and [adjust the `W3CID_MAP` variable](#variables-tab) accordingly.
+* **groups**: Two possibilities: either the group(s) cannot be identified from the session title, or the group already had a dedicated issue. For the former case, look for the group in the [W3C database](https://www.w3.org/admin/dashboard) and [adjust the `W3CID_MAP` variable](#variables-tab) accordingly. For the latter case, close the duplicate issue and re-validate.
 * **conflict**: One of the issues listed as a conflicting session is not a breakout session proposal. Drop it from the list.
 * **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description, making sure that it respects the structure imposed by the issue template.
 * **irc**: IRC channel conflicts with another session scheduled in the same time slot. Use different IRC channels.
@@ -577,7 +577,7 @@ For example:
 * `Media WG & Web Real-Time Communitcations WG joint meeting`
 * `JSON for linking data CG, Web of Things WG, RDF Dataset Canonicalization and Hash WG Joint Meeting`
 
-Session validation fails when the name of a group cannot be identified as an existing W3C group. If the group is supposed to be a W3C group, check the group name and type against the [W3C database](https://www.w3.org/admin/dashboard) and fix the name accordingly. If the group is not a W3C group ("Web Platform Tests", "WHATWG") but should meet nevertheless, add the group to the `CHAIR_W3CID` variable to tell the validation logic that this is normal. See [Variables tab](#variables-tab) for details.
+Session validation fails when the name of a group cannot be identified as an existing W3C group. If the group is supposed to be a W3C group, check the group name and type against the [W3C database](https://www.w3.org/admin/dashboard) and fix the name accordingly. If the group is not a W3C group ("Web Platform Tests", "WHATWG") but should meet nevertheless, add the group to the `W3CID_MAP` variable to tell the validation logic that this is normal. See [Variables tab](#variables-tab) for details.
 
 ## How to enable plenary meetings
 
