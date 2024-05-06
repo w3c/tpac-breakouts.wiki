@@ -389,7 +389,7 @@ git pull origin main
 npm ci
 ```
 
-If you want to bump the version of the tools used by the repository yourself, you may run:
+If you just pushed a change to the tools themselves and want to bump the version of the tools used by the repository yourself, you may run:
 
 ```bash
 npm update
@@ -398,7 +398,21 @@ git commit -m "Bump tools"
 git push origin main
 ```
 
-## Visualize the current schedule
+## Main command-line interface
+
+A single command-line interface (CLI) allows to perform the same actions as the [jobs](#jobs-for-meeting-planners). Its name is `tpac-breakouts`. It comes with built-in usage help. To get started, run:
+
+```bash
+npx tpac-breakouts --help
+```
+
+The CLI exposes the following commands:
+- **`view`**: to vizualize the current schedule
+- **`schedule`**: to create a schedule
+- **`validate`**: to validate sessions
+- **`sync-calendar`**: to update the W3C calendar
+
+### Visualize the current schedule
 
 For breakouts events, the project views ("By room", "By slot") are useful to visualize the current schedule. These views are totally useless for group meetings events though, because the schedule of a group needs to be captured in the `meeting` field in that case, which is an opaque string for GitHub. The `view-event` tool can be used to create an HTML page that contains the current schedule, and additional information about sessions.
 
@@ -410,32 +424,32 @@ To run the tool and save the result to a `grid.html` file:
 npx view-event > grid.html
 ```
 
-## Create a schedule
+### Create a schedule
 
-The `suggest-grid` tool creates a possible schedule grid for the event. The tool reports an HTML page that contains the resulting grid and additional information about sessions. The tool does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`meeting`, `room`, `day`, `slot`) on GitHub.
+The `schedule` command creates a possible schedule grid for the event. The command reports an HTML page that contains the resulting grid and additional information about sessions. The command does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`meeting`, `room`, `day`, `slot`) on GitHub.
 
-The `suggest-grid` tool is the tool run by the [Create a schedule](#create-a-schedule) job.
+The [Create a schedule](#create-a-schedule) job runs the `schedule` command.
 
-Internally, the tool starts by randomizing the list of issues. This is done both to give equal weight to issues (no reason why first created issues would take precedence for instance) and to suggest different schedules with each and every run. The tool reports the short string that was used to seed this randomizing process. To make the tool deterministic and re-create the same schedule, just pass the same seed to the tool.
+Internally, the command starts by randomizing the list of issues. This is done both to give equal weight to issues (no reason why first created issues would take precedence for instance) and to suggest different schedules with each and every run. The command reports the short string that was used to seed this randomizing process. To make the command deterministic and re-create the same schedule, just pass the same seed to the command.
 
 > [!Note]
 Passing the seed just guarantees that the sessions will be listed in a particular order at the beginning of the scheduling process. The created schedule may differ if other changes were made in between runs. For example, if a conflict was fixed or an additional issue created.
 
 Some examples:
 
-* Run `npx suggest-grid > grid.html` to create a schedule locally and save the HTML page to a file.
-* Run `npx suggest-grid all none false myseed` to create a schedule locally with the seed `myseed` that preserves meetings information already assigned to session issues.
-* Run `npx suggest-grid all none apply myseed` to create a schedule with the seed `myseed` that preserves meetings information already assigned to session issues, and to update the session issues with the created schedule.
+* Run `npx tpac-breakouts schedule > grid.html` to create a schedule locally and save the HTML page to a file.
+* Run `npx tpac-breakouts schedule --preserve all --except none --seed myseed` to create a schedule locally with the seed `myseed` that preserves meetings information already assigned to session issues.
+* Run `npx tpac-breakouts schedule --seed myseed --apply` to create a schedule with the seed `myseed` that preserves meetings information already assigned to session issues, and to update the session issues with the created schedule.
 
-### Test schedule changes
+#### Test schedule changes
 
-The `suggest-grid` tool may also be used to test changes that you might be tempted to make to an existing schedule. This proves very useful in practice because it is very easy to introduce conflicts when [adjusting a schedule](#how-to-adjust-the-schedule)). To test changes, pass in a changes file as third parameter, for example:
+The `schedule` command may also be used to test changes that you might be tempted to make to an existing schedule. This proves very useful in practice because it is very easy to introduce conflicts when [adjusting a schedule](#how-to-adjust-the-schedule)). To test changes, pass in a changes file as value of the `--changes` option, for example:
 
 ```bash
-npx suggest-grid all none changes.yml
+npx tpac-breakouts schedule --changes changes.yml
 ```
 
-But first you will need to create a suitable `changes.yml` file. That YAML file needs to contain the list of sessions for which you would like to change something, along with the list of changes that you would like to make. Session are identified by their issue number. Possible changes are field names followed by the new value. To reset all fields before applying the changes, add `reset: all`. To reset a particular field, mention it in the value the `reset` key. The following example changes the room and meetings of session `#18`, and resets all fields of session `#42` and sets a couple of meetings for it.
+But first you need to create a suitable `changes.yml` file. That YAML file needs to contain the list of sessions for which you would like to change something, along with the list of changes that you would like to make. Session are identified by their issue number. Possible changes are field names followed by the new value. To reset all fields before applying the changes, add `reset: all`. To reset a particular field, mention it in the value the `reset` key. The following example changes the room and meetings of session `#18`, and resets all fields of session `#42` and sets a couple of meetings for it.
 
 ```yaml
 - number: 18
@@ -450,34 +464,27 @@ But first you will need to create a suitable `changes.yml` file. That YAML file 
     - Tuesday, 11:00, Salon Ecija
 ```
 
-Conveniently, the HTML page generated by the [view current schedule](#view-current-schedule) and the [create a schedule](#create-a-schedule) jobs ends with a serialization of the grid data as YAML. You may copy-and-paste that data into a `changes.yml` file, optionally amend it, and provide it as input to the `suggest-grid` tool to re-create the grid.
+Conveniently, the HTML page generated by the [view current schedule](#view-current-schedule) and the [create a schedule](#create-a-schedule) jobs ends with a serialization of the grid data as YAML. You may copy-and-paste that data into a `changes.yml` file, optionally amend it, and provide it as input to the `schedule` command to re-create the grid.
 
-The tool will apply these changes to the schedule it creates, and validate and report the resulting schedule. Once you are satisfied with the changes, you may apply them (manually, using project views).
+The command will apply these changes to the schedule it creates, and validate and report the resulting schedule. Once you are satisfied with the changes, you may apply them (manually, using project views).
 
-## Validate a session
+### Validate session
 
-The `validate-session` tool is the tool run by the [Validate a session](#validate-a-session) job. To run it, just pass the session issue number.
-
-```bash
-npx validate-session 61
-```
-
-## Validate all sessions
-
-The `validate-grid` tool is the tool run by the [Validate all sessions](#validate-all-sessions) job. By default, the tool only validates the schedule but you may tell it to validate everything.
+The [Validate a session](#validate-a-session) and [Validate all sessions](#validate-all-sessions) jobs run the `validate` command. To run the command it, just pass the session issue number, or "all" to validate all sessions:
 
 ```bash
-npx validate-grid
-npx validate-grid everything
+npx tpac-breakouts validate 61
+npx tpac-breakouts validate all
+npx tpac-breakouts validate all --what scheduling
 ```
 
-## Update W3C calendar
+### Update W3C calendar
 
-The `update-calendar` tool is the tool run by the [Update W3C calendar](#update-w3c-calendar) job. It allows you to synchronize the contents of the GitHub repository with the W3C calendar.
+The [Update W3C calendar](#update-w3c-calendar) job runs the `sync-calendar` command. The command allows you to synchronize the contents of the GitHub repository with the W3C calendar.
 
-The tool may synchronize a specific session, or all of them. You may also pass a calendar status (`draft`, `tentative` or `confirmed`) to override the project's `calendar` setting.
+The command may synchronize a specific session, or all of them. You may also pass a calendar status (`draft`, `tentative` or `confirmed`) to override the project's `calendar` setting.
 
-To interact with the W3C calendar, the tool needs to be able to impersonate you. For that to be possible, you need to set two environment variables locally (either as real environment variables or as entries in the `config.json` file):
+To interact with the W3C calendar, the command needs to impersonate you (or someone from the team). For that to be possible, you need to set two environment variables locally (either as real environment variables or as entries in the `config.json` file):
 * `W3C_LOGIN` with your W3C login
 * `W3C_PASSWORD` with your W3C password
 
@@ -486,10 +493,10 @@ Writing down your W3C password in plain text is obviously not a fantastic featur
 
 
 ```bash
-npx update-calendar 61
-npx update-calendar all
-npx update-calendar 42 tentative
-npx update-calendar all confirmed
+npx tpac-breakouts sync-calendar 61
+npx tpac-breakouts sync-calendar all
+npx tpac-breakouts sync-calendar 42 --status tentative
+npx tpac-breakouts sync-calendar all --status confirmed
 ```
 
 ## List session chairs
