@@ -9,8 +9,8 @@ At a high level, the tools support the following flow:
 * Proposals for meetings from the community.
 * Validation of the information provided in these proposals.
 * Scheduling of all those proposed meetings, assigning them to rooms/dates/time slots, doing a "best fit" between the preferences of the proponents and available resources (e.g., available rooms and their capacities). The tool supports both "automatic scheduling" mode and manual overrides.
-* Pushing the resulting schedule to a W3C calendar.
-* Generating other pages (e.g., for an event site) from the calendar.
+* Pushing the resulting schedule to a W3C calendar. In this phase, multiple adjacent session slots are combined into a single calendar entry.
+* Generating other pages (e.g., for the event site) from the calendar.
 
 The general idea is to create a dedicated GitHub repository and a GitHub project per event. For W3C TPAC events, the purpose of the GitHub repository is to gather the list of groups that will meet. For W3C breakouts events, the purpose of the GitHub repository is to gather the list of breakout session proposals. In both cases, the list is managed as a set of open issues in the repository, to allow proposers and organizers to adjust things as needed over time, and encourage discussions.
 
