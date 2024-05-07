@@ -575,7 +575,7 @@ Beware though, if a group needs to use more than one room, the `Room` field no l
 
 #### Custom start/end times
 
-Possible slots are imposed through [project settings](#adjust-project-settings) and this should be good enough for the vast majority of meetings. If you need to schedule a meeting using slightly different start/end times, you may use the following advanced notation for slots in the `Meeting` field: add the actual start/end time right after the slot's time enclosed in `<>`. For example:
+Possible slots are imposed through [project settings](#adjust-project-settings) and this should be good enough for the vast majority of meetings. If you need to schedule a meeting using slightly different start/end times, you may use the following advanced notation for slots in the `Meeting` field: add the actual start/end time right after the slot's time enclosed in `<>` (without any space before the left angle bracket). For example:
 
 * `9:00<8:30>`: meeting starts at 8:30, not 9:00
 * `9:00 - 11:00<10:45>`: meeting ends at 10:45, not 11:00
