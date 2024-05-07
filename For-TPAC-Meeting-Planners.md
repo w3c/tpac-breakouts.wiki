@@ -28,7 +28,7 @@ The jobs run in the name of the [W3C TPAC Breakout sessions bot (**@tpac-breakou
 The GitHub project is used to assign data (what GitHub calls [fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/understanding-fields)) to GitHub repository issues. Through the GitHub project, meeting planners can assign and manage rooms, days, and slots to group meetings and session proposals, visualize validation issues, and take a peak at the resulting grid.
 
 > [!Note]
-A breakouts event may be associated with a W3C TPAC event but, as far as the tools are concerned, both events need to be organized separately (one repository and one project for each of them).
+> A breakouts event may be associated with a W3C TPAC event but, as far as the tools are concerned, both events need to be organized separately (one repository and one project for each of them).
 
 
 # Organization topics
@@ -100,8 +100,8 @@ To start with, rename the default view `Flat list` and make sure its layout is "
 * For a breakouts event, show `Title`, `Labels`, `Room`, `Day`, `Slot`, `Error`, `Warning`, `Check`, `Note`.
 * For group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Error`, `Warning`, `Check`, `Note`.
 
-> [!Note]
-You may use the "Duplicate view" option from the "View options" menu of the `Flat list` view to speed up the creation of the following "Table" views.
+> [!Tip]
+> You may use the "Duplicate view" option from the "View options" menu of the `Flat list` view to speed up the creation of the following "Table" views.
 
 Create additional "Table" views:
 
@@ -118,8 +118,8 @@ Create additional "Table" views:
   * Under "Configuration", set "Sort by" to be "Note"
   * Adjust column headings as for the `Flat list` view
 
-> [!Note]
-Be sure to "Save" views as you create them!
+> [!Important]
+> Be sure to "Save" views as you create them!
 
 For a breakouts event, you may also create the following views:
 
@@ -267,7 +267,7 @@ You may create labels to manage tracks. These labels must start with `track: `, 
 The jobs are used to validate group meetings or breakout session proposals, synchronize the information in the repository and project with the W3C calendar, setup IRC bots, etc.
 
 > [!Note]
-Job names start with `[A]` to signal jobs that run automatically when some event is triggered (typically when an issue is created or edited), or `[M]` to signal jobs that need to be manually triggered.
+> Job names start with `[A]` to signal jobs that run automatically when some event is triggered (typically when an issue is created or edited), or `[M]` to signal jobs that need to be manually triggered.
 
 ## Validate session and update W3C calendar
 
@@ -279,8 +279,8 @@ The "Validate session and update W3C calendar" job runs whenever an issue gets c
 
 For breakouts events, upon issue creation, the job also adds a message from the bot to thank the session proposer and set expectations.
 
-> [!Note]
-You may use the "Note" custom project field to store meeting planner notes on the session.
+> [!Tip]
+> You may use the "Note" custom project field to store meeting planner notes on the session.
 
 ### Errors
 
@@ -330,7 +330,7 @@ This job can only be triggered manually through the "Run workflow" menu on the G
 The job will typically need to run to fill the calendar in the first place once meeting planners are confident that the schedule is good enough to share.
 
 > [!Note]
-Sessions that have validation errors cannot be synchronized with the calendar.
+> Sessions that have validation errors cannot be synchronized with the calendar.
 
 ## View current schedule
 
@@ -370,7 +370,7 @@ npm ci
 ```
 
 > [!Note]
-You do not need to clone the `w3c/tpac-breakouts` repository. The tools are installed as dependencies.
+> You do not need to clone the `w3c/tpac-breakouts` repository. The tools are installed as dependencies.
 
 Next, you need to create a [Personal Access Token (classic version)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic), with `repo` (`public_repo` is enough if repository is public, not if the repository is private) and `project` scopes. This can be done through your profile page on GitHub (under "Settings > Developer Settings").
 
@@ -433,7 +433,7 @@ The [Create a schedule](#create-a-schedule) job runs the `schedule` command.
 Internally, the command starts by randomizing the list of issues. This is done both to give equal weight to issues (no reason why first created issues would take precedence for instance) and to suggest different schedules with each and every run. The command reports the short string that was used to seed this randomizing process. To make the command deterministic and re-create the same schedule, just pass the same seed to the command.
 
 > [!Note]
-Passing the seed just guarantees that the sessions will be listed in a particular order at the beginning of the scheduling process. The created schedule may differ if other changes were made in between runs. For example, if a conflict was fixed or an additional issue created.
+> Passing the seed just guarantees that the sessions will be listed in a particular order at the beginning of the scheduling process. The created schedule may differ if other changes were made in between runs. For example, if a conflict was fixed or an additional issue created.
 
 Some examples:
 
@@ -488,8 +488,8 @@ To interact with the W3C calendar, the command needs to impersonate you (or some
 * `W3C_LOGIN` with your W3C login
 * `W3C_PASSWORD` with your W3C password
 
-> [!Note]
-Writing down your W3C password in plain text is obviously not a fantastic feature. We'll try to improve tools. In the meantime, take care of your credentials!
+> [!Caution]
+> Writing down your W3C password in plain text is obviously not a fantastic feature. We'll try to improve tools. In the meantime, take care of your credentials!
 
 
 ```bash
@@ -533,36 +533,72 @@ Updating the `Room`, `Day` or `Slot` field of a session effectively changes the 
 * re-validate the schedule, using the [Validate all sessions](#validate-all-sessions) job. You may ask the job to only validate "scheduling".
 * propagate the updates to the W3C calendar, using the [Update W3C calendar](#update-w3c-calendar) job.
 
-> [!Note]
-It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
+> [!Tip]
+> It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
 
 ### How to adjust the schedule for group meetings
 
-For group meetings, a session is scheduled when its `Meeting` project field  is set to a valid list of meetings. You may view and edit the field through the project views. The `Meeting` field also appears on the right side of an issue on GitHub (or at the bottom on narrow screens).
+For group meetings, a session is scheduled when its `Meeting` project field  is set to a [valid list of meetings](#valid-list-of-meetings). You may view and edit the field through the project views. The `Meeting` field also appears on the right side of an issue on GitHub (or at the bottom on narrow screens).
 
-A valid list of meetings is a set of entries separated by `;` where each entry describes a room, day, and slot, separated by a comma. The order of entries in the list does not matter. The order of the room, day, and slot in each entry does not matter either. Spaces are not significant. The day may be specified as the day's label (e.g., "Monday") or using the date (e.g., "2023-09-11"). The slot may be specified through its full name (e.g., "11:00 - 12:00") but stating the slot's start time (e.g., "11:00") is enough.
+#### Valid list of meetings
+
+> [!Important]
+> We try to make tools flexible but the `Meeting` project field still needs to follow a precise structure. If you run into validation problems with the `Meeting` project field ("meeting format" [errors](#errors)), make sure you respect the following rules!
+
+The following rules apply:
+* A **valid list of meetings** is a set of meeting entries **separated by a semicolon (`;`)**. The order of entries in the list does not matter. Spaces before or after a semicolon are not significant.
+* A meeting entry is composed of a room, a day, and a slot. The order does not matter but the room, day, and slot must be **separated by a comma (`,`)**. Spaces before or after a comma are not significant. The room may be omitted if there is a [room by default](#room-by-default).
+* The day may be specified as the day's label (e.g., "Monday"), or using the date (e.g., "2023-09-11").
+* The slot may be specified through its full name (e.g., "11:00 - 12:00"), but stating the slot's start time (e.g., "11:00") is enough. If really needed, you may also use a more advanced syntax to set [custom start/end times](#custom-startend-times).
+* All individual slots must be specified. There is no shortcut mechanism to say "the group meets throughout Monday", all slots need to be listed. The synchronization with the W3C calendar is smart enough to combine contiguous slots for the same day into one and only one calendar entry. For example, if there are 4 slots per day, starting at 09:30 and ending at 18:30, and the `Meeting` field lists them all for Monday, the code will only generate one calendar entry for the group on Monday from 09:30 to 18:30.
 
 Some examples for an event with days "Monday (2023-09-11)", "Tuesday (2023-09-12)":
 * `Monday, 09:30, Salon Ecija`: one meeting on Monday at 09:30 in Salon Ecija
 * `2023-09-11, 09:30 - 11:00, Salon Ecija`: same as above
-* `Ficus,11:00,Monday; Tuesday,09:30,Bambu`: two meetings, one on Monday at 11:00 in Ficus, the other on Tuesday at 09:30 in Bambu
+* `Ficus,11:00,Monday; Tuesday,09:30,Bambu`: two meetings, one on Monday at 11:00 in Ficus, the other on Tuesday at 09:30 in Bambu.
 
-The `Room`, `Day` and `Slot` project fields may still be used for group meetings but they just set the value to use when an entry in the `Meeting` field does not specify it. The `Room` field is particularly useful as groups tend to stay in the same room. It allows you to quickly visualize the room that a group will use, and to simplify the `Meeting` string. Beware though, if a group needs to use more than one room, the `Room` field will no longer show anything useful. For your own sanity, setting the `Day` and `Slot` fields for group meetings is **not** recommended. For example, if a group meets in "Bambu" on Monday and Tuesday mornings, you may want to end up with the following fields:
+#### Room by default
+
+The `Room` project field may still be used for group meetings. When set, it defines the room to use for the meeting entries, unless the meeting entries specify a different room. This is particularly useful for group meetings because groups tend to stay in the same room throughout an event. It allows meeting planners to quickly visualize the room used by a group, and to simplify the `Meeting` string. The job that [creates a schedule](#create-a-schedule) sets the `Room` field when possible.
+
+For example, if a group meets in "Bambu" on Monday and Tuesday mornings, you may end up with the following fields:
 
 * Room: `Bambu`
 * Meeting: `Monday, 09:30; Monday, 11:00; Tuesday, 09:30; Tuesday, 11:00`
 
 The above example creates the exact same meetings as if you had not set the `Room` field and had set the `Meeting` field to `Monday, 09:30, Bambu; Monday, 11:00, Bambu; Tuesday, 09:30, Bambu; Tuesday, 11:00, Bambu`.
 
-All individual slots need to be specified. In other words, there is no shortcut mechanism that can be used to say "the group meets throughout Monday". You need to list all Monday slots in the `Meeting` field. The synchronization with the W3C calendar is smart enough to combine contiguous slots in the same day into one and only calendar entry. For example, if there are 4 slots per day, starting at 09:30 and ending at 18:30, and the `Meeting` field lists them all for Monday, the code will only generate one calendar entry for the group on Monday from 09:30 to 18:30.
+Beware though, if a group needs to use more than one room, the `Room` field no longer shows anything useful, and can become misleading.
 
-Updating the `Meeting`, `Room` (`Day` and `Slot` as well, but that is not recommended) fields of a group session effectively changes the schedule. Once you are done with the edits, you will need to:
+> [!Note]
+> The `Day` and `Slot` fields can also be set for group meetings, with the same "default value" meaning. For your own sanity, we **do not** recommend setting these fields.
+
+#### Custom start/end times
+
+Possible slots are imposed through [project settings](#adjust-project-settings) and this should be good enough for the vast majority of meetings. If you need to schedule a meeting using slightly different start/end times, you may use the following advanced notation for slots in the `Meeting` field: add the actual start/end time right after the slot's time enclosed in `<>`. For example:
+
+* `9:00<8:30>`: meeting starts at 8:30, not 9:00
+* `9:00 - 11:00<10:45>`: meeting ends at 10:45, not 11:00
+* `11:00<11:30> - 13:00<12:45>`: meeting starts at 11:30 and ends at 12:45
+
+> [!Important]
+> You still need to base the schedule on existing slots. That is, you cannot directly write `11:30 - 12:45` to set the meeting, you must write `11:00<11:30> - 13:00<12:45>` instead.
+
+The custom start/end times must *make sense*:
+* The custom start time cannot overlap with a previous slot
+* The custom end time cannot overlap with a next slot
+* The custom start/end times must be different from the times they refine
+* The custom start time must be before the custom end time.
+
+#### Applying changes
+
+Updating the `Meeting`, `Room` (`Day` and `Slot` as well, but we do not recommend doing that for group meetings) fields effectively changes the schedule. Once you are done with the edits, you will need to:
 
 * re-validate the schedule, using the [Validate all sessions](#validate-all-sessions) job. You may ask the job to only validate "scheduling".
 * propagate the updates to the W3C calendar, using the [Update W3C calendar](#update-w3c-calendar) job.
 
-> [!Note]
-It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
+> [!Tip]
+> It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
 
 ## How to set the title of group meeting issues
 
@@ -579,10 +615,14 @@ For example:
 
 Session validation fails when the name of a group cannot be identified as an existing W3C group. If the group is supposed to be a W3C group, check the group name and type against the [W3C database](https://www.w3.org/admin/dashboard) and fix the name accordingly. If the group is not a W3C group ("Web Platform Tests", "WHATWG") but should meet nevertheless, add the group to the `W3CID_MAP` variable to tell the validation logic that this is normal. See [Variables tab](#variables-tab) for details.
 
+## How to add a room, day or slot
+
+You may [adjust project settings](#adjust-project-settings) at any time. For example, you may introduce more slots, more rooms or extend the event to another day simply by adjusting the corresponding project fields. Of course, if you remove a room, day, or slot, you may want to [validate all sessions](#validate-all-sessions) again after updates to check group meetings in particular.
+
 ## How to enable plenary meetings
 
-> [!Note]
-Changes made to the tools to handle group meetings partially broke the plenary meeting mechanism. If you need plenary meetings for your event, ask François ([**@tidoust**](https://github.com/tidoust)) to stop procrastinating.
+> [!Warning]
+> Changes made to the tools to handle group meetings partially broke the plenary meeting mechanism. If you need plenary meetings for your event, ask François ([**@tidoust**](https://github.com/tidoust)) to stop procrastinating.
 
 To enable plenary meetings at the event (larger and broader audience, to raise awareness on a series of sessions):
 
