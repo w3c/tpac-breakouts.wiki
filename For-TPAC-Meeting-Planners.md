@@ -25,7 +25,7 @@ The jobs are used to validate group meetings (group names, requested times, room
 
 The jobs run in the name of the [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot). That is on purpose, to make it clear that possible updates were made through some automated process.
 
-The GitHub project is used to assign data (what GitHub calls [fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/understanding-fields)) to GitHub repository issues. Through the GitHub project, meeting planners can assign and manage rooms, days, and slots to group meetings and session proposals, visualize validation issues, and take a peak at the resulting grid.
+The GitHub project is used to assign data (what GitHub calls [fields](https://docs.github.com/en/issues/planning-and-tracking-with-projects/understanding-fields)) to GitHub repository issues. Through the GitHub project, meeting planners can assign and manage rooms, days, and slots to group meetings and session proposals, visualize validation issues, and take a peak at the resulting schedule grid.
 
 > [!Note]
 > A breakouts event may be associated with a W3C TPAC event but, as far as the tools are concerned, both events need to be organized separately (one repository and one project for each of them).
@@ -82,10 +82,11 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
 * Edit the project's short description as [described below](#short-description). This information is used by tools.
 * Consider making the project public through the "Danger zone". That is not mandatory. Experience suggests that proposers do not really like to see internals, especially if these internals include validation errors and warnings.
 * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
-* Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a grid.
-* Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a grid. The list will contain only one option for single day events!
-* Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a grid.
+* Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a schedule grid.
+* Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a schedule grid. The list will contain only one option for single day events!
+* Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a schedule grid.
 * If the sessions can be scheduled more than once during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
+* If the sessions can be scheduled more than once during the event, add a new `Try me out` field through the "+ New field" button, field type "Text". That field will make it easier to [try schedule changes](#try-schedule-changes).
 * Add a new `Error` field through the "+ New field" button, field type "Text".
 * Add a new `Warning` field through the "+ New field" button, field type "Text".
 * Add a new `Check` field through the "+ New field" button, field type "Text".
@@ -98,7 +99,7 @@ Views are not mandatory but are useful to manually [adjust the schedule](#how-to
 To start with, rename the default view `Flat list` and make sure its layout is "Table". Adjust column headings:
 
 * For a breakouts event, show `Title`, `Labels`, `Room`, `Day`, `Slot`, `Error`, `Warning`, `Check`, `Note`.
-* For group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Error`, `Warning`, `Check`, `Note`.
+* For group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Try me out`, `Error`, `Warning`, `Check`, `Note`.
 
 > [!Tip]
 > You may use the "Duplicate view" option from the "View options" menu of the `Flat list` view to speed up the creation of the following "Table" views.
@@ -349,6 +350,23 @@ This job can only be triggered manually through the "Run workflow" menu on the G
 
 The job reports the created schedule in an HTML page. As with the [View current schedule](#view-current-schedule) job, there is no direct way to create an HTML page as an output of a job on GitHub, so the job produces an *artifact* attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
 
+## Try schedule changes
+
+> [!Warning]
+> The job is currently limited to group meetings. It cannot be used to try schedule changes for breakout sessions.
+
+This job can only be triggered manually through the "Run workflow" menu on the GitHub's repository Actions tab. It allows meeting planners to try schedule changes before applying them. This proves very useful in practice because it is very easy to introduce conflicts when [adjusting a schedule](#how-to-adjust-the-schedule)).
+
+The job will pick up meeting changes in the `Try me out` project field for each group meeting, replace the `Meeting` field with them, and validate the resulting schedule.
+
+Before you run the job, set the `Try me out` fields of the group meetings that you would like to modify to a new [valid list of meetings](#valid-list-of-meetings).
+
+> [!Warning]
+> The job will fail if no `Try me out` field is set (also if the field does not exist).
+
+The job reports the resulting schedule in an HTML page. As with the [View current schedule](#view-current-schedule) job, there is no direct way to create an HTML page as an output of a job on GitHub, so the job produces an *artifact* attached to the job run results. To download the ZIP and visualize the HTML page, click on the last run of the job and retrieve the "schedule" artifact that should appear at the end of the page.
+
+The command does not alter the data on GitHub by default but you may instruct it to apply the created schedule, which will effectively update the project's `Meeting` fields and reset all `Try me out` fields on GitHub.
 
 # Local tools for meeting planners
 
@@ -426,7 +444,7 @@ npx view-event > grid.html
 
 ### Create a schedule
 
-The `schedule` command creates a possible schedule grid for the event. The command reports an HTML page that contains the resulting grid and additional information about sessions. The command does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`meeting`, `room`, `day`, `slot`) on GitHub.
+The `schedule` command creates a possible schedule grid for the event. The command reports an HTML page that contains the resulting grid and additional information about sessions. The command does not alter the data on GitHub by default but you may instruct it to apply the created grid, which will effectively update the project's data fields (`Meeting`, `Room`, `Day`, `Slot`) on GitHub.
 
 The [Create a schedule](#create-a-schedule) job runs the `schedule` command.
 
@@ -467,6 +485,21 @@ But first you need to create a suitable `changes.yml` file. That YAML file needs
 Conveniently, the HTML page generated by the [view current schedule](#view-current-schedule) and the [create a schedule](#create-a-schedule) jobs ends with a serialization of the grid data as YAML. You may copy-and-paste that data into a `changes.yml` file, optionally amend it, and provide it as input to the `schedule` command to re-create the grid.
 
 The command will apply these changes to the schedule it creates, and validate and report the resulting schedule. Once you are satisfied with the changes, you may apply them (manually, using project views).
+
+### Try changes
+
+The `try-changes` command exposes another mechanism to try schedule changes that is less technically involved than the `--changes` option of the `schedule` command. The command retrieves would-be schedule changes defined in the `Try me out` field, replaces the `Meeting` field with them, and validates the resulting schedule.
+
+The [Try schedule changes](#try-schedule-changes) job runs the `try-changes` command.
+
+The command reports an HTML page that contains the resulting schedule and additional information about sessions. The command does not alter the data on GitHub by default but you may instruct it to apply the created schedule, which will effectively update the project's `Meeting` fields and reset all `Try me out` fields on GitHub.
+
+```bash
+npx tpac-breakouts try-changes > grid.html
+```
+
+> [!Warning]
+> The mechanism is currently limited to group meetings. It cannot be used to try schedule changes for breakout sessions.
 
 ### Validate session
 
@@ -534,7 +567,7 @@ Updating the `Room`, `Day` or `Slot` field of a session effectively changes the 
 * propagate the updates to the W3C calendar, using the [Update W3C calendar](#update-w3c-calendar) job.
 
 > [!Tip]
-> It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
+> It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes through the [try schedule changes](#try-schedule-changes) job (for group meetings), or the [test schedule changes](#test-schedule-changes) feature of the `schedule` command (for breakout sessions or meeting planners who like command-line tools).
 
 ### How to adjust the schedule for group meetings
 
@@ -598,7 +631,7 @@ Updating the `Meeting`, `Room` (`Day` and `Slot` as well, but we do not recommen
 * propagate the updates to the W3C calendar, using the [Update W3C calendar](#update-w3c-calendar) job.
 
 > [!Tip]
-> It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [test schedule changes](#test-schedule-changes) feature of the Create a schedule tool.
+> It is extremely easy to introduce conflicts in a schedule and there is no easy way to rollback changes once you have made them. Before you make changes to the schedule, we strongly recommend testing these changes locally through the [try schedule changes](#try-schedule-changes) job (for group meetings), or the [test schedule changes](#test-schedule-changes) feature of the `schedule` command (for breakout sessions or meeting planners who like command-line tools).
 
 ## How to set the title of group meeting issues
 
