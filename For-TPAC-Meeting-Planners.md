@@ -673,3 +673,13 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 # Cancel a session
 
 Not yet automated; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
+
+# Testing
+
+## Generated HTML
+
+Testing of HTML generation is done against reference pages. When HTML generation changes, the tests need to be updated:
+
+* Set a local environment variable UPDATE_REFS (to any value)
+* Run 'npm test'
+* Check diffs and commit the reference pages
