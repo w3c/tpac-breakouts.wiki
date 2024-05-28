@@ -1,8 +1,8 @@
 # Principles
 
 The tools in this repository can be used to organize:
-* group meetings during W3C TPAC events; or
-* breakout sessions during W3C breakouts events.
+* multi-day group meetings during W3C TPAC events; or
+* single-day breakout sessions during W3C breakouts events.
 
 At a high level, the tools support the following flow:
 
@@ -97,8 +97,8 @@ Views are not mandatory but are useful to manually [adjust the schedule](#how-to
 
 To start with, rename the default view `Flat list` and make sure its layout is "Table". Adjust column headings:
 
-* For a breakouts event, show `Title`, `Labels`, `Room`, `Day`, `Slot`, `Error`, `Warning`, `Check`, `Note`.
-* For group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Try me out`, `Error`, `Warning`, `Check`, `Note`.
+* For a single-day breakouts event, show `Title`, `Labels`, `Room`, `Day`, `Slot`, `Error`, `Warning`, `Check`, `Note`.
+* For multi-day group meetings, show `Title`, `Labels`, `Room`, `Meeting`, `Try me out`, `Error`, `Warning`, `Check`, `Note`.
 
 > [!Tip]
 > You may use the "Duplicate view" option from the "View options" menu of the `Flat list` view to speed up the creation of the following "Table" views.
