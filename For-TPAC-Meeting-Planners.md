@@ -647,6 +647,26 @@ For example:
 
 Session validation fails when the name of a group cannot be identified as an existing W3C group. If the group is supposed to be a W3C group, check the group name and type against the [W3C database](https://www.w3.org/admin/dashboard) and fix the name accordingly. If the group is not a W3C group ("Web Platform Tests", "WHATWG") but should meet nevertheless, add the group to the `W3CID_MAP` variable to tell the validation logic that this is normal. See [Variables tab](#variables-tab) for details.
 
+Session validation also fails when more than one issue exists for the same group, unless highlights are used as described below.
+
+### Group meeting highlight
+
+The issue title may also be completed with a meeting highlight. That meeting highlight can be used to clarify that the group will discuss a specific topic during a specific slot. This can be useful for groups with a large number of deliverables. Meeting highlights must come after a `:` or a `>`. Any number of spaces may be inserted before/after these characters.
+
+For example:
+
+* `WICG: Digital Credentials API`
+* `Second Screen WG > OSP`
+* `Media WG : WebCodecs`
+
+The full issue title (with the meeting highlight) will be used in the schedule grid and calendar.
+
+Multiple issues may be defined for the same group(s) provided they define different meeting highlights. For example, there may be three issues defined with the following titles:
+
+* `WICG`
+* `WICG: Digital Credential API`
+* `WICG: Fenced Frame`
+
 ## How to add a room, day or slot
 
 You may [adjust project settings](#adjust-project-settings) at any time. For example, you may introduce more slots, more rooms or extend the event to another day simply by adjusting the corresponding project fields. Of course, if you remove a room, day, or slot, you may want to [validate all sessions](#validate-all-sessions) again after updates to check group meetings in particular.
