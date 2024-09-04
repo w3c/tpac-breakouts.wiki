@@ -302,6 +302,7 @@ For breakouts events, upon issue creation, the job also adds a message from the 
 * **duration**: Session scheduled during a 30mn slot but 60mn was preferred. Pick up another slot if possible.
 * **minutes**: No link to the minutes whereas session is past. Check with session chairs.
 * **minutes origin**: Minutes are not stored on `www.w3.org` or `lists.w3.org`. Publish minutes on W3C's web site.
+* **switch**: Session scheduled in two different rooms from one slot to the other (note a switch of room between days and non consecutive slots is not reported as a warning)
 * **track**: Session scheduled at the same time as another session in the same track. Pick up another slot if possible.
 * **times**: Session scheduled at different times than requested ones in the session description. Make sure that everyone is fine with the schedule.
 * **plenary**: Session scheduled in parallel with a plenary meeting. Make sure that is intended.
