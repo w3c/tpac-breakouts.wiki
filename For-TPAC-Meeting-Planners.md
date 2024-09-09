@@ -551,9 +551,11 @@ npx list-chairs
 1. [Set things up](#setting-up-the-github-repository-and-project-for-the-event). At this stage, you should not try to enable synchronization with the W3C calendar (i.e., do not set the `calendar` setting in the [short description](#short-description)): there is nothing to schedule, there is no schedule, and you would not want to publicize it in any case.
 2. Collect breakouts/groups session proposals as open issues. Look for validation problems in project views and fix them (formatting problems, unknown groups or chairs, etc.).
 3. [Create and apply a first schedule grid](#create-a-schedule). You may want to create and review multiple grids before you apply one! Fix conflicts when they arise. [Adjust the schedule](#how-to-adjust-the-schedule) as needed.
-4. Once you are happy with the schedule, you may want to enable synchronization with the W3C calendar. Set the `calendar` setting to `draft` first, [update the W3C calendar](#update-w3c-calendar). Make sure the entries look good. Then set the setting to `tentative`, and update the W3C calendar again ("draft" calendar entries can be deleted, "tentative" calendar entries can only be canceled). If you do not want to propogate room names to the W3C calendar initially, add `rooms: hide` to the project's description.
+4. Once you are happy with the schedule, you may want to enable synchronization with the W3C calendar. Set the `calendar` setting to `draft` first, [update the W3C calendar](#update-w3c-calendar). Make sure the entries look good. Then set the setting to `tentative`, and update the W3C calendar again ("draft" calendar entries can be deleted, "tentative" calendar entries can only be canceled). If you do not want to propagate room names to the W3C calendar initially, add `rooms: hide` to the project's description.
 5. From then on, you can continue to adjust things: create new issues, change schedule, etc. At any time, you can [visualize the current schedule](#view-current-schedule). Note [canceling a session](#cancel-a-session) is not automated yet and requires manual interventation to cancel calendar entries that might have already been created.
-6. Set the `calendar` setting to `confirmed` once you are confident that the schedule will not change anymore and [update the W3C calendar](#update-w3c-calendar) again.
+6. Once you are confident that the schedule will not change anymore:
+   * In the project, drop `rooms: hide` and update the calendar setting to `confirmed`
+   * Run the job to [update the W3C calendar](#update-w3c-calendar) for all sessions with calendar entry status of `confirmed`.
 
 ## How to adjust the shedule
 
