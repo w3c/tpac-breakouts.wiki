@@ -81,7 +81,7 @@ The organization of W3C TPAC events is out of scope for this documentation. For 
 * Edit the project's short description as [described below](#short-description). This information is used by tools.
 * Consider making the project public through the "Danger zone". That is not mandatory. Experience suggests that proposers do not really like to see internals, especially if these internals include validation errors and warnings.
 * Under "Manage access", give [**@tpac-breakout-bot**](https://github.com/tpac-breakout-bot) write access to the project.
-* Add a new `Room` field through the "+ New field" button, field type "Single select". List room names as options with their capacity in parentheses, e.g., `Salon Ecija (30)`. You may create VIP rooms by adding "(VIP)", as in `Salon Ecija (30) (VIP)`. Casing and spaces do not matter. A VIP room appears in the schedule grid and you can assign a session or group meeting to a VIP room yourself (see [How to adjust the schedule](#how-to-adjust-the-shedule)), but the scheduler never assigns any session or group meeting to a VIP room by itself. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a schedule grid.
+* Add a new `Room` field through the "+ New field" button, field type "Single select". [List room names](#room-names-and-characteristics) as options. The list of rooms can be provided or adjusted later on. For obvious reasons, rooms must be known before attempting to create a schedule grid.
 * Add a new `Day` field through the "+ New field" button, field type "Single select". List event days as options, following the format `Day (YYYY-MM-DD)` or simply `YYYY-MM-DD`, e.g., `Monday (2023-09-11)`. The list of days can also be provided or adjusted later on. As for rooms, days must be known before attempting to create a schedule grid. For a TPAC breakouts day or other single-day events, the list will contain only one option!
 * Add a new `Slot` field through the "+ New field" button, field type "Single select". List TPAC breakout session slots as options, following the format `HH:mm - HH:mm`, e.g., `11:00 - 12:00`. Duration of the slot will be computed automatically. The list of slots can also be provided or adjusted later on. As for rooms and days, slots must be known before attempting to create a schedule grid.
 * If the sessions can be scheduled more than once during the event, add a new `Meeting` field through the "+ New field" button, field type "Text". That is typically needed for meetings at TPAC as groups may meet over a two-day period that spans multiple slots.
@@ -153,6 +153,28 @@ Examples of descriptions:
 * `meeting: TPAC 2023, timezone: Europe/Madrid`: breakouts event in Spain, calendar updates disabled
 * `meeting: TPAC 2024, timezone: America/Los_Angeles, type: group, calendar: confirmed`: group meeting on the West Coast, calendar entries to be confirmed.
 * `meeting: W3C Breakouts Day 2024, timezone: Etc/UTC, calendar: tentative, rooms: hide, plenary room: Ukulele, plenary holds: 3`: virtual breakouts event, tentative calendar entries without room info, plenary room name is Ukulele and can hold 3 sessions per slot.
+
+### Room names and characteristics
+
+The list of rooms appears under the `Room` field in the project settings. Each room is associated with an option. Room name may be anything, e.g., `Salon Ecija`. Room characteristics may be provided through the option's description. The description must be a list of characteristics names and values, separated by a newline. A line may start with `-` or `*`. The name of the characteristic must be followed by `:`. Casing in names and spaces do not matter, and characteristic names may appear in any order.
+
+Recognized room characteristics are:
+- `capacity`: to set the room's capacity in number of seats. Value must be an integer.
+- `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`.
+- `vip`: boolean flag to make the room a *VIP room*. A VIP room appears in the schedule grid and you can assign a session or group meeting to a VIP room yourself (see [How to adjust the schedule](#how-to-adjust-the-shedule)), but the scheduler never assigns any session or group meeting to a VIP room by itself. Value must be `true` or `false`.
+
+You may set additional characteristics. The code will simply ignore them.
+
+For example, to define a VIP room `Salon Ecija` with capacity 45 at the 2nd floor, set its description to:
+
+```
+- capacity: 45
+- location: 2nd floor
+- vip: true
+```
+
+> [!Note]
+> Room characteristics used to be captured in the room name itself. For example, you could also define a room whose name is `Salon Ecija (45 - 2nd floor) (VIP)` without a description. The code still supports this but this mechanism is deprecated. Please set characteristics using the room's description instead.
 
 ### Other notes on the project
 
