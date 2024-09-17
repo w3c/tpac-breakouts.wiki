@@ -36,9 +36,11 @@ W3C breakout planners observe this order of preference when scheduling:
 ## Other scheduling considerations for W3C breakout planners.
 
 * Avoid too many sessions in parallel; instead create more slots.
-* Seek a "best fit" between sessions and rooms given expressed constraints.
+* Seek a "best fit" between sessions and rooms given constraints expressed by the people who proposed the session.
 * Avoid scheduling conflicts between related sessions (e.g., by requesting two very similar sessions to consider merging into a single session).
 * Identify and communicate thematically related sessions (e.g., as "tracks") to make it easier for attendees to choose which sessions to join. Endeavor to schedule these in the same meeting space.
+
+Please note that, especially for large meetings, we cannot readily resolve all the conflicts that the attendees might experience. We acknowledge that many parallel sessions can lead to difficult choices for attendees.
 
 # Session deliverables
 
