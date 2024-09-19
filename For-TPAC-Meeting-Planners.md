@@ -203,6 +203,7 @@ Latest version of the code should be in past year's repository. Get it from ther
 * `README.md`
 * `package-lock.json`
 * `package.json`
+* `w3c.json`
 
 Adjust the contents of the `README.md` file to match the event.
 
