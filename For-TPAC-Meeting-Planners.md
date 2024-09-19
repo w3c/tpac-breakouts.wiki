@@ -207,6 +207,8 @@ Latest version of the code should be in past year's repository. Get it from ther
 
 Adjust the contents of the `README.md` file to match the event.
 
+Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
+
 Adjust the contents of the issue template (the `session.yml` file) to match the event, but please note that substantive changes to the issue template probably require also adjusting underlying tools.
 
 Note: Tools are shared among breakout year repos, and the source is in the `w3c/tpac-breakouts` repository.
