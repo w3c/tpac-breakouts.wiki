@@ -133,3 +133,7 @@ Never, unless you wish to withdraw your session proposal.
 ## Why does each meeting have its own GitHub repo?
 
 We expect time slots, room names, and track labels to change each meeting.
+
+# More Resources
+
+* [Web Engines Hackfest: How to facillitate a breakout discussion](https://gist.github.com/spectranaut/d000bcc297005c262b711c117c770b22)
