@@ -7,7 +7,7 @@ Sessions do not require formal approval; W3C breakout planners endeavor to sched
 See more below on [scheduling and room assignments](#scheduling-and-room-assignments).
 
 # Session scope
-* Sessions are intended to be for community discussion of topics, whether existing or new.
+* Sessions are intended to be for community discussion of topics related to Web technology or W3C, whether existing or new.
 * Sessions should not be used for group meetings. For example, a Working Group should not use a breakout session to have another hour for group discussion. Similarly, a Community Group should not use a breakout session for a Community Group meeting.
 * Sessions should not be commercial or promote products.
 
