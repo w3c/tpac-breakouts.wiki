@@ -11,7 +11,7 @@ Traditionally we’ve organized TPAC breakouts on Wednesday because many Working
 
 Note: In scheduling, we take into account additional factors that don't rise to high level goals.
 
-## Observations that impact scheduling
+## Scheduling considerations
 
 ### Number of TPAC attendees
 
