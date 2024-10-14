@@ -49,7 +49,7 @@ Although it remains our goal to enable all TPAC attendees to attend breakout ses
 
 To date we have preferred to accommodate all session proposals (as long as resources permit). We have managed sessions proposals with a light touch and worked with the proposers to help them achieve their goals. 
 
-We could instead prioritize the attendee experience by limiting the number of sessions in parallel by declining some proposed sessions. This could address some of the attendee feedback, but would also raise a number of questions: what criteria are used to decline a session and who gets to decide? Will fewer sessions lower the overall richness of the day's agenda? And, as in other situations, by reducing the number of sessions in parallel, we will need to find other days for those sessions, or drop them until the next time.
+We could instead prioritize the attendee experience by declining some sessions in order to limit the number of sessions in parallel. This could address some of the attendee feedback, but would also raise a number of questions: what criteria are used to decline a session and who gets to decide? Will fewer sessions lower the overall richness of the day's agenda? And, as in other situations, by reducing the number of sessions in parallel, we will need to find other days for those sessions, or drop them until the next time.
 
 ### Limit proposals per person
 
