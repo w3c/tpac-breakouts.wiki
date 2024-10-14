@@ -49,14 +49,18 @@ Although it remains our goal to enable all TPAC attendees to attend breakout ses
 
 To date we have preferred to accommodate all session proposals (as long as resources permit). We have managed sessions proposals with a light touch and worked with the proposers to help them achieve their goals. 
 
-We could instead prioritize the attendee experience by declining some sessions in order to limit the number of sessions in parallel. This could address some of the attendee feedback, but would also raise a number of questions: what criteria are used to decline a session and who gets to decide? Will fewer sessions lower the overall richness of the day's agenda? And, as in other situations, by reducing the number of sessions in parallel, we will need to find other days for those sessions, or drop them until the next time.
+We could instead prioritize the attendee experience by declining some sessions in order to limit the number of sessions in parallel. This could address some of the attendee feedback, but:
+
+* Attendee feedback suggests they want more breakouts, not fewer (though we recognize it is "more breakouts with fewer conflicts").
+* Fewer sessions might reduce the richness of the day's agenda.
+* We will still need to accommodate a large number of attendees, but in fewer rooms.
 
 ### Limit proposals per person
 
-In practice, we have treated sessions as though they are not finite resources, and thus it has not been an issue when an individual proposes more than one. We could adopt a policy limiting the number of proposals per person. This may not have much of an impact of people delegate sessions to other people.
+We could limit the number of session proposals per person. This might impact session diversity more than the number of sessions.
 
 ### Existing approaches where we can do more
 
 * Combine sessions. We do look for opportunities to combine similar proposals. However, more often than not proposers prefer to keep their sessions separate.
-* Breakouts are not group meetings. We ask that session proposers not use breakout slots for internal group (WG, CG, IG, BG) discussions. Breakouts are meant for discussion within the broader TPAC community. It makes sense to have a breakout session on a CG Specification that is gaining traction to socialize it with the broader community. We ask that people not organize a session for what amounts to an internal CG meeting on their work. We can do more to encourage and work with session proposers to keep certain topics on group agendas rather than as breakout sessions. 
-* Quality control. We anticipate seeking additional review by the W3C staff to detect spammy proposals, opportunities to move discussions to appropriate group meetings at other times during the week, and opportunities to combine sessions.
+* Breakouts are not for group meetings. We ask that session proposers not use breakout slots for internal group (WG, CG, IG, BG) discussions. Breakouts are meant for discussion within the broader TPAC community. It makes sense to have a breakout session on a CG Specification that is gaining traction to socialize it with the broader community. We ask that people not organize a session for what amounts to an internal CG meeting on their work. We can do more to encourage and work with session proposers to keep certain topics on group agendas rather than as breakout sessions. 
+* Staff review. We anticipate seeking additional review by the W3C staff to detect spammy proposals, opportunities to move discussions to appropriate group meetings at other times during the week, and opportunities to combine sessions.
