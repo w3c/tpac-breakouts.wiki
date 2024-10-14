@@ -7,7 +7,7 @@ Traditionally we’ve organized TPAC breakouts on Wednesday because many Working
 ## High-level scheduling goals
 
 * Organize breakout sessions so that all TPAC attendees can attend.
-* Take into account scheduling constraints expressed by session proposers. Where we cannot automatically take these into account, work with session proposers to minimize inconvenience.
+* Take into account scheduling constraints expressed by session proposers. Where we cannot fully satisfy these, we work with session proposers to minimize inconvenience.
 
 In our scheduling tool code we identify a number of more detailed goals and approaches.
 
