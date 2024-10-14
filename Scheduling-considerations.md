@@ -2,7 +2,7 @@ We document here some session scheduling considerations.
 
 ## Background
 
-Traditionally we’ve organized TPAC breakouts on Wednesday because many Working Groups (and now IGs and CGs, too) wanted to organize 2-day meetings. We saw an opportunity to make the week more interesting for travelers by adding a third day of discussions (sometimes plenary, sometimes breakouts). Scheduling breakouts on Wednesday meant that both “early week” and “last week” attendees could participate. This also meant that we would have the most attendees present on Wednesday. 
+Traditionally we’ve organized TPAC breakouts on Wednesday because many Working Groups (and now IGs and CGs, too) organized two full-day meetings. We saw an opportunity to make the week more interesting for travelers by adding a third day of discussions (sometimes plenary, sometimes breakouts). Scheduling breakouts on Wednesday meant that both “early week” and “last week” attendees could participate. This also meant that we would have the most attendees present on Wednesday. 
 
 ## High-level scheduling goals
 
