@@ -15,7 +15,7 @@ Note: In scheduling, we take into account additional factors that don't rise to 
 
 ### Number of TPAC attendees
 
-Our main constraint is the number of in-person attendees (e.g., more than 500). With our goal of organizing sessions so that all TPAC attendees can attend, we need to find enough rooms during a given time slot to accommodate them.
+Our main constraint is the number of in-person attendees (for example over 500 for TPAC 2024). With our goal of organizing sessions so that all TPAC attendees can attend, we need to find enough rooms during a given time slot to accommodate them.
 
 ### Room size
 
