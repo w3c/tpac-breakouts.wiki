@@ -25,7 +25,7 @@ We seek to have no more than around 35 people in a breakout session. For 500 att
 
 ### Session length
 
-Most session proposers want hour-long slots. In 2023 we offered the option of 30-minute time slots, and of the 69 proposed sessions, only a couple chose a 30-minute slot. So we did not offer 30-minute slots in 2024.
+Almost all session proposers want hour-long slots. In 2023 we offered the option of 30-minute time slots, and of the 69 proposed sessions, only a couple chose a 30-minute slot. So we did not offer 30-minute slots in 2024.
 
 ### Number of time slots per day
 
