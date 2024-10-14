@@ -19,7 +19,9 @@ Our main constraint is the number of in-person attendees (for example over 500 f
 
 ### Room size
 
-Large rooms can hold more people and reduce the number of parallel sessions. But in practice, if a room is too large or too crowded, the experience degrades due to acoustics and other factors. This is also the case for the group meetings held the other days of the week, but for breakouts there are fewer opportunities to address problems when time is limited to 1 hour and, by design, interactions are less structured.  We would like to have no more than around 35 people in a breakout session. For 500 attendees, that means about 15 rooms in a given time slot.
+Large rooms can hold more people and reduce the number of parallel sessions. But in practice, if a room is too large or too crowded, the experience degrades due to acoustics and other factors. This is also the case for the group meetings held the other days of the week, but for breakouts there are fewer opportunities to address problems when time is limited to 1 hour and, by design, interactions are less structured.  
+
+We seek to have no more than around 35 people in a breakout session. For 500 attendees, that means about 15 rooms in a given time slot.
 
 ### Session length
 
