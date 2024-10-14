@@ -39,7 +39,7 @@ Below are some ideas for reducing the number of sessions in parallel.
 
 ### More days for breakouts
 
-After TPAC 2023 (nearly 70 breakout sessions, 12 per slot) we heard clear demand for more breakout sessions and fewer overlaps and so we organized a [non-TPAC remote breakouts event](https://www.w3.org/2024/03/breakouts-day-2024/) in March 2024. Time zones create their own challenges, but we heard positive feedback and see this approach as a good way to satisfy the demand.
+After TPAC 2023 (nearly 70 breakout sessions, 12 per slot) we heard clear demand both for more breakout sessions and fewer overlaps and so we organized a [non-TPAC remote breakouts event](https://www.w3.org/2024/03/breakouts-day-2024/) in March 2024. Time zones create their own challenges, but we heard positive feedback and see this approach as a good way to satisfy the demand.
 
 ### Adjust for actual number of participants
 
