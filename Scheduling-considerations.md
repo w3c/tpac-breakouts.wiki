@@ -43,7 +43,9 @@ After TPAC 2023 (nearly 70 breakout sessions, 12 per slot) we heard clear demand
 
 ### Adjust for actual number of participants
 
-Although it remains our goal to enable all TPAC attendees to attend breakout sessions, in practice not all do, as we learned by examining data collected by staff from TPAC 2024. The data suggest that about 2/3 of TPAC attendees actually joined sessions in person. Thus, we expect to be able to reduce the number of sessions in parallel by about 1/3. However, if we cut the number of sessions on Wednesday (e.g., from 90 to 60) we may wish to add sessions to other days. That would likely mean taking time away from group meetings if we want to stick to the principle of enabling all attendees to participate in breakout sessions.
+Although it remains our goal to enable all TPAC attendees to attend breakout sessions, in practice not all do, as we learned by examining data collected by staff from TPAC 2024. The data suggest that about 2/3 of TPAC attendees actually joined sessions in person. Thus, we expect to be able to reduce the number of sessions in parallel by about 1/3. 
+
+However, if we cut the number of sessions on Wednesday (e.g., from 90 to 60) we may wish to add sessions to other days. That would likely mean taking time away from group meetings if we want to stick to the principle of enabling all attendees to participate in breakout sessions.
 
 ### Adjust priority of constituencies
 
