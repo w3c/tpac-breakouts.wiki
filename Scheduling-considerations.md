@@ -56,6 +56,7 @@ We could instead prioritize the attendee experience by declining some sessions i
 * Attendee feedback suggests they want more breakouts, not fewer (though we recognize it is "more breakouts with fewer conflicts").
 * Fewer sessions might reduce the richness of the day's agenda.
 * We will still need to accommodate a large number of attendees, but in fewer rooms.
+* We remain reluctant to add more formal process to breakouts day (e.g., a voting system to approve sessions).
 
 ### Limit proposals per person
 
