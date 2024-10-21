@@ -58,9 +58,10 @@ We could instead prioritize the attendee experience by declining some sessions i
 * We will still need to accommodate a large number of attendees, but in fewer rooms.
 * We remain reluctant to add more formal process to breakouts day (e.g., a voting system to approve sessions).
 
-### Limit proposals per person
+### Limit proposals in various ways
 
-We could limit the number of session proposals per person. This might impact session diversity more than the number of sessions.
+* We could limit the number of session proposals per person. This might impact session diversity more than the number of sessions.
+* We could limit the number of sessions per Member.
 
 ### Existing approaches where we can do more
 
