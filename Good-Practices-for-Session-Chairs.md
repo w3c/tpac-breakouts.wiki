@@ -112,6 +112,7 @@ If at any time prior to the day of breakouts the Chair wishes to retract their s
    * What are the next steps (possibly none)?
    * Who is responsible for carrying them out? (Could be a person from the session, or a group where work is ongoing, a new community group, the staff, etc.)
 * Save the minutes ("rrsagent, make minutes"). If your session is public, the minutes will be public. If your session is not public, the minutes will be W3C Member-only.
+* If using Zakim on IRC, end the meeting with "Zakim, end meeting".
 
 # After the session
 
