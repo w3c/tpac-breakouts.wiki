@@ -2,7 +2,7 @@
 
 This documentation is being revised to align with spreadsheet-based tooling. 
 
-Not covered here (and may be documented elsewhere);
+Not covered here (and may be documented elsewhere):
 
 * Advanced tool features that generally only François and Ian will use, including:
   * Getting a list of chair emails for communications with people who proposed sessions or who are group chairs.
@@ -18,8 +18,8 @@ Not covered here (and may be documented elsewhere);
 # Summary
 
 The tools in this repository can be used to organize:
-* multi-day group meetings during W3C TPAC events; or
-* single-day breakout sessions during W3C breakouts events.
+* multi-day group meetings during W3C TPAC events; and
+* single-day breakout sessions during W3C breakouts events (e.g., during TPAC or Breakouts Day)
 
 We use the following terms in this document:
 
