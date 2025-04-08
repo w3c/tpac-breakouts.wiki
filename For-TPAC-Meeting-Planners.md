@@ -290,7 +290,7 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 
 * **no** (default): the tool will not touch the W3C calendar at all. 
 * **draft**: publish the schedule to the W3C calendar where all the events are in "draft" state. Draft entries are not publicly visible but are visible to the calendar administrators. This setting is useful for confirming the tool is correctly pushing information to the calendar. Draft entries can be deleted.
-* **tentative**: publish the schedule to the W3C calendar where all the events are in "tentative" state. Use this setting as part of proposing a draft schedule to the community. Tentative entries cannot be deleted; only canceled. 
+* **tentative**: publish the schedule to the W3C calendar where all the events are in "tentative" state. Use this setting in conjunction with announcing a draft schedule to the community. It is a feature of the W3C calendar system that tentative entries cannot be deleted, only canceled. 
   * In addition, it is customary not to publish room names for TPAC group meetings until the schedule has been finalized. To hide room names, set the "Show rooms in calendar" parameter to "no" when publishing calendar entries in the tentative state. Note: it is generally not harmful to show room names for virtual meetings.
 * **confirmed**: publish the schedule to the W3C calendar where all the events are in "confirmed" state. Only use this setting when you are ready to announce the "final" schedule. Note that you can still update/modify calendar entries in the "confirmed" state after schedule changes. If you have set the "Show rooms in calendar" parameter to "no" for a "tentative" calendar, be sure to set it to "yes" for a confirmed calendar.
 
