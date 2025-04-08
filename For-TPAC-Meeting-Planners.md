@@ -76,7 +76,9 @@ The overall organization of W3C events is out of scope for this documentation. F
     
 > For sample timelines, see the [TPAC 2023 breakout planning calendar](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#calendar) and the [TPAC 2025 breakout planning calendar](https://github.com/w3c/tpac2024-breakouts/wiki/Meeting-Planner-Resources#calendar)
   
-# Tool overview
+# Set up
+
+## Tool overview
 
 * **A Google spreadsheet** for specifying event metadata, generating and editing schedules, and publishing acceptable schedules to the W3C calendar. 
 * **A GitHub repository** for collecting session proposals. 
@@ -84,7 +86,7 @@ The overall organization of W3C events is out of scope for this documentation. F
 
 > Note: For breakouts (for both TPAC and Breakouts Day) we invite the community to propose sessions directly in GitHub (via issues). Because planning TPAC group meetings is more complex, we generally ask group chairs to use WBS to provide information to the event planners, and then the event planners translate this information into GitHub session proposals. This allows group Chairs to focus express their needs simply via WBS, and for the meeting planners to schedule simple meetings as well as joint meetings and ad hoc meetings via GitHub session proposals.
 
-# Setting Up
+
 
 ## W3C calendar
 
