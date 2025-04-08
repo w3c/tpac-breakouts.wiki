@@ -27,11 +27,18 @@ We use the following terms in this document:
 * **Event**: A set of sessions to be scheduled in light of scheduling constraints from the event planner perspective: available days, rooms, and time slots. An event may be single-day (e.g., TPAC breakouts) or multi-day (e.g., TPAC group meetings). 
 * **Schedule**: The assignment of each session in an event to a day (or multiple days), time slot(s), and room(s). 
 
+## Overview of scheduling workflow
+
 At a high level, here's how we create schedules:
 
-* Event planners set up the tools described below and then invite session proposals.
-* The community proposes sessions up to some deadline.
-* As the deadline approaches, the events team explores potential schedules. The tool generates schedules automatically. Generally the events team will compare different automatically generated schedules and then choose ("adopt") the schedule that works best. The events team can then make manual changes as the landscape changes. For example, it may be necessary to add or remove available rooms. Or people might propose sessions after the deadline. Or people might discover new constraints that they would like taken into account. At any time, the events team can delete schedule data and ask the tool to fill in the blanks automatically. Often, the events team works with the community to resolve scheduling conflicts. 
+* Event planners set up the tools described below.
+* The Event planners invite the community to propose sessions (up to some deadline).
+* As the deadline approaches, the events team explores potential schedules given the proposed sessions. 
+  * At first, we use the tool to generate schedules automatically. 
+  * Generally the events team will compare different automatically generated schedules and then choose ("adopt") the schedule that works best. 
+  * The events team can then make manual changes as the landscape changes. For example, it may be necessary to add or remove available rooms. Or people might propose sessions after the deadline. Or people might discover new constraints that they would like taken into account. 
+  * At any time, the events team can delete schedule data and ask the tool to fill in the blanks automatically.         
+  * Often, the events team works with the community to resolve scheduling conflicts. 
 * After the deadline for session proposals, the events team publishes a draft schedule and invites feedback from the community.
 * After handling feedback on the draft schedule, the events team publishes a final schedule. This schedule can be accessed in a variety of ways, including a calendar feed and a "grid" that is published on the event Web site.
 
