@@ -303,9 +303,9 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 
 > Note: The tool does not yet automatically remove canceled sessions from a calendar; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
 
-# Special session situations
+# Special Cases
 
-## Group meetings (TPAC)
+## Group meetings (e.g., TPAC)
 
 For a single group meeting, the issue title must be the name of the group that will meet, as it appears in the [W3C database](https://www.w3.org/admin/dashboard), group type included (e.g., `Community Group`, `Working Group`). The group type may be abbreviated (`BG`, `CG`, `IG`, `WG`) to keep the title shorter. Casing does not matter.
 
