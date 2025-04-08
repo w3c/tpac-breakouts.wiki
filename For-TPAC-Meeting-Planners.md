@@ -273,7 +273,7 @@ The custom start/end times must *make sense*:
 Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
 
 * Call "Schedule v3" the previously adopted schedule. **Don't delete this sheet; it's a backup.**
-* On the Breakouts sheet clear all the room, slots, and day data. 
+* On the Breakouts sheet clear all the room, slots, and day data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
 * Activate the **Refresh sessions/groups (from GitHub)** menu 
 * Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
 * Activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet with v4 data, which you can now manually edit. 
