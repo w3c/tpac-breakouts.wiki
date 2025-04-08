@@ -144,7 +144,7 @@ A slot is defined by a start time, and end time, and a label for the slot (e.g.,
 
 ## GitHub Repo
 
-### Automatically create a GitHub repo
+### Automatic GitHub repo creation
 
 The repo is created through the Google spreadsheet. The following are created automatically:
 
