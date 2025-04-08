@@ -266,7 +266,7 @@ The custom start/end times must *make sense*:
 * The custom start/end times must be different from the times they refine
 * The custom start time must be before the custom end time.
 
-## Regenerating a brand new schedule after adopting a schedule
+## Regenerate a brand new schedule
 
 Suppose you have generated, adopted, and even manually edited a schedule and then decide you wish to generate a brand new schedule. You can do so as follows:
 
