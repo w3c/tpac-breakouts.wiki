@@ -276,7 +276,7 @@ Suppose you have generated, adopted, and even manually edited a schedule and the
 * On the Breakouts sheet clear all the room, slots, and day data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
 * Activate the **Refresh sessions/groups (from GitHub)** menu 
 * Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
-* Activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet with v4 data, which you can now manually edit. 
+* Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet with v4 data, which you can now manually edit. 
 * If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" sheet and activating the **Adopt schedule (on current sheet)** menu.
 
 ## Publish a schedule and calendar
