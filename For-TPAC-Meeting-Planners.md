@@ -123,7 +123,7 @@ Room name may be anything, e.g., `Salon Ecija`. Casing in names and spaces does 
 Recognized room characteristics are:
 
 * `capacity`: to set the room's capacity in number of seats. Value must be an integer.
-* `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`.
+* `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`. This information can help achieve some scheduling goals (through manual adjustments) such as scheduling accessibility-related sessions on the same floor.
 * `vip`: boolean flag to make the room a *VIP room*. A VIP room appears in the schedule grid and you can assign a session or group meeting to a VIP room yourself (see [How to adjust the schedule](#how-to-adjust-the-shedule)), but the scheduler never assigns any session or group meeting to a VIP room by itself. Value must be `true` or `false`.
 * Zoom related information (typically provided by Ralph). This data is copied to the calendar except where noted.
   * Zoom ID column
