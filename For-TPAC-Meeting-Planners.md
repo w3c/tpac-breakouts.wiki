@@ -86,8 +86,6 @@ The overall organization of W3C events is out of scope for this documentation. F
 
 > Note: For breakouts (for both TPAC and Breakouts Day) we invite the community to propose sessions directly in GitHub (via issues). Because planning TPAC group meetings is more complex, we generally ask group chairs to use WBS to provide information to the event planners, and then the event planners translate this information into GitHub session proposals. This allows group Chairs to focus express their needs simply via WBS, and for the meeting planners to schedule simple meetings as well as joint meetings and ad hoc meetings via GitHub session proposals.
 
-
-
 ## W3C calendar
 
 * Create a [Big meeting](https://www.w3.org/admin/tpacs/list) for the event so that calendar entries can be associated with the event in the W3C Calendar.
@@ -163,19 +161,9 @@ Note: The GitHub repo does not contain actual code. The jobs directly reference 
   * The automatic scheduling algorithm takes into account track information and seeks to put all sessions on a given track in the same (physical or virtual) room.
   * These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
 
-# Importing sessions
+# Sessions
 
-## Session validation
-
-The description of a breakout session or group meeting issue needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
-
-The tool supports validation of session descriptions and reports errors, warnings, and notes. Event planners typically will need to edit session proposals for a variety of reasons:
-
-* To resolve warnings and errors (see below).
-* To adjust IRC channel names.
-* To add or fix references to other sessions where the event planners should avoid conflicts.
-
-### Identifying chairs and groups
+## Identifying chairs and groups
 
 Event calendars includes invitations to W3C groups and individuals. This information comes from the W3C database. When session proposals on GitHub refer to groups or individuals and the tool cannot find a matching group or individual in the W3C database, the tool issues an error. Here are ways to resolve those errors:
 
@@ -184,6 +172,16 @@ Event calendars includes invitations to W3C groups and individuals. This informa
   * If there is no entry in the W3C database (for a user account or gropu), use a `-1` value (or a string) to tell the tool to ignore the problem. Examples: "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists" might be used in the session proposal but have no entry in the W3C database.
   
 After correcting errors, you can manually revalidate the sessions via the "Refresh sessions/groups" menu in the "Event" menu.
+
+## Validation
+
+The description of a breakout session or group meeting issue needs to follow a specific structure so that code can parse it. This structure is more or less enforced by the issue template, but nothing prevents proposers from further editing the issue description afterwards, and experience shows that they will do that. Proposers may also set a number of constraints (room capacity, sessions that would conflict with this one, instructions for meeting planners, etc.).
+
+The tool supports validation of session descriptions and reports errors, warnings, and notes. Event planners typically will need to edit session proposals for a variety of reasons:
+
+* To resolve warnings and errors (see below).
+* To adjust IRC channel names.
+* To add or fix references to other sessions where the event planners should avoid conflicts.
 
 ### Errors
 
