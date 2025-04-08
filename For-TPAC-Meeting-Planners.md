@@ -294,7 +294,9 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 
 > Note: The tool does not yet automatically remove canceled sessions from a calendar; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
 
-# Creating session descriptions for group meetings
+# Special session situations
+
+## Group meetings (TPAC)
 
 For a single group meeting, the issue title must be the name of the group that will meet, as it appears in the [W3C database](https://www.w3.org/admin/dashboard), group type included (e.g., `Community Group`, `Working Group`). The group type may be abbreviated (`BG`, `CG`, `IG`, `WG`) to keep the title shorter. Casing does not matter.
 
@@ -311,7 +313,7 @@ Session validation fails when the name of a group cannot be identified as an exi
 
 > Note: Session validation fails when more than one issue exists for the same group, unless highlights are used as described below.
 
-## Group meeting highlight
+### Group meeting highlight
 
 The issue title may also be completed with a meeting highlight. That meeting highlight can be used to clarify that the group will discuss a specific topic during a specific slot. This can be useful for groups with a large number of deliverables. Meeting highlights must come after a `:` or a `>`. Any number of spaces may be inserted before/after these characters.
 
@@ -329,7 +331,7 @@ Multiple issues may be defined for the same group(s) provided they define differ
 * `WICG: Digital Credential API`
 * `WICG: Fenced Frame`
 
-## Creating a plenary session
+## Plenary sessions
 
 > [!Warning]
 > Changes made to the tools to handle group meetings partially broke the plenary meeting mechanism. If you need plenary meetings for your event, ask François ([**@tidoust**](https://github.com/tidoust)) to stop procrastinating.
