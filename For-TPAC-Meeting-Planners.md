@@ -149,7 +149,7 @@ Note: The GitHub repo does not contain actual code. The jobs directly reference 
 ### Manual repo configuration
 
 * Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
-* Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through "Settings > Collaborators and teams" menu.
+* Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu.
 * Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
 * In the wiki for event attendees:
    * Publish the time slots for the event (as defined in the **Slots** sheet)
@@ -171,7 +171,7 @@ Event calendars includes invitations to W3C groups and individuals. This informa
 * Update a [spreadsheet for unknown GitHub or group names](https://docs.google.com/spreadsheets/d/1nbhf2BgQ5DwEe4wSDoioY8m-Pg4GTzxzPtbA1XdWdBY/edit?gid=0#gid=0). This spreadsheet connects the string found in the session proposal to a W3C ID in the W3C database.
   * If there is no entry in the W3C database (for a user account or gropu), use a `-1` value (or a string) to tell the tool to ignore the problem. Examples: "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists" might be used in the session proposal but have no entry in the W3C database.
   
-After correcting errors, you can manually revalidate the sessions via the "Refresh sessions/groups" menu in the "Event" menu.
+After correcting errors, you can manually revalidate the sessions via the **Refresh sessions/groups** menu in the **Event** menu.
 
 ## Validation
 
