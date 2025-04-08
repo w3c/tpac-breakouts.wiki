@@ -224,7 +224,7 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 * **instructions**: Proposal has instructions for meeting planners. Check and remove flag once addressed.
 * **irc channel**: IRC channel name was generated from the title. Check and remove flag once addressed.
 
-# Creating schedules
+# Schedules
 
 Below we describe the flow for creating, editing, and publishing a schedule.
 
