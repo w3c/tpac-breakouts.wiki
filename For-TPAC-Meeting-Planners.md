@@ -322,7 +322,7 @@ Session validation fails when the name of a group cannot be identified as an exi
 
 > Note: Session validation fails when more than one issue exists for the same group, unless highlights are used as described below.
 
-### Highlighting a specific group topic
+## Highlighting a specific group topic
 
 The issue title may also be completed with a meeting highlight. That meeting highlight can be used to clarify that the group will discuss a specific topic during a specific slot. This can be useful for groups with a large number of deliverables. Meeting highlights must come after a `:` or a `>`. Any number of spaces may be inserted before/after these characters.
 
