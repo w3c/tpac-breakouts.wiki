@@ -25,7 +25,7 @@ We use the following terms in this document:
 
 * **Session**: a proposed meeting, whether a single group meeting, joint group meeting, ad-hoc meeting, or breakout. The session description includes information about the meeting, scheduling constraints and preferences from the perspective of session proponents, and information to share with meeting participants such as agendas and links to minutes.
 * **Event**: A set of sessions to be scheduled in light of scheduling constraints from the event planner perspective: available days, rooms, and time slots. An event may be single-day (e.g., TPAC breakouts) or multi-day (e.g., TPAC group meetings). 
-* **Schedule**: The assignment of each session in an event to a day (or multiple days), time slot(s), and room(s). 
+* **Schedule**: The assignment of each session in an event to a day (or multiple days), time slot(s), and room(s). A schedule may be published in various formats, including as a series of events in a W3C calendar, as a grid, or as a list of sessions (sortable in various ways).
 
 ## Overview of scheduling workflow
 
