@@ -40,7 +40,7 @@ At a high level, here's how we create schedules:
   * At any time, the events team can delete schedule data and ask the tool to fill in the blanks automatically.         
   * Often, the events team works with the community to resolve scheduling conflicts. 
 * After the deadline for session proposals, the events team publishes a draft schedule and invites feedback from the community.
-* After handling feedback on the draft schedule, the events team publishes a final schedule. This schedule can be accessed in a variety of ways, including a calendar feed and a "grid" that is published on the event Web site.
+* After handling feedback on the draft schedule, the events team publishes a final schedule. (The schedule may still need to be modified and can be modified through the tools.) This schedule can be accessed in a variety of ways, including a calendar feed and a "grid" that is published on the event Web site.
 
 > Note: For TPAC, group meetings are organized as one event, and breakout sessions as a second event.
 
