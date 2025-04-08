@@ -112,7 +112,7 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
 * In the **Days** sheet fill out the list of days
 * In the **Slots** sheet fill out the list of time slots.
 
-> Note: Rooms, days, and slots can be filled out or updated at any time. You can define custom columns in the Rooms, Days, and Slots tabs. The tooling will simply ignore them.
+> Note: Rooms, days, and slots can be filled out or updated at any time. You can define custom columns in the Rooms, Days, and Slots sheets. The tooling will simply ignore them.
   
 #### Rooms
 
@@ -238,7 +238,7 @@ Validation errors and warnings are published in a companion sheet with the same 
 
 ## Adopt a schedule
 
-Once you have a "good enough" generated schedule and have corrected errors and warnings, you can "adopt" it as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. This will update the data on the Breakouts tab (to reflect the adopted schedule). 
+Once you have a "good enough" generated schedule and have corrected errors and warnings, you can "adopt" it as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. This will update the data on the Breakouts sheet (to reflect the adopted schedule). 
 
 > Note: We recommend not deleting a sheet that holds an adopted schedule (e.g., "Schedule v3") in case you want to restore this schedule later; see below.
 
@@ -277,11 +277,11 @@ Suppose you have generated, adopted, and even manually edited a schedule and the
 * Activate the **Refresh sessions/groups (from GitHub)** menu 
 * Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
 * Activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet with v4 data, which you can now manually edit. 
-* If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" tab and activating the **Adopt schedule (on current sheet)** menu.
+* If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" sheet and activating the **Adopt schedule (on current sheet)** menu.
 
 ## Publish a schedule and calendar
 
-The data on the Breakouts tab represents the current (adopted) schedule. The tool uses this data to generate the calendar.
+The data on the Breakouts sheet represents the current (adopted) schedule. The tool uses this data to generate the calendar.
 
 To publish the calendar, activate the **Publish adopted schedule and calendar** menu.
 
