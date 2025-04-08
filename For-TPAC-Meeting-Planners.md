@@ -116,7 +116,7 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
   
 #### Rooms
 
-Rooms may be physical (e.g., TPAC groups) or virtual (e.g., for Breakouts Day). The data supplied in the spreadsheet may differ between physical and virtual rooms.
+Rooms may be physical (e.g., TPAC groups) or virtual (e.g., for Breakouts Day). (Some data that makes sense for a physical room may not be relevant for a virtual room.)
 
 Room name may be anything, e.g., `Salon Ecija`. Casing in names and spaces does not matter.
 
