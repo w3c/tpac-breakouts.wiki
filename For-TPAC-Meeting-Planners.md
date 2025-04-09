@@ -33,13 +33,13 @@ At a high level, here's how we create schedules:
 
 * Event planners set up the tools described below.
 * Event planners invite the community to propose sessions (up to some deadline).
-* As the deadline approaches, the Event planners explores potential schedules given the proposed sessions. 
+* As the deadline approaches, Event planners explore potential schedules given the proposed sessions. 
   * At first, we use the tool to generate schedules automatically. 
-  * Generally the Event planners will compare different automatically generated schedules and then choose ("adopt") the schedule that works best. 
+  * Generally Event planners will compare different automatically generated schedules and then choose ("adopt") the schedule that works best. 
   * Event planners can then make manual changes as the landscape changes. For example, it may be necessary to add or remove available rooms. Or people might propose sessions after the deadline. Or people might discover new constraints that they would like taken into account. 
   * At any time, Event planners can delete schedule data and ask the tool to fill in the blanks automatically.         
   * Often, Event planners work with the community to resolve scheduling conflicts. 
-* After the deadline for session proposals, Event planners publish a draft schedule and invites feedback from the community.
+* After the deadline for session proposals, Event planners publish a draft schedule and invite feedback from the community.
 * After handling feedback on the draft schedule, Event planners publish a final schedule. (The schedule may still need to be modified and can be modified through the tools.) This schedule can be accessed in a variety of ways, including a calendar feed and a "grid" that is published on the event Web site.
 
 > Note: For TPAC, group meetings are organized as one event, and breakout sessions as a second event.
