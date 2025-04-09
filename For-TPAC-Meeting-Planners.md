@@ -32,21 +32,21 @@ We use the following terms in this document:
 At a high level, here's how we create schedules:
 
 * Event planners set up the tools described below.
-* The Event planners invite the community to propose sessions (up to some deadline).
-* As the deadline approaches, the events team explores potential schedules given the proposed sessions. 
+* Event planners invite the community to propose sessions (up to some deadline).
+* As the deadline approaches, the Event planners explores potential schedules given the proposed sessions. 
   * At first, we use the tool to generate schedules automatically. 
-  * Generally the events team will compare different automatically generated schedules and then choose ("adopt") the schedule that works best. 
-  * The events team can then make manual changes as the landscape changes. For example, it may be necessary to add or remove available rooms. Or people might propose sessions after the deadline. Or people might discover new constraints that they would like taken into account. 
-  * At any time, the events team can delete schedule data and ask the tool to fill in the blanks automatically.         
-  * Often, the events team works with the community to resolve scheduling conflicts. 
-* After the deadline for session proposals, the events team publishes a draft schedule and invites feedback from the community.
-* After handling feedback on the draft schedule, the events team publishes a final schedule. (The schedule may still need to be modified and can be modified through the tools.) This schedule can be accessed in a variety of ways, including a calendar feed and a "grid" that is published on the event Web site.
+  * Generally the Event planners will compare different automatically generated schedules and then choose ("adopt") the schedule that works best. 
+  * Event planners can then make manual changes as the landscape changes. For example, it may be necessary to add or remove available rooms. Or people might propose sessions after the deadline. Or people might discover new constraints that they would like taken into account. 
+  * At any time, Event planners can delete schedule data and ask the tool to fill in the blanks automatically.         
+  * Often, Event planners work with the community to resolve scheduling conflicts. 
+* After the deadline for session proposals, Event planners publish a draft schedule and invites feedback from the community.
+* After handling feedback on the draft schedule, Event planners publish a final schedule. (The schedule may still need to be modified and can be modified through the tools.) This schedule can be accessed in a variety of ways, including a calendar feed and a "grid" that is published on the event Web site.
 
 > Note: For TPAC, group meetings are organized as one event, and breakout sessions as a second event.
 
-## Resources for events planners and event attendees
+## Resources for Event planners and event attendees
 
-Before talking about tooling, we want to raise awareness about resources for event planners developed in association with these tools:
+Before talking about tooling, we want to raise awareness about resources for Event planners developed in association with these tools:
 
 * [Good Practices for Session Chairs](https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs)
 * [Policies](Policies) (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy, recording policy, [how to publish recordings](https://github.com/w3c/tpac-breakouts/wiki/How-to-publish-recordings-of-breakout-sessions), etc.)
