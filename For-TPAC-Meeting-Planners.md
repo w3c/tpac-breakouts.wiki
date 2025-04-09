@@ -324,7 +324,9 @@ Session validation fails when the name of a group cannot be identified as an exi
 
 ## Highlighting a specific group topic
 
-The issue title may also be completed with a meeting highlight. That meeting highlight can be used to clarify that the group will discuss a specific topic during a specific slot. This can be useful for groups with a large number of deliverables. Meeting highlights must come after a `:` or a `>`. Any number of spaces may be inserted before/after these characters.
+In general, session titles for group meetings are limited to a group's name. However, from time to time a Working Group (e.g., one with many deliverables) wants to highlight for other groups when (in which day/slot) they plan to discuss a particular topic. 
+
+The tooling supports the ability to put a topic in the session title in addition to the group's name. Meeting highlights must come after a `:` or a `>`. Any number of spaces may be inserted before/after these characters.
 
 For example:
 
