@@ -2,7 +2,7 @@
 
 This documentation is being revised to align with spreadsheet-based tooling. 
 
-Not covered here (and may be documented elsewhere):
+Not covered here (and may ultimately be documented elsewhere):
 
 * Advanced tool features that generally only François and Ian will use, including:
   * Getting a list of chair emails for communications with people who proposed sessions or who are group chairs.
