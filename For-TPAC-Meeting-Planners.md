@@ -127,7 +127,7 @@ Rooms may be physical (e.g., TPAC groups) or virtual (e.g., for Breakouts Day). 
 
 Room name may be anything, e.g., `Salon Ecija`. Casing in names and spaces does not matter.
 
-Recognized room characteristics are:
+Recognized room characteristics (columns in the sheet) are:
 
 * `capacity`: to set the room's capacity in number of seats. Value must be an integer.
 * `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`. This information can help achieve some scheduling goals (through manual adjustments) such as scheduling accessibility-related sessions on the same floor.
