@@ -98,7 +98,7 @@ The overall organization of W3C events is out of scope for this documentation. F
 * Create a [Big meeting](https://www.w3.org/admin/tpacs/list) for the event so that calendar entries can be associated with the event in the W3C Calendar.
 * Give the event a name (e.g., "Breakouts Day 2025").
 * Suggested calendar URLs (where YYYY is the current year):
-  * For a W3C TPAC event, `https://www.w3.org/calendar/tpac2024/`
+  * For a W3C TPAC event, `https://www.w3.org/calendar/tpacYYYY/`
   * For a breakouts event linked to TPAC, `https://www.w3.org/calendar/tpacYYYY/breakout-sessions/`
   * For a breakouts event on its own, `https://www.w3.org/calendar/breakouts-day-YYYY/`
 
