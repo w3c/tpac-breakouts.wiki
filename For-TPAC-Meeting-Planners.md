@@ -91,7 +91,7 @@ The overall organization of W3C events is out of scope for this documentation. F
 * **A GitHub repository** for collecting session proposals. 
 * **Other tools** We use a small number of other tools, including a script to translate the calendar representation of the schedule into an HTML representation, generally used within the event Web site on w3.org.
 
-> Note: For breakouts (for both TPAC and Breakouts Day) we invite the community to propose sessions directly in GitHub (via issues). Because planning TPAC group meetings is more complex, we generally ask group chairs to use WBS to provide information to the event planners, and then the event planners translate this information into GitHub session proposals. This allows group Chairs to focus express their needs simply via WBS, and for the meeting planners to schedule simple meetings as well as joint meetings and ad hoc meetings via GitHub session proposals.
+> Note: For breakouts (for both TPAC and Breakouts Day) we invite the community to propose sessions directly in GitHub (via issues). Because planning TPAC group meetings is more complex, we have traditionally asked group chairs to use WBS to provide information to the event planners, and then the event planners translate this information into GitHub session proposals. This allows group Chairs to focus express their needs simply via WBS, and for the meeting planners to schedule simple meetings as well as joint meetings and ad hoc meetings via GitHub session proposals.
 
 ## W3C calendar
 
