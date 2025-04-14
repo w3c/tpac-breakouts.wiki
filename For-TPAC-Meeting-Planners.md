@@ -228,6 +228,8 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 
 Below we describe the flow for creating, editing, and publishing a schedule.
 
+The Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it (see "Refresh sessions" below) as well as the assignment of days, rooms, and slots to those sessions. Those assignments can be made automatically (see "Adopt a schedule" below) or manually (see "Manually edit a schedule"). 
+
 > Note that you can always use the Spreadsheet "undo" function to undo mistakes, although below we describe more convenient ways to experiment with and restore schedules.
 
 ## Refresh sessions
@@ -236,16 +238,27 @@ Activate the **Refresh sessions/groups (from GitHub)** menu to read the latest s
 
 ## Generate a schedule
 
-Activate the **Schedule sessions/groups** menu, which generates a grid view of the schedule on a new sheet. The tool generates a schedule based on current session data and event metadata in the Breakouts sheet. This means:
+Activate the **Schedule sessions/groups** menu, which generates a grid view of the schedule on a new sheet. In the generated grid view on a new sheet:
+
+* Where day or room or slot information has already been assigned to a session in the Breakouts sheet, the tool preserves those assignments.
+* Where there are no assignments, the tool automatically generates assignments based on constraints expressed in the sessions and available days, rooms, and slots.
+
+The tool does **not** modify the Breakouts sheet itself during this process; the tool only "fills in the blanks (if any) in the generated grid view.
+
+Notes:
 
 * You should refresh session data before generating a schedule.
-* The generator tool preserves all schedule information already in the Breakouts tab.
-
-Validation errors and warnings are published in a companion sheet with the same name.
+* Validation errors and warnings are published in a companion sheet with the same name.
 
 ## Adopt a schedule
 
-Once you have a "good enough" generated schedule and have corrected errors and warnings, you can "adopt" it as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. This will update the data on the Breakouts sheet (to reflect the adopted schedule). 
+Each time you generate a grid view, the tool "scrambles" the sessions before filling in the blanks. This makes it possible to generate multiple grid views automatically (all likely quite different schedules) and compare them. Then:
+
+* Choose the "best" generated grid.
+* Correct any errors and warnings.
+* "Adopt it" as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. 
+
+This causes the tool to modify the Breakouts sheet itself (filling in the blanks).
 
 > Note: We recommend not deleting a sheet (e.g., "Schedule v3") that holds the data adopted into the Breakouts sheet. This sheet can serve as a backup in case you decide to "throw out" the adopted schedule and try something else, then decide you actually want to restore the previous schedule.
 
