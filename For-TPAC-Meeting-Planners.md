@@ -109,7 +109,7 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
 ### Configure metadata
 
 * In the **Event** sheet:
-  * Specify the GitHub repository name (where YYYY is the current year):
+  * Specify the GitHub repository name in the `w3c` organization (where YYYY is the current year):
      * For a W3C TPAC event, `tpacYYYY-meetings`
      * For a breakouts event linked to TPAC, `tpacYYYY-breakouts`
      * For a breakouts event on its own, `breakouts-day-YYYY`
