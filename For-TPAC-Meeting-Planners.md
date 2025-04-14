@@ -1,23 +1,5 @@
-# Status
-
-This documentation is being revised to align with spreadsheet-based tooling. 
-
-Not covered here (and may ultimately be documented elsewhere):
-
-* Advanced tool features that generally only François and Ian will use, including:
-  * Getting a list of chair emails for communications with people who proposed sessions or who are group chairs.
-  * Tools for adding links to minutes to session proposals (which are then published to the calendar).
-  * Tools for setting up IRC bots
-  * Tools for managing and publishing recordings.
-* Advanced setup requirements generally only François and Ian will use, including:
-  * Setting up secrets and variables (e.g., personal access tokens)
-* Command line usage  
-* Details of how the tools work (actions, issue templates, etc.)
-
-
-# Summary
-
 The tools in this repository can be used to organize:
+
 * multi-day group meetings during W3C TPAC events; and
 * single-day breakout sessions during W3C breakouts events (e.g., during TPAC or Breakouts Day)
 
@@ -374,3 +356,17 @@ The scheduler will automatically assign a plenary meeting to an available slot a
 The scheduler will create one calendar event per plenary meeting, linked from all sessions in the plenary meeting.
 
 Sessions in a plenary meeting are listed in the agenda of the calendar event in the order of their issue number. To specify a different order, add `order: [pos]` instructions to the "Note" custom project field of each session in the plenary, where `order: 1` signals the first position (sessions without an explicit order are listed last, in the order of their issue number).
+
+## Todo
+
+Not covered here (and may ultimately be documented elsewhere):
+
+* Advanced tool features that generally only François and Ian will use, including:
+  * Getting a list of chair emails for communications with people who proposed sessions or who are group chairs.
+  * Tools for adding links to minutes to session proposals (which are then published to the calendar).
+  * Tools for setting up IRC bots
+  * Tools for managing and publishing recordings.
+* Advanced setup requirements generally only François and Ian will use, including:
+  * Setting up secrets and variables (e.g., personal access tokens)
+* Command line usage  
+* Details of how the tools work (actions, issue templates, etc.)
