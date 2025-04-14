@@ -247,7 +247,7 @@ Validation errors and warnings are published in a companion sheet with the same 
 
 Once you have a "good enough" generated schedule and have corrected errors and warnings, you can "adopt" it as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. This will update the data on the Breakouts sheet (to reflect the adopted schedule). 
 
-> Note: We recommend not deleting a sheet that holds an adopted schedule (e.g., "Schedule v3") in case you want to restore this schedule later; see below.
+> Note: We recommend not deleting a sheet (e.g., "Schedule v3") that holds the data adopted into the Breakouts sheet. This sheet can serve as a backup in case you decide to "throw out" the adopted schedule and try something else, then decide you actually want to restore the previous schedule.
 
 ## Manually edit a schedule
 
