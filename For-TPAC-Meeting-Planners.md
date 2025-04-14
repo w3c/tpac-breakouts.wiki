@@ -268,25 +268,7 @@ To change the schedule (e.g., switch rooms for two sessions, or switch their slo
 
 > Note: You may wish to revalidate the schedule after manual editing via the **Revalidate metadata / adopted schedule (after manual edits)** (advanced) menu.
 
-### Custom time slots
 
-By default, a session is scheduled in a slot using the predefined values from the Slots sheet. However, the tool supports manually edited slot values for a special situation: the session starts later than the start time of a predefined slot, or ends before the end time of a predefined slot. For a non-predefined slot:
-
-* Choose the closest predefined slot.
-* Insert the actual start/end time right after the slot's time enclosed in `<>` (without any space before the left angle bracket). 
-
-For example:
-
-* `9:00<8:30>`: meeting starts at 8:30, not 9:00
-* `9:00 - 11:00<10:45>`: meeting ends at 10:45, not 11:00
-* `11:00<11:30> - 13:00<12:45>`: meeting starts at 11:30 and ends at 12:45
-
-The custom start/end times must *make sense*:
-
-* The custom start time cannot overlap with a previous slot
-* The custom end time cannot overlap with a next slot
-* The custom start/end times must be different from the times they refine
-* The custom start time must be before the custom end time.
 
 ## Regenerate a brand new schedule
 
@@ -317,6 +299,26 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 > Note: The tool does not yet automatically remove canceled sessions from a calendar; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
 
 # Special Cases
+
+## Custom time slots
+
+By default, a session is scheduled in a slot using the predefined values from the Slots sheet. However, the tool supports manually edited slot values for a special situation: the session starts later than the start time of a predefined slot, or ends before the end time of a predefined slot. For a non-predefined slot:
+
+* Choose the closest predefined slot.
+* Insert the actual start/end time right after the slot's time enclosed in `<>` (without any space before the left angle bracket). 
+
+For example:
+
+* `9:00<8:30>`: meeting starts at 8:30, not 9:00
+* `9:00 - 11:00<10:45>`: meeting ends at 10:45, not 11:00
+* `11:00<11:30> - 13:00<12:45>`: meeting starts at 11:30 and ends at 12:45
+
+The custom start/end times must *make sense*:
+
+* The custom start time cannot overlap with a previous slot
+* The custom end time cannot overlap with a next slot
+* The custom start/end times must be different from the times they refine
+* The custom start time must be before the custom end time.
 
 ## Group meetings (e.g., TPAC)
 
