@@ -228,9 +228,9 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 
 Below we describe the flow for creating, editing, and publishing a schedule.
 
-The Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it (see "Refresh sessions" below) as well as the assignment of days, rooms, and slots to those sessions. Those assignments can be made automatically (see "Adopt a schedule" below) or manually (see "Manually edit a schedule"). 
+The Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) as well as the assignment of days, rooms, and slots to those sessions. Those assignments can be made automatically (see "Generate a schedule" below) or manually (see "Manually edit a schedule"). 
 
-> Note that you can always use the Spreadsheet "undo" function to undo mistakes, although below we describe more convenient ways to experiment with and restore schedules.
+> Note that you can always use the Spreadsheet "undo" function to undo edits, although below we describe more convenient ways to experiment with and restore schedules.
 
 ## Refresh sessions
 
@@ -240,10 +240,10 @@ Activate the **Refresh sessions/groups (from GitHub)** menu to read the latest s
 
 Activate the **Schedule sessions/groups** menu, which generates a grid view of the schedule on a new sheet. In the generated grid view on a new sheet:
 
-* Where day or room or slot information has already been assigned to a session in the Breakouts sheet, the tool preserves those assignments.
-* Where there are no assignments, the tool automatically generates assignments based on constraints expressed in the sessions and available days, rooms, and slots.
+* Where days, rooms, or slots have already been assigned to a session in the Breakouts sheet, the tool preserves those assignments.
+* Where there are no assignments, the tool automatically generates assignments (taking into account constraints expressed in the session descriptions and not-yet-assigned days, rooms, and slots).
 
-The tool does **not** modify the Breakouts sheet itself during this process; the tool only "fills in the blanks (if any) in the generated grid view.
+The tool does **not** modify the Breakouts sheet itself during this process; the tool only "fills in the blanks" (if any) in the generated grid view.
 
 Notes:
 
@@ -252,7 +252,7 @@ Notes:
 
 ## Adopt a schedule
 
-Each time you generate a grid view, the tool "scrambles" the sessions before filling in the blanks. This makes it possible to generate multiple grid views automatically (all likely quite different schedules) and compare them. Then:
+The tool randomizes sessions as part of generating a grid and filling in the blanks. The randomization means that  generated grids are all different from each other, and some are likely more interesting than others. Event planners generally compare a series of generated grids and pick the best one. Thus, after generating several grids:
 
 * Choose the "best" generated grid.
 * Correct any errors and warnings.
