@@ -190,7 +190,11 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 
 Below we describe the flow for creating, editing, and publishing a schedule.
 
-The Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) as well as the assignment of days, rooms, and slots to those sessions. Those assignments can be made automatically (see "Generate a schedule" below) or manually (see "Manually edit a schedule"). 
+For Breakouts sessions, the Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) as well as the assignment of days, slots, and rooms to those sessions.
+
+For Group meetings, the Meetings sheet represents the adopted schedule (the assignment of days, slots, and rooms to sessions). The 'List' sheet includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) 
+
+For both types of events, assignments of days, slots, and rooms to sessions can be made automatically (see "Generate a schedule" below) or manually (see "Manually edit a schedule"). 
 
 > Note that you can always use the Spreadsheet "undo" function to undo edits, although below we describe more convenient ways to experiment with and restore schedules.
 
