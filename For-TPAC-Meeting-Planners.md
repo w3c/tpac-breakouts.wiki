@@ -215,6 +215,7 @@ Notes:
 
 * You should refresh session data before generating a schedule.
 * Validation errors and warnings are published in a companion sheet with the same name.
+* The spreadsheet is set up to protect sheets so that they are not modified or deleted accidentally. In general, if you are prompted with a warning not to proceed, you should obey the warning. There is, however, once exception: when you want to delete a sheet that holds a generated schedule, you will be prompted twice and, if you are certain you want to delete the generated schedule, you should proceed despite the warnings.
 
 ## Adopt a schedule
 
@@ -233,8 +234,6 @@ This causes the tool to modify the Breakouts sheet (or Meetings sheet for group 
 To change the schedule (e.g., switch rooms for two sessions, or switch their slots), edit data on the Breakouts Day. Then you can activate the **Schedule sessions/groups** menu to generate a new sheet that is a grid view of the manually edited schedule. 
 
 > Note: You may wish to revalidate the schedule after manual editing via the **Revalidate metadata / adopted schedule (after manual edits)** (advanced) menu.
-
-
 
 ## Regenerate a brand new schedule
 
