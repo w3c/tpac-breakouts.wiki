@@ -357,16 +357,16 @@ The scheduler will create one calendar event per plenary meeting, linked from al
 
 Sessions in a plenary meeting are listed in the agenda of the calendar event in the order of their issue number. To specify a different order, add `order: [pos]` instructions to the "Note" custom project field of each session in the plenary, where `order: 1` signals the first position (sessions without an explicit order are listed last, in the order of their issue number).
 
-## Todo
+## Internal and low-level Matters
 
-Not covered here (and may ultimately be documented elsewhere):
+### Repo template
+### Issue templates
+### GitHub repo configuration
+### Command line usage
 
-* Advanced tool features that generally only François and Ian will use, including:
-  * Getting a list of chair emails for communications with people who proposed sessions or who are group chairs.
-  * Tools for adding links to minutes to session proposals (which are then published to the calendar).
-  * Tools for setting up IRC bots
-  * Tools for managing and publishing recordings.
-* Advanced setup requirements generally only François and Ian will use, including:
-  * Setting up secrets and variables (e.g., personal access tokens)
-* Command line usage  
-* Details of how the tools work (actions, issue templates, etc.)
+## Additional tools
+
+### Updating session descriptions with minutes
+### IRC channel and bot management
+### Managing and publishing recordings
+### Getting a list of chair emails
