@@ -200,16 +200,16 @@ For both types of events, assignments of days, slots, and rooms to sessions can 
 
 ## Refresh sessions
 
-Activate the **Refresh sessions/groups (from GitHub)** menu to read the latest session data from GitHub into the Breakouts sheet. It is good practice to refresh sessions on a regular basis, especially before doing any schedule generation.
+Activate the **Refresh sessions/groups (from GitHub)** menu to read the latest session data from GitHub into the Breakouts sheet (or List sheet for group meetings). It is good practice to refresh sessions on a regular basis, especially before doing any schedule generation.
 
 ## Generate a schedule
 
 Activate the **Schedule sessions/groups** menu, which generates a grid view of the schedule on a new sheet. In the generated grid view on a new sheet:
 
-* Where days, rooms, or slots have already been assigned to a session in the Breakouts sheet, the tool preserves those assignments.
+* Where days, rooms, or slots have already been assigned to a session in the Breakouts sheet (or Meetings sheet for group meetings), the tool preserves those assignments.
 * Where there are no assignments, the tool automatically generates assignments (taking into account constraints expressed in the session descriptions and not-yet-assigned days, rooms, and slots).
 
-The tool does **not** modify the Breakouts sheet itself during this process; the tool only "fills in the blanks" (if any) in the generated grid view.
+The tool does **not** modify the Breakouts sheet (or Meetings sheet for group meetings) itself during this process; the tool only "fills in the blanks" (if any) in the generated grid view.
 
 Notes:
 
@@ -224,9 +224,9 @@ The tool randomizes sessions as part of generating a grid and filling in the bla
 * Correct any errors and warnings.
 * "Adopt it" as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. 
 
-This causes the tool to modify the Breakouts sheet itself (filling in the blanks).
+This causes the tool to modify the Breakouts sheet (or Meetings sheet for group meetings) itself (filling in the blanks).
 
-> Note: We recommend not deleting a sheet (e.g., "Schedule v3") that holds the data adopted into the Breakouts sheet. This sheet can serve as a backup in case you decide to "throw out" the adopted schedule and try something else, then decide you actually want to restore the previous schedule.
+> Note: We recommend not deleting a sheet (e.g., "Schedule v3") that holds the data adopted into the Breakouts sheet (or Meetings sheet). This sheet can serve as a backup in case you decide to "throw out" the adopted schedule and try something else, then decide you actually want to restore the previous schedule.
 
 ## Manually edit a schedule
 
@@ -241,15 +241,15 @@ To change the schedule (e.g., switch rooms for two sessions, or switch their slo
 Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
 
 * Call "Schedule v3" the previously adopted schedule. **Don't delete this sheet; it's a backup.**
-* On the Breakouts sheet clear all the room, slots, and day data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
+* On the Breakouts sheet (or Meetings sheet) clear all the room, slots, and day data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
 * Activate the **Refresh sessions/groups (from GitHub)** menu 
 * Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
-* Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet with v4 data, which you can now manually edit. 
+* Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet (or Meetings sheet) with v4 data, which you can now manually edit. 
 * If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" sheet and activating the **Adopt schedule (on current sheet)** menu.
 
 ## Publish a schedule and calendar
 
-The data on the Breakouts sheet represents the current (adopted) schedule. The tool uses this data to generate the calendar.
+The data on the Breakouts sheet (or Meetings sheet for group meetings) represents the current (adopted) schedule. The tool uses this data to generate the calendar.
 
 To publish the calendar, activate the **Publish adopted schedule and calendar** menu.
 
