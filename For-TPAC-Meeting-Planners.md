@@ -86,7 +86,7 @@ The overall organization of W3C events is out of scope for this documentation. F
 
 ## Google spreadsheet
 
-Work with Ian and François to get a properly setup Google spreadsheet for the event.
+Work with Ian and François to get a properly setup Google spreadsheet for the event (see [Setting up a spreadsheet for a new event](#setting-up-a-spreadsheet-for-a-new-event)).
 
 ### Configure metadata
 
@@ -126,29 +126,9 @@ A slot is defined by a start time, and end time, and a label for the slot (e.g.,
 
 ## GitHub Repo
 
-### Automatic GitHub repo creation
-
-The repo is created through the Google spreadsheet. The following are created automatically:
-
-* An issue template for session proposals. The shape of the template depends on the type of event (group meeting or breakout).
-* Actions to automate or semi-automate some processes such as session validation, interactions with the W3C calendar, IRC bot setup, and so on. Jobs run in the name of the [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot). That is on purpose, to make it clear that possible updates were made through some automated process.
-
-Note: The GitHub repo does not contain actual code. The jobs directly reference the `w3c/tpac-breakouts` repository to access the tools.
-
-### Manual repo configuration
+Work with Ian and François to get a properly setup GitHub repo for the event (see [Generating and configuring the GitHub repo](#generating-and-configuring-the-GitHub-repo)). Once the repo has been set up, Event planners should:
 
 * Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
-* Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu.
-* Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
-* In the wiki for event attendees:
-   * Publish the time slots for the event (as defined in the **Slots** sheet)
-   * Publish policies for attendees. Typically this is a set of event-specific policies followed by a link to general policies (see [example policies for Breakouts Day 2025](https://github.com/w3c/breakouts-day-2025/wiki/Policies))
-* In the wiki for event planners:
-  * Calendar for sending messages and other activities
-  * Draft messages to send to the community.
-* Optionally a set of tracks (implemented as GitHub issue labels). 
-  * The automatic scheduling algorithm takes into account track information and seeks to put all sessions on a given track in the same (physical or virtual) room.
-  * These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
 
 # Sessions
 
@@ -359,9 +339,31 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 ## Internal and low-level Matters
 
-### Repo template
-### Issue templates
-### GitHub repo configuration
+### Setting up a spreadsheet for a new event
+* In the shared drive, in the folder `tpac-breakouts` create a copy of `[Template] TPAC YYYY - [group meetings or breakouts]`. Rename the new spreadsheet appropriately.
+* Add the Event menu to that spreadsheet by opening the `tpac-breakouts` script, in the pulldown selecting the function `_createOnOpenTrigger`, and running it. This function attaches the Event menu to all spreadsheets in the current folder where `tpac-breakouts` is run.
+* In the new spreadsheet on the `Event` sheet, set the `Type`, `GitHub repository name`, `Meeting name in calendar`, and `Timezone` parameters. 
+
+### Generating and configuring the GitHub repo
+
+* Once you have identified the GitHub repo in the `Event` sheet, you can create it by selecting the `Advanced / Create GitHub Repository` menu. This will take a while (typically over 1 minute).
+   * The GitHub repo does not contain actual code. The jobs directly reference the `w3c/tpac-breakouts` repository to access the tools.
+   * The new GitHub repo is created by cloning this [repo template](https://github.com/tidoust/tpac-breakouts-template). 
+* Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
+* Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu. this makes clear when updates were made through some automated process.
+* François sets up the necessary secrets and variables for access to W3C systems such as the calendar.
+* Modify the issue template as needed.
+* Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
+* In the wiki for event attendees:
+   * Publish the time slots for the event (as defined in the **Slots** sheet)
+   * Publish policies for attendees. Typically this is a set of event-specific policies followed by a link to general policies (see [example policies for Breakouts Day 2025](https://github.com/w3c/breakouts-day-2025/wiki/Policies))
+* In the wiki for event planners:
+  * Calendar for sending messages and other activities
+  * Draft messages to send to the community (look at last year's messages)
+* Optionally a set of tracks (implemented as GitHub issue labels). 
+  * The automatic scheduling algorithm takes into account track information and seeks to put all sessions on a given track in the same (physical or virtual) room.
+  * These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
+
 ### Command line usage
 
 ## Additional tools
