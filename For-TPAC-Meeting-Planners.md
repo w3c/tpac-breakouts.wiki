@@ -355,7 +355,7 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
 * Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu. this makes clear when updates were made through some automated process.
 * François sets up the necessary secrets and variables for access to W3C systems such as the calendar.
-* Modify the issue template as needed.
+* Modify the issue template as needed (e.g., to check to see that any meeting dates are correct).
 * Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
 * In the wiki for event attendees:
    * Publish the time slots for the event (as defined in the **Slots** sheet)
