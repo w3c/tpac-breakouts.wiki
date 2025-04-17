@@ -90,13 +90,6 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
 
 ### Configure metadata
 
-* In the **Event** sheet:
-  * Specify the GitHub repository name in the `w3c` organization (where YYYY is the current year):
-     * For a W3C TPAC event, `tpacYYYY-meetings`
-     * For a breakouts event linked to TPAC, `tpacYYYY-breakouts`
-     * For a breakouts event on its own, `breakouts-day-YYYY`
-  * Put the same name provided for the calendar in the "Meeting name in calendar" value cell (e.g., "Breakouts Day 2025").
-  * Check/Set the timezone value and other calendar settings
 * In the **Rooms** sheet specify room info. 
 * In the **Days** sheet fill out the list of days
 * In the **Slots** sheet fill out the list of time slots.
@@ -345,7 +338,14 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 ### Setting up a spreadsheet for a new event
 * In the shared drive, in the folder `tpac-breakouts` create a copy of `[Template] TPAC YYYY - [group meetings or breakouts]`. Rename the new spreadsheet appropriately.
 * Add the Event menu to that spreadsheet by opening the `tpac-breakouts` script, in the pulldown selecting the function `_createOnOpenTrigger`, and running it. This function attaches the Event menu to all spreadsheets in the current folder where `tpac-breakouts` is run.
-* In the new spreadsheet on the `Event` sheet, set the `Type`, `GitHub repository name`, `Meeting name in calendar`, and `Timezone` parameters. 
+* In the **Event** sheet:
+  * Set the meeting Type
+  * Specify the GitHub repository name in the `w3c` organization (where YYYY is the current year):
+     * For a W3C TPAC event, `tpacYYYY-meetings`
+     * For a breakouts event linked to TPAC, `tpacYYYY-breakouts`
+     * For a breakouts event on its own, `breakouts-day-YYYY`
+  * Put the same name provided for the calendar in the "Meeting name in calendar" value cell (e.g., "Breakouts Day 2025").
+  * Check/Set the timezone value and other calendar settings
 
 ### Generating and configuring the GitHub repo
 
