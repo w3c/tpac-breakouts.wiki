@@ -35,9 +35,9 @@ Before talking about tooling, we want to raise awareness about resources for Eve
 * [Scheduling considerations](https://github.com/w3c/tpac-breakouts/wiki/Scheduling-considerations) for meeting planners, to help reduce conflicts from the perspective of people attending sessions.
 * Communications. These are emails to the community inviting sessions and announcing schedules. For sample communications, see [TPAC 2023 breakouts communications](https://github.com/w3c/tpac2023-breakouts/wiki/Meeting-Planner-Resources#communications)
 
-## Typical calendar
+## Typical planning calendar
 
-The overall organization of W3C events is out of scope for this documentation. For W3C breakouts events, the following considerations are based on our experience with organizing such events in 2023 and 2024:
+The overall organization of W3C events is out of scope for this documentation. For W3C breakouts events, the following planning calendar reflects our experience organizing such events in 2023 and 2024:
 
 * Early Prep
   * Define/Refine [policies](Policies) (deadlines, late proposal policy, hybrid, public, no zoom links made public to avoid zoom-bombing, registration policy, fee policy)
