@@ -91,9 +91,9 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
 ### Configure metadata
 
 * In the **Rooms** sheet specify room info. 
-* In the **Slots** sheet fill out the list of days and time slots.
+* In the **Slots** sheet fill out the list of days/slots.
 
-> Note: Rooms and days/slot can be filled out or updated at any time. You can define custom columns in the Rooms, Days, and Slots sheets. The tooling will simply ignore them.
+> Note: Rooms and days/slot can be filled out or updated at any time. You can define custom columns in the Rooms and Slots sheets. The tooling will simply ignore them.
   
 #### Rooms
 
@@ -114,7 +114,7 @@ Recognized room characteristics (columns in the sheet) are:
   
 #### Slots
 
-A slot is defined by a start time, and end time, and a label for the slot (e.g., "13:00-14:00"). 
+A slot is defined by a day, start time, and end time, and a label for the day/slot (e.g., "Monday 13:00-14:00"). 
 
 ## GitHub Repo
 
@@ -182,7 +182,7 @@ Some warnings cannot be fixed: a session may have no minutes, there may be too m
 
 Below we describe the flow for creating, editing, and publishing a schedule.
 
-For Breakouts sessions, the Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) as well as the assignment of days, slots, and rooms to those sessions.
+For Breakouts sessions, the Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) as well as the assignment of days/slots and rooms to those sessions.
 
 For Group meetings, the Meetings sheet represents the adopted schedule (the assignment of days/slots and rooms to sessions). The 'List' sheet includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) 
 
@@ -232,7 +232,7 @@ To change the schedule (e.g., switch rooms for two sessions, or switch their slo
 Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
 
 * Call "Schedule v3" the previously adopted schedule. **Don't delete this sheet; it's a backup.**
-* On the Breakouts sheet (or Meetings sheet) clear all the room, slots, and day data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
+* On the Breakouts sheet (or Meetings sheet) clear all the room and day/slot data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
 * Activate the **Refresh sessions/groups (from GitHub)** menu 
 * Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
 * Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet (or Meetings sheet) with v4 data, which you can now manually edit. 
@@ -358,7 +358,7 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * Modify the issue template as needed (e.g., to display days/slots for group meetings because group chairs may prefer slots based on their duration).
 * Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
 * In the wiki for event attendees:
-   * Publish the time slots for the event (as defined in the **Slots** sheet)
+   * Publish the days/slots for the event (as defined in the **Slots** sheet)
    * Publish policies for attendees. Typically this is a set of event-specific policies followed by a link to general policies (see [example policies for Breakouts Day 2025](https://github.com/w3c/breakouts-day-2025/wiki/Policies))
 * In the wiki for event planners:
   * Calendar for sending messages and other activities
