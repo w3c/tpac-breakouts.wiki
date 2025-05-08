@@ -6,7 +6,7 @@ The tools in this repository can be used to organize:
 We use the following terms in this document:
 
 * **Session**: a proposed meeting, whether a single group meeting, joint group meeting, ad-hoc meeting, or breakout. The session description includes information about the meeting, scheduling constraints and preferences from the perspective of session proponents, and information to share with meeting participants such as agendas and links to minutes.
-* **Event**: A set of sessions to be scheduled in light of scheduling constraints from the event planner perspective: available days, rooms, and time slots. An event may be single-day (e.g., TPAC breakouts) or multi-day (e.g., TPAC group meetings). 
+* **Event**: A set of sessions to be scheduled in light of scheduling constraints from the event planner perspective: available rooms and days/slots. An event may be single-day (e.g., TPAC breakouts) or multi-day (e.g., TPAC group meetings). 
 * **Schedule**: The assignment of each session in an event to a day (or multiple days), time slot(s), and room(s). A schedule may be published in various formats, including as a series of events in a W3C calendar, as a grid, or as a list of sessions (sortable in various ways).
 
 ## Overview of scheduling workflow
@@ -91,10 +91,9 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
 ### Configure metadata
 
 * In the **Rooms** sheet specify room info. 
-* In the **Days** sheet fill out the list of days
-* In the **Slots** sheet fill out the list of time slots.
+* In the **Slots** sheet fill out the list of days and time slots.
 
-> Note: Rooms, days, and slots can be filled out or updated at any time. You can define custom columns in the Rooms, Days, and Slots sheets. The tooling will simply ignore them.
+> Note: Rooms and days/slot can be filled out or updated at any time. You can define custom columns in the Rooms, Days, and Slots sheets. The tooling will simply ignore them.
   
 #### Rooms
 
@@ -185,9 +184,9 @@ Below we describe the flow for creating, editing, and publishing a schedule.
 
 For Breakouts sessions, the Breakouts sheet represents the adopted schedule. It includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) as well as the assignment of days, slots, and rooms to those sessions.
 
-For Group meetings, the Meetings sheet represents the adopted schedule (the assignment of days, slots, and rooms to sessions). The 'List' sheet includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) 
+For Group meetings, the Meetings sheet represents the adopted schedule (the assignment of days/slots and rooms to sessions). The 'List' sheet includes the sessions that have been loaded into it from GitHub (see "Refresh sessions" below) 
 
-For both types of events, assignments of days, slots, and rooms to sessions can be made automatically (see "Generate a schedule" below) or manually (see "Manually edit a schedule"). 
+For both types of events, assignments of days/slots, and rooms to sessions can be made automatically (see "Generate a schedule" below) or manually (see "Manually edit a schedule"). 
 
 > Note that you can always use the Spreadsheet "undo" function to undo edits, although below we describe more convenient ways to experiment with and restore schedules.
 
@@ -199,8 +198,8 @@ Activate the **Refresh sessions/groups (from GitHub)** menu to read the latest s
 
 Activate the **Schedule sessions/groups** menu, which generates a grid view of the schedule on a new sheet. In the generated grid view on a new sheet:
 
-* Where days, rooms, or slots have already been assigned to a session in the Breakouts sheet (or Meetings sheet for group meetings), the tool preserves those assignments.
-* Where there are no assignments, the tool automatically generates assignments (taking into account constraints expressed in the session descriptions and not-yet-assigned days, rooms, and slots).
+* Where rooms or days/slots have already been assigned to a session in the Breakouts sheet (or Meetings sheet for group meetings), the tool preserves those assignments.
+* Where there are no assignments, the tool automatically generates assignments (taking into account constraints expressed in the session descriptions and not-yet-assigned rooms and days/slots).
 
 The tool does **not** modify the Breakouts sheet (or Meetings sheet for group meetings) itself during this process; the tool only "fills in the blanks" (if any) in the generated grid view.
 
@@ -356,7 +355,7 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu. this makes clear when updates were made through some automated process.
 * Add any events planners to the list of collaborators with Maintainer access.
 * François sets up the necessary secrets and variables for access to W3C systems such as the calendar. This involves creating a GRAPHQL token under the account of tpac-breakout-bot. Select the "repo" token scope. Then assign the secret to a secret named GRAPHQL_TOKEN in the repository.
-* Modify the issue template as needed (e.g., to display days and slots for group meetings because group chairs may prefer slots based on their duration).
+* Modify the issue template as needed (e.g., to display days/slots for group meetings because group chairs may prefer slots based on their duration).
 * Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
 * In the wiki for event attendees:
    * Publish the time slots for the event (as defined in the **Slots** sheet)
