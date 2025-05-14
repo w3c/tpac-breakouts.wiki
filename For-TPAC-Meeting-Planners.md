@@ -93,7 +93,10 @@ Work with Ian and François to get a properly setup Google spreadsheet for the e
 * In the **Rooms** sheet specify room info. 
 * In the **Slots** sheet fill out the list of days/slots.
 
-> Note: Rooms and days/slot can be filled out or updated at any time. You can define custom columns in the Rooms and Slots sheets. The tooling will simply ignore them.
+> Notes: 
+* Rooms can be filled out or updated at any time. 
+* Days/slots should not change once people begin to propose sessions because the GitHub template hard-codes the days/slots. If it is necessary to update them, then contact Ian and François who will (1) update the spreadsheet (2) update the template and (3) consider options for existing issues.
+* You can define custom columns in the Rooms and Slots sheets. The tooling will simply ignore them.
   
 #### Rooms
 
