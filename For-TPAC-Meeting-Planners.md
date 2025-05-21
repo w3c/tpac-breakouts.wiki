@@ -117,7 +117,7 @@ Recognized room characteristics (columns in the sheet) are:
   
 #### Slots
 
-A slot is defined by a day, start time, and end time, and a label for the day/slot (e.g., "Monday 13:00-14:00"). 
+A slot is defined by a date, start time, and end time. 
 
 ## GitHub Repo
 
