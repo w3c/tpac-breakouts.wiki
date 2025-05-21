@@ -273,14 +273,8 @@ By default, track names are only used for scheduling purposes and are not displa
 
 By default, a session is scheduled in a slot using the predefined values from the Slots sheet. However, the tool supports manually edited slot values for a special situation: the session starts later than the start time of a predefined slot, or ends before the end time of a predefined slot. For a non-predefined slot:
 
-* Choose the closest predefined slot.
-* Insert the actual start/end time right after the slot's time enclosed in `<>` (without any space before the left angle bracket). 
-
-For example:
-
-* `9:00<8:30>`: meeting starts at 8:30, not 9:00
-* `9:00 - 11:00<10:45>`: meeting ends at 10:45, not 11:00
-* `11:00<11:30> - 13:00<12:45>`: meeting starts at 11:30 and ends at 12:45
+* Locate a session in the Meetings sheet.
+* In the <code>Actual start time</code> column for that session (and/or <code>Actual end time</code> column), provide an actual start (or end) time using HH:MM syntax. Examples: 9:45, 09:45, 14:40).
 
 The custom start/end times must *make sense*:
 
