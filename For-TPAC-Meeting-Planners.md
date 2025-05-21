@@ -366,9 +366,6 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * In the wiki for event planners:
   * Calendar for sending messages and other activities
   * Draft messages to send to the community (look at last year's messages)
-* Optionally a set of tracks (implemented as GitHub issue labels). 
-  * The automatic scheduling algorithm takes into account track information and seeks to put all sessions on a given track in the same (physical or virtual) room.
-  * These labels must start with `track: `, e.g., `track: media`. There must be a space between the ":" and the track name.
 
 ### Command line usage
 
