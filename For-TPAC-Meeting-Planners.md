@@ -254,11 +254,20 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 * **draft**: publish the schedule to the W3C calendar where all the events are in "draft" state. Draft entries are not publicly visible but are visible to the calendar administrators. This setting is useful for confirming the tool is correctly pushing information to the calendar. Draft entries can be deleted.
 * **tentative**: publish the schedule to the W3C calendar where all the events are in "tentative" state. Use this setting in conjunction with announcing a draft schedule to the community. It is a feature of the W3C calendar system that tentative entries cannot be deleted, only canceled. 
   * In addition, it is customary not to publish room names for TPAC group meetings until the schedule has been finalized. To hide room names, set the "Show rooms in calendar" parameter to "no" when publishing calendar entries in the tentative state. Note: it is generally not harmful to show room names for virtual meetings.
+  * In addition, by default we do not publish any track names in the calendar so the "Show tracks in calendar" parameter is set to "no" by default. Setting it to "yes" causes track information to be shown in the calendar.
 * **confirmed**: publish the schedule to the W3C calendar where all the events are in "confirmed" state. Only use this setting when you are ready to announce the "final" schedule. Note that you can still update/modify calendar entries in the "confirmed" state after schedule changes. If you have set the "Show rooms in calendar" parameter to "no" for a "tentative" calendar, be sure to set it to "yes" for a confirmed calendar.
 
 > Note: The tool does not yet automatically remove canceled sessions from a calendar; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
 
 # Special Cases
+
+## Tracks
+
+Optionally we can assign a session to one or more tracks. The scheduler does its best to put all sessions assigned to a given track in the same room. Naturally, if a session is assigned to more than one track, the scheduler cannot satisfy competing constraints and will try different tracks until one works.
+
+To assign a session to a track, on the List sheet add the track name in the row for that session in the <code>Track</code> column. The value of a cell in the Track column is either a single Track name or a comma-separated list of track names. 
+
+By default, track names are only used for scheduling purposes and are not displayed in generated calendars. If you want to display track names in the calendar, set the value of the "Show tracks in calendar" parameter in the Event sheet to "yes."
 
 ## Custom time slots
 
