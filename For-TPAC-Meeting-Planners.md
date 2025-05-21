@@ -269,12 +269,14 @@ To assign a session to a track, on the List sheet add the track name in the row 
 
 By default, track names are only used for scheduling purposes and are not displayed in generated calendars. If you want to display track names in the calendar, set the value of the "Show tracks in calendar" parameter in the Event sheet to "yes."
 
-## Custom time slots
+## Custom start/end times
 
-By default, a session is scheduled in a slot using the predefined values from the Slots sheet. However, the tool supports manually edited slot values for a special situation: the session starts later than the start time of a predefined slot, or ends before the end time of a predefined slot. For a non-predefined slot:
+All sessions are scheduled in slots using the predefined values from the Slots sheet. However, a group may want to ''advertise'' in calendars that their meeting starts after the slot's official start time and/or ends before the slot's official end time. For example, if a slot is 90 minutes but the group only needs 60 minutes, they can advertise in calendars that the session will start 30 minutes after the official slot start time. 
 
-* Locate a session in the Meetings sheet.
-* In the <code>Actual start time</code> column for that session (and/or <code>Actual end time</code> column), provide an actual start (or end) time using HH:MM syntax. Examples: 9:45, 09:45, 14:40).
+Please note that custom start/end times do not affect the scheduling algorithm, only the generation of calendars from a Schedule. For this reason, we use the Meetings sheet to specify custom start/end times for a session as follows:
+
+* Locate the session in the Meetings sheet.
+* In the <code>Actual start time</code> column for that session (and/or <code>Actual end time</code> column), provide an actual start (or end) time using HH:MM syntax. Examples: 9:45, 09:45, 14:40.
 
 The custom start/end times must *make sense*:
 
