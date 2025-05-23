@@ -138,7 +138,9 @@ However, when a session proposal (on GitHub) refers to groups or individuals and
   * There are two sheets: one for user accounts and one for groups.
   * If there is no entry in the W3C database (for a user account or group), use a `-1` value (or a string) to tell the tool to ignore the problem. Examples: "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists" might be used in the session proposal but have no entry in the W3C database.
   
-After correcting errors, you can manually revalidate the sessions via the **Refresh sessions/groups** menu in the **Event** menu.
+Notes:
+* After correcting in session descriptions, you can manually revalidate the sessions via the **Refresh sessions/groups** menu in the **Event** menu.
+* After updating the spreadsheet for unknown GitHub or group names, you need to push the "Revalidate metadata / adopted schedule" button in the Advanced Menu. This has a side effect (for now) of generating an empty schedule, which can then be promptly deleted.
 
 ## Validation
 
