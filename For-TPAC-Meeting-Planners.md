@@ -135,7 +135,8 @@ However, when a session proposal (on GitHub) refers to groups or individuals and
 
 * Ask users to update the W3C account to include their GitHub identity, and/or
 * Update a [spreadsheet for unknown GitHub or group names](https://docs.google.com/spreadsheets/d/1nbhf2BgQ5DwEe4wSDoioY8m-Pg4GTzxzPtbA1XdWdBY/edit?gid=0#gid=0). This spreadsheet connects the string found in the session proposal to a W3C ID in the W3C database.
-  * If there is no entry in the W3C database (for a user account or gropu), use a `-1` value (or a string) to tell the tool to ignore the problem. Examples: "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists" might be used in the session proposal but have no entry in the W3C database.
+  * There are two sheets: one for user accounts and one for groups.
+  * If there is no entry in the W3C database (for a user account or group), use a `-1` value (or a string) to tell the tool to ignore the problem. Examples: "Web Platform Tests", "WHATWG" or "W3C Chapters and Evangelists" might be used in the session proposal but have no entry in the W3C database.
   
 After correcting errors, you can manually revalidate the sessions via the **Refresh sessions/groups** menu in the **Event** menu.
 
