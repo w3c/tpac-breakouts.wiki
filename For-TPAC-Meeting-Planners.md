@@ -123,9 +123,11 @@ A slot is defined by a date, start time, and end time.
 
 ## GitHub Repo
 
-Work with Ian and François to get a properly setup GitHub repo for the event (see [Generating and configuring the GitHub repo](#generating-and-configuring-the-GitHub-repo)). Once the repo has been set up, Event planners should:
+Work with Ian and François to get a properly setup GitHub repo for the event (see [Generating and configuring the GitHub repo](#generating-and-configuring-the-GitHub-repo)). Once the repo has been set up:
 
-* Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
+* Event planners should set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.\
+* Event planners can track changes by sorting issues by "Last updated" (with filter <code>is:issue state:open sort:updated-desc</code>)
+
 
 # Sessions
 
