@@ -208,7 +208,11 @@ For both types of events, assignments of days/slots, and rooms to sessions can b
 
 ## Refresh sessions
 
-Activate the **Refresh sessions/groups (from GitHub)** menu to read the latest session data from GitHub into the Breakouts sheet (or List sheet for group meetings). It is good practice to refresh sessions on a regular basis, especially before doing any schedule generation.
+Activate the **Refresh sessions/groups (from GitHub)** menu:
+
+* to read the latest session data from GitHub into the Breakouts sheet (or List sheet for group meetings). It is good practice to refresh sessions on a regular basis, especially before doing any schedule generation.
+* to read registration data (once registration has opened). Registration data is stored in the Meetings sheet.
+* to read chair and team contact information (into the "People" sheet)
 
 ## Generate a schedule
 
