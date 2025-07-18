@@ -154,7 +154,7 @@ Each event Spreadsheet has an Event menu with these options:
 * Publish adopted schedule and calendar. See the relevant values of "Meeting name in calendar," "Meeting slug," "Timezone," "Sync with W3C calendar," "Show rooms in calendar," and "Show tracks in calendar" on the Event sheet.
 * Advanced
   * Export
-     * Export event info rooms, days, slots (to GitHub)
+     * Export event info rooms, days, slots (to GitHub). Useful after updating spreadsheet variables and pushing them to GitHub variables.
      * Export event to files (HTML, JSON)
      * Export emails of group chairs/team contacts (Groups only)
   * Set things up
