@@ -152,13 +152,17 @@ Each event Spreadsheet has an Event menu with these options:
   * Adopt schedule (on current sheet). Select a proposed sheet before using this menu.
 * Publish adopted schedule and calendar. See the relevant values of "Meeting name in calendar," "Meeting slug," "Timezone," "Sync with W3C calendar," "Show rooms in calendar," and "Show tracks in calendar" on the Event sheet.
 * Advanced
-  * Create GitHub repository. This is the repository where group meetings or breakout sessions will be proposed. It should only be necessary to use this menu once per event.
   * Revalidate metadata / adopted schedule (after manual edits). Use this after making manual edits on the Meetings sheet.
-  * Export event info rooms, days, slots (to GitHub
-  * Export event to files (HTML, JSON)
-  * For TPAC Group meetings only ...
-  * Recover published schedule (from GitHub). This is only needed if the schedule data exists in GitHub but has been lost from the spreadsheet.
-  * Fetch event info rooms, days, slots (from GitHub)
+  * Export
+     * Export event info rooms, days, slots (to GitHub)
+     * Export event to files (HTML, JSON)
+     * Export emails of group chairs/team contacts (Groups only)
+  * Set things up
+     * Create GitHub repository. This is the repository where group meetings or breakout sessions will be proposed. It should only be necessary to use this menu once per event.
+     * Set authorization token (Groups only)
+  * Get backup from GitHub
+    * Recover published schedule (from GitHub). This is only needed if the schedule data exists in GitHub but has been lost from the spreadsheet.
+    * Fetch event info rooms, days, slots (from GitHub)
 
 ## GitHub Repo
 
@@ -166,7 +170,6 @@ Work with Ian and François to get a properly setup GitHub repo for the event (s
 
 * Event planners should set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
 * Event planners can track changes by sorting issues by "Last updated" (with filter <code>is:issue state:open sort:updated-desc</code>)
-
 
 # Sessions
 
