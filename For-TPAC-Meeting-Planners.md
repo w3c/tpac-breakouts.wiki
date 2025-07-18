@@ -244,17 +244,6 @@ Notes:
 * Validation errors and warnings are published in a companion sheet with the same name.
 * The spreadsheet is set up to protect sheets so that they are not modified or deleted accidentally. In general, if you are prompted with a warning not to proceed, you should obey the warning. There is, however, once exception: when you want to delete a sheet that holds a generated schedule, you will be prompted twice and, if you are certain you want to delete the generated schedule, you should proceed despite the warnings.
 
-### Automatically allocating rooms based on registration data
-
-As an Event nears, we allocate group meeting sessions to rooms based on registration data and room capacity. To do so:
-
-* In the Meetings Sheet, clear the data in the Room column. 
-* Use the "Propose Schedule" menu to propose a schedule (or more than one and choose the best)
-* Use the "Adopt Schedule" menu
-* Make manual adjustment to the Meetings sheet as needed (e.g., to eliminate unnecessary room switches, or to override the scheduler to put related sessions on the same floor, etc.)
-* Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
-* Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
-
 ## Adopt a schedule
 
 The tool randomizes sessions as part of generating a grid and filling in the blanks. The randomization means that  generated grids are all different from each other, and some are likely more interesting than others. Event planners generally compare a series of generated grids and pick the best one. Thus, after generating several grids:
@@ -269,24 +258,13 @@ Once registration for the event has opened, the registration numbers are stored 
 
 > Note: We recommend not deleting a sheet (e.g., "Schedule v3") that holds the data adopted into the Breakouts sheet (or Meetings sheet). This sheet can serve as a backup in case you decide to "throw out" the adopted schedule and try something else, then decide you actually want to restore the previous schedule.
 
-## Manually edit a schedule
+## Manually edit an adopted schedule
 
-To change the schedule (e.g., switch rooms for two sessions, or switch their slots), edit data on the Breakouts Day. Then you can activate the **Schedule sessions/groups** menu to generate a new sheet that is a grid view of the manually edited schedule. 
+To change an adopted schedule (e.g., switch rooms for two sessions, or switch their slots), edit data on the Breakouts Day. Then you can activate the **Schedule sessions/groups** menu to generate a new sheet that is a grid view of the manually edited schedule. 
 
 > Note: You may wish to revalidate the schedule after manual editing via the **Revalidate metadata / adopted schedule (after manual edits)** (advanced) menu.
 
-## Regenerate a brand new schedule
-
-Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
-
-* Call "Schedule v3" the previously adopted schedule. **Don't delete this sheet; it's a backup.**
-* On the Breakouts sheet (or Meetings sheet) clear all the room and day/slot data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
-* Activate the **Refresh sessions/groups (from GitHub)** menu 
-* Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
-* Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet (or Meetings sheet) with v4 data, which you can now manually edit. 
-* If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" sheet and activating the **Adopt schedule (on current sheet)** menu.
-
-## Publish a schedule and calendar
+## Publish an adopted schedule and calendar
 
 The data on the Breakouts sheet (or Meetings sheet for group meetings) represents the current (adopted) schedule. The tool uses this data to generate the calendar.
 
@@ -303,6 +281,30 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 * **confirmed**: publish the schedule to the W3C calendar where all the events are in "confirmed" state. Only use this setting when you are ready to announce the "final" schedule. Note that you can still update/modify calendar entries in the "confirmed" state after schedule changes. If you have set the "Show rooms in calendar" parameter to "no" for a "tentative" calendar, be sure to set it to "yes" for a confirmed calendar.
 
 > Note: The tool does not yet automatically remove canceled sessions from a calendar; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
+
+## Common scheduling use cases
+
+### Automatically allocate rooms based on registration data
+
+Typically we announce a tentative schedule for group meeting sessions when registration opens. The tentative schedule does not reflect actual room allocations. As the event nears, we allocate the group meeting sessions to rooms based on registration data and room capacity. To do so:
+
+* In the Meetings Sheet, clear the data in the Room column. 
+* Use the "Propose Schedule" menu to propose a schedule (or more than one and choose the best)
+* Use the "Adopt Schedule" menu
+* Make manual adjustment to the Meetings sheet as needed (e.g., to eliminate unnecessary room switches, or to override the scheduler to put related sessions on the same floor, etc.)
+* Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
+* Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
+
+## Regenerate a brand new schedule
+
+Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
+
+* Call "Schedule v3" the previously adopted schedule. **Don't delete this sheet; it's a backup.**
+* On the Breakouts sheet (or Meetings sheet) clear all the room and day/slot data. You can also delete just some of the data (leaving scheduling details you know you want to preserve) and the scheduling tool will fill in the blanks.
+* Activate the **Refresh sessions/groups (from GitHub)** menu 
+* Activate the **Schedule sessions/groups** menu. Suppose this generates sheet "Schedule v4".
+* Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet (or Meetings sheet) with v4 data, which you can now manually edit. 
+* If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" sheet and activating the **Adopt schedule (on current sheet)** menu.
 
 # Special Cases
 
