@@ -22,7 +22,7 @@ At a high level, here's how we create schedules:
   * At any time, Event planners can delete schedule data and ask the tool to fill in the blanks automatically.         
   * Often, Event planners work with the community to resolve scheduling conflicts. 
 * **Draft**: After the deadline for session proposals, Event planners publish a draft schedule and invite feedback from the community, likely making manual changes to the schedule to accommodate requests.
-  * We publish the draft schedule as an HTML page.
+  * We publish the draft schedule as an HTML page ([example](https://www.w3.org/2025/06/tpac2025-schedule-20250627.html) and announce it to the community.
   * Typically the draft schedule should not mention specific rooms because actual room assignments come later.
 * **Tentative**: After handling feedback on the draft schedule, Event planners publish a tentative schedule. (The schedule may still need to be modified and can be modified through the tools.) 
   * Typically the tentative schedule should not mention specific rooms because actual room assignments come later.
