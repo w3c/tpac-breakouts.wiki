@@ -187,7 +187,7 @@ The tool supports validation of session descriptions and reports errors, warning
 * **format**: Jobs cannot parse the issue due to some formatting issue. Fix the session description, making sure that it respects the structure imposed by the issue template.
 * **irc**: IRC channel conflicts with another session scheduled in the same time slot. Use different IRC channels.
 * **scheduling**: Session scheduled in the same room and at the same time as another session. Error also reported for plenary meetings when they are not scheduled in the plenary room or when there are too many sessions scheduled in the same plenary meeting. Pick up another slot or another room for the session.
-* **meeting format**: The `meeting` string could not be parsed as a list of meetings. Fix the string (see [How to adjust the schedule for group meetings](#how-to-adjust-the-schedule-for-group-meetings)).
+* **meeting format**: The `meeting` string could not be parsed as a list of meetings. Fix the string.
 * **meeting duplicate**: The `meeting` string contains two meetings that are at the exact same time. Remove the duplicate.
 
 ### Warnings
