@@ -259,6 +259,8 @@ Activate the **Schedule sessions/groups** menu, which generates a grid view of t
 
 The tool does **not** modify the Breakouts sheet (or Meetings sheet for group meetings) itself during this process; the tool only "fills in the blanks" (if any) in the generated grid view.
 
+See [Common scheduling use cases](#common-scheduling-use-cases) below.
+
 Notes:
 
 * You should refresh session data before generating a schedule.
@@ -316,7 +318,7 @@ Typically we announce a tentative schedule for group meeting sessions when regis
 * Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
 * Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
 
-## Regenerate a brand new schedule
+### Regenerate a brand new schedule
 
 Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
 
