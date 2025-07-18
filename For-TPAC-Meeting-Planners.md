@@ -117,8 +117,8 @@ Room name may be anything, e.g., `Salon Ecija`. Casing in names and spaces does 
 Recognized room characteristics (columns in the sheet) are:
 
 * `capacity`: to set the room's capacity in number of seats. Value must be an integer.
-* `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`. This information can help achieve some scheduling goals (through manual adjustments) such as scheduling accessibility-related sessions on the same floor.
-* `vip`: boolean flag to make the room a *VIP room*. A VIP room appears in the schedule grid and you can assign a session or group meeting to a VIP room yourself by [manually adjusting the schedule](#manually-edit-an-adopted-schedule), but the scheduler never assigns any session or group meeting to a VIP room by itself. Value must be `true` or `false`.
+* `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`. This information can help achieve some scheduling goals (through manual edits) such as scheduling accessibility-related sessions on the same floor.
+* `vip`: boolean flag to make the room a *VIP room*. A VIP room appears in the schedule grid and you can assign a session or group meeting to a VIP room yourself by [manually editing the schedule](#manually-edit-an-adopted-schedule), but the scheduler never assigns any session or group meeting to a VIP room by itself. Value must be `true` or `false`.
 * Zoom related information (typically provided by Ralph). This data is copied to the calendar except where noted.
   * Zoom ID column
   * Zoom passcode
@@ -291,7 +291,7 @@ Typically we announce a tentative schedule for group meeting sessions when regis
 * In the Meetings Sheet, clear the data in the Room column. 
 * Use the "Propose Schedule" menu to propose a schedule (or more than one and choose the best)
 * Use the "Adopt Schedule" menu
-* Make manual adjustment to the Meetings sheet as needed (e.g., to eliminate unnecessary room switches, or to override the scheduler to put related sessions on the same floor, etc.)
+* [Manually edit the Meetings sheet](#manually-edit-an-adopted-schedule) as needed (e.g., to eliminate unnecessary room switches, or to override the scheduler to put related sessions on the same floor, etc.)
 * Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
 * Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
 
