@@ -21,14 +21,14 @@ At a high level, here's how we create schedules:
   * Event planners can then make manual changes as the landscape changes. For example, it may be necessary to add or remove available rooms. Or people might propose sessions after the deadline. Or people might discover new constraints that they would like taken into account. 
   * At any time, Event planners can delete schedule data and ask the tool to fill in the blanks automatically.         
   * Often, Event planners work with the community to resolve scheduling conflicts. 
-* After the deadline for session proposals, Event planners publish a draft schedule and invite feedback from the community, likely making manual changes to the schedule to accommodate requests.
+* **Draft**: After the deadline for session proposals, Event planners publish a draft schedule and invite feedback from the community, likely making manual changes to the schedule to accommodate requests.
   * We publish the draft schedule as an HTML page.
   * Typically the draft schedule should not mention specific rooms because actual room assignments come later.
-* After handling feedback on the draft schedule, Event planners publish a tentative schedule. (The schedule may still need to be modified and can be modified through the tools.) 
+* **Tentative**: After handling feedback on the draft schedule, Event planners publish a tentative schedule. (The schedule may still need to be modified and can be modified through the tools.) 
   * Typically the tentative schedule should not mention specific rooms because actual room assignments come later.
   * We publish the tentative schedule in the event calendar.
   * Separate tools (managed by Bert Bos) extract the session data and publish it in grid/list format in the event pages.
-* As the meeting approaches, once a significant number of people have registered, the Event planners assign sessions to rooms (seeking a best fit of session registration to room capacity) and publishes a confirmed schedule (to the same calendar).
+* **Confirmed**: As the meeting approaches, once a significant number of people have registered, the Event planners assign sessions to rooms (seeking a best fit of session registration to room capacity) and publishes a confirmed schedule (to the same calendar).
 
 > Note: For TPAC, group meetings are organized as one event, and breakout sessions as a second event.
 
