@@ -150,9 +150,9 @@ Each event Spreadsheet has an Event menu with these options:
 * Schedule sessions/groups
   * Propose schedule (to new sheet). This menu also generates a second sheet with any errors and warnings.
   * Adopt schedule (on current sheet). Select a proposed sheet before using this menu.
+  * Revalidate metadata / adopted schedule (after manual edits). Use this after making manual edits on the Meetings sheet.
 * Publish adopted schedule and calendar. See the relevant values of "Meeting name in calendar," "Meeting slug," "Timezone," "Sync with W3C calendar," "Show rooms in calendar," and "Show tracks in calendar" on the Event sheet.
 * Advanced
-  * Revalidate metadata / adopted schedule (after manual edits). Use this after making manual edits on the Meetings sheet.
   * Export
      * Export event info rooms, days, slots (to GitHub)
      * Export event to files (HTML, JSON)
