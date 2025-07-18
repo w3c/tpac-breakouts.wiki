@@ -332,7 +332,7 @@ The custom start/end times must *make sense*:
 * The custom start/end times must be different from the times they refine
 * The custom start time must be before the custom end time.
 
-## Group meetings (e.g., TPAC)
+## Group meetings and joint meetings (e.g., TPAC)
 
 For a single group meeting, the issue title must be the name of the group that will meet, as it appears in the [W3C database](https://www.w3.org/admin/dashboard), group type included (e.g., `Community Group`, `Working Group`). The group type may be abbreviated (`BG`, `CG`, `IG`, `WG`) to keep the title shorter. Casing does not matter.
 
