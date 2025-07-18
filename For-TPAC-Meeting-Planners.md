@@ -244,6 +244,17 @@ Notes:
 * Validation errors and warnings are published in a companion sheet with the same name.
 * The spreadsheet is set up to protect sheets so that they are not modified or deleted accidentally. In general, if you are prompted with a warning not to proceed, you should obey the warning. There is, however, once exception: when you want to delete a sheet that holds a generated schedule, you will be prompted twice and, if you are certain you want to delete the generated schedule, you should proceed despite the warnings.
 
+### Automatically allocating rooms based on registration data
+
+As an Event nears, we allocate group meeting sessions to rooms based on registration data and room capacity. To do so:
+
+* In the Meetings Sheet, clear the data in the Room column. 
+* Use the "Propose Schedule" menu to propose a schedule (or more than one and choose the best)
+* Use the "Adopt Schedule" menu
+* Make manual adjustment to the Meetings sheet as needed (e.g., to eliminate unnecessary room switches, or to override the scheduler to put related sessions on the same floor, etc.)
+* Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
+* Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
+
 ## Adopt a schedule
 
 The tool randomizes sessions as part of generating a grid and filling in the blanks. The randomization means that  generated grids are all different from each other, and some are likely more interesting than others. Event planners generally compare a series of generated grids and pick the best one. Thus, after generating several grids:
