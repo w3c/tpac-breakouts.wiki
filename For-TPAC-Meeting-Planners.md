@@ -180,7 +180,7 @@ The tool supports validation of session descriptions and reports errors, warning
 ### Errors
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
-* **group conflict**: Session scheduled at the same time as another session with an overlapping group. [Adjust the groups schedule](#how-to-adjust-the-schedule-for-group-meetings).
+* **group conflict**: Session scheduled at the same time as another session with an overlapping group. [Manually edit the adopted schedule](#manually-edit-an-adopted-schedule).
 * **chairs**: Cannot retrieve the W3C account of a session chair. See [Identifying chairs and groups](#identifying-chairs-and-groups).
 * **groups**: Two possibilities: either the group(s) cannot be identified from the session title, or the group already had a dedicated issue. See [Identifying chairs and groups](#identifying-chairs-and-groups)
 * **conflict**: One of the issues listed as a conflicting session is not a breakout session proposal. Drop it from the list.
