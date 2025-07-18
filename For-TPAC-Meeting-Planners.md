@@ -226,7 +226,7 @@ For both types of events, assignments of days/slots, and rooms to sessions can b
 Activate the **Refresh sessions/groups (from GitHub)** menu:
 
 * to read the latest session data from GitHub into the Breakouts sheet (or List sheet for group meetings). It is good practice to refresh sessions on a regular basis, especially before doing any schedule generation.
-* to read registration data (once registration has opened). Registration data is stored in the Meetings sheet.
+* to read registration data (once registration has opened).
 * to read chair and team contact information (into the "People" sheet)
 
 ## Generate a schedule
@@ -253,6 +253,8 @@ The tool randomizes sessions as part of generating a grid and filling in the bla
 * "Adopt it" as the official schedule by selecting the sheet with your preferred schedule and activating the **Adopt schedule (on current sheet)** menu. 
 
 This causes the tool to modify the Breakouts sheet (or Meetings sheet for group meetings) itself (filling in the blanks).
+
+Once registration for the event has opened, the registration numbers are stored in the Meetings sheet.
 
 > Note: We recommend not deleting a sheet (e.g., "Schedule v3") that holds the data adopted into the Breakouts sheet (or Meetings sheet). This sheet can serve as a backup in case you decide to "throw out" the adopted schedule and try something else, then decide you actually want to restore the previous schedule.
 
