@@ -305,6 +305,8 @@ To avoid confusing event attendees, we refrain from publishing an unstable / evo
 
 > Note: The tool does not yet automatically remove canceled sessions from a calendar; see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30#issuecomment-1707670283) for what needs to be done.
 
+> Note: Once registration has opened, any changes to the group meeting schedule need to be reported to the Events Team so that they can update the registration form and let people who have already registered know about the changes.
+
 ## Common scheduling use cases
 
 ### Automatically allocate rooms based on registration data
