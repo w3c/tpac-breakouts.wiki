@@ -331,14 +331,14 @@ Suppose you have generated, adopted, and even manually edited a schedule and the
 * Select the v4 sheet and activate the **Adopt schedule (on current sheet)** menu. This updates the Breakouts sheet (or Meetings sheet) with v4 data, which you can now manually edit. 
 * If you still prefer "Schedule v3" to "Schedule v4" you can restore v3 by selecting the "Schedule v3" sheet and activating the **Adopt schedule (on current sheet)** menu.
 
-### Cancel a meeting
+### Cancel a session
 
-From time to time a group cancels its meeting. As of October 2025, here are the steps to take when this happens:
+From time to time a group cancels its session(s). As of October 2025, here are the steps to take when this happens:
 
-* Close the GitHub issue(s) for the meeting, including any joint meetings.
-* Remove mention of these issues from any other sessions that identified them to avoid conflict (see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30)).
+* Close the GitHub issue(s) for the session(s), including any relevant joint sessions.
+* Remove mention of these issues from the "avoid conflict" part of any other issues that referred to them (see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30)).
 * Within the spreadsheet, refresh sessions and generate a new schedule to see if there are any errors. Note that some errors may go away because conflicts have been resolved.
-* If the session(s) appear in the event calendar, mark them as canceled. 
+* If the session(s) appear in the event calendar, mark those entries as canceled. 
 * Inform the Events Team so that they may (1) remove the session(s) from the registration form and (2) inform people who have already registered that the sessions(s) have been canceled.
 
 # Special Cases
