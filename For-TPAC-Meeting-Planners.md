@@ -337,8 +337,8 @@ From time to time a group cancels its session(s). As of October 2025, here are t
 
 * Close the GitHub issue(s) for the session(s), including any relevant joint sessions.
 * Remove mention of these issues from the "avoid conflict" part of any other issues that referred to them (see [issue 30](https://github.com/w3c/tpac-breakouts/issues/30)).
-* Within the spreadsheet, refresh sessions and generate a new schedule to see if there are any errors. Note that some errors may go away because conflicts have been resolved. Correct any errors.
-* Remove the session(s) from the list of scheduled meetings (manually, by removing rows from the meetings sheet), or simply adopt the newly generated schedule.
+* Within the spreadsheet, refresh sessions and generate a new schedule to see if there are any errors. Note that some errors may go away because conflicts have been resolved. 
+* Correct any errors then adopt the newly generated schedule.
 * If the session(s) appear in the event calendar, mark those entries as canceled. 
 * Inform the Events Team so that they may (1) remove the session(s) from the registration form and (2) inform people who have already registered that the sessions(s) have been canceled.
 
