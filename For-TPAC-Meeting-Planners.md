@@ -341,6 +341,17 @@ From time to time a group cancels its session(s). As of October 2025, here are t
 * If the session(s) appear in the event calendar, mark those entries as canceled. 
 * Inform the Events Team so that they may (1) remove the session(s) from the registration form and (2) inform people who have already registered that the sessions(s) have been canceled.
 
+### Allocate a room without adding it to the event calendar
+
+Labeling a room "vip" removes it from the scheduling algorithm, so that room remains available to the events team for other purposes for the entirety of an event. 
+
+However, from time to time, the event planners want to provide a room to a group (e.g., staff task force) for a limited period, without adding that meeting to the event calendar. 
+
+The tools do not directly address this scenario. The recommended approach:
+
+* Track these meeting requests in the same spreadsheet as the meetings that will appear in the event calendar, but in a new tab (e.g., named "Additional requests" with columns Title, Room, Slot, Nb participants).
+* Schedule "public" meetings first, then allocate any remaining rooms for the additional requests and update the "Additional requests" tab accordingly.
+
 # Special Cases
 
 ## Tracks
