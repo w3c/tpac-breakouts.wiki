@@ -350,6 +350,8 @@ From time to time a group cancels its session(s). As of October 2025, here are t
 
 ### Allocate a room without adding it to the event calendar
 
+**Note:** See [issue 294](https://github.com/w3c/tpac-breakouts/issues/294) for a proposal to handle this.
+
 Labeling a room "vip" removes it from the scheduling algorithm, so that room remains available to the events team for other purposes for the entirety of an event. 
 
 However, from time to time, the event planners want to provide a room to a group (e.g., staff task force) for a limited period, without adding that meeting to the event calendar. 
