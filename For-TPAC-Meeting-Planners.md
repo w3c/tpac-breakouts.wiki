@@ -481,7 +481,26 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 ## Additional tools
 
+### Getting a list of chair emails
+
+- Create a new personal access token (classic) with scope "repo"
+- Clone tpac-breakouts repo locally and do "npm install" to get node_modules directory
+- In tpac2025-breakouts, create a config.json file:
+
+<pre>
+  {
+    "REPOSITORY": "w3c/tpac2025-breakouts",
+    "GRAPHQL_TOKEN": "<your personal access token>",
+    "W3C_LOGIN": "<your w3c username>",
+    "W3C_PASSWORD": "<your w3c password>"
+  }
+</pre>
+
+- In tpac2025-breakouts at the command line: node node_modules/tpac-breakouts/tools/list-chairs.mjs
+
+**Note:** The script takes a while to play nice with the W3C servers.
+
 ### Updating session descriptions with minutes
 ### IRC channel and bot management
 ### Managing and publishing recordings
-### Getting a list of chair emails
+
