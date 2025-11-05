@@ -497,9 +497,9 @@ For a repo such as <code>tpac2025-breakouts</code>:
   }
 </pre>
 
-- In tpac2025-breakouts at the command line: node node_modules/tpac-breakouts/tools/list-chairs.mjs
+- In <code>tpac2025-breakouts</code> at the command line: <code>node node_modules/tpac-breakouts/tools/list-chairs.mjs</code>
 
-**Note:** The script takes a while to play nice with the W3C servers.
+**Note:** The script takes a while in order to play nice with the W3C servers.
 
 ### Updating session descriptions with minutes
 ### IRC channel and bot management
