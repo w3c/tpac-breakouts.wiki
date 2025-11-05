@@ -477,11 +477,9 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
   * Calendar for sending messages and other activities
   * Draft messages to send to the community (look at last year's messages)
 
-### Command line usage
-
 ## Additional tools
 
-### Getting a list of chair emails
+### Getting a list of chair emails from the command line
 
 - Create a new personal access token (classic) with scope "repo"
 - Clone tpac-breakouts repo locally and do "npm install" to get node_modules directory
