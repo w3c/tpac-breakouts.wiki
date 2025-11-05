@@ -481,9 +481,12 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 ### Getting a list of chair emails from the command line
 
+For a repo such as <code>tpac2025-breakouts</code>:
+
+- Clone the <code>tpac2025-breakouts</code> repo
+- Clone the <code>tpac-breakouts</code> repo (the source of the script) and do "npm install" to get node_modules directory
 - Create a new personal access token (classic) with scope "repo"
-- Clone tpac-breakouts repo locally and do "npm install" to get node_modules directory
-- In tpac2025-breakouts, create a config.json file:
+- In <code>tpac2025-breakouts</code>, create <code>config.json</code>
 
 <pre>
   {
