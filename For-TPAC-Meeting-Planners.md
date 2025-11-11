@@ -503,5 +503,12 @@ For a repo such as <code>tpac2025-breakouts</code>:
 
 ### Updating session descriptions with minutes
 ### IRC channel and bot management
+
+* Starting bots:
+  * Can use an action available in the meeting-specific repo
+* Dismissing bots:
+  * Can use an action available in the meeting-specific repo.
+
+
 ### Managing and publishing recordings
 
