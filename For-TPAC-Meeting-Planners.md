@@ -501,7 +501,6 @@ For a repo such as <code>tpac2025-breakouts</code>:
 
 **Note:** The script takes a while in order to play nice with the W3C servers.
 
-### Updating session descriptions with minutes
 ### IRC channel and bot management
 
 * Starting bots:
@@ -509,6 +508,7 @@ For a repo such as <code>tpac2025-breakouts</code>:
 * Dismissing bots:
   * Can use an action available in the meeting-specific repo.
 
+### Updating session descriptions with minutes
 
 ### Managing and publishing recordings
 
