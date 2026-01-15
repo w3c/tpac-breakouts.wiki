@@ -27,7 +27,7 @@
 
 * Indicate where the discussion will continue
 
-## If using IRC
+## If using IRC to manage the discussion queue and take minutes
 
 * [How to scribe at TPAC](https://bocoup.com/blog/how-to-scribe-at-tpac)
 * [Using IRC at W3C](https://www.w3.org/Project/IRC/)
