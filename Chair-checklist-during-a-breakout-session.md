@@ -17,7 +17,6 @@
    * What are your goals?
    * What minimal background must people know in order to follow the discussion?
 
-
 ## During the session
 
 * Keep an eye on the queue
