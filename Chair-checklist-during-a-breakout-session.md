@@ -26,6 +26,8 @@
 
 * Indicate where the discussion will continue
 
+See also [what to do after the session](Good-Practices-for-Session-Chairs#after-the-session).
+
 ## If using IRC bots to manage the discussion queue and take minutes
 
 * [How to scribe at TPAC](https://bocoup.com/blog/how-to-scribe-at-tpac)
