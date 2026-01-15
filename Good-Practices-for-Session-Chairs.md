@@ -93,7 +93,7 @@ If at any time prior to the day of breakouts the Chair wishes to retract their s
 
 # Running the session
 
-See the [[Chair-checklist-during-a-breakout-session]]
+See the [Chair checklist during a breakout session](Chair-checklist-during-a-breakout-session)
 
 # After the session
 
