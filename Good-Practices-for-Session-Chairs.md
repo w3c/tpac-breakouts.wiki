@@ -92,26 +92,8 @@ If at any time prior to the day of breakouts the Chair wishes to retract their s
 * Do not share Zoom links publicly on social media to avoid disruptions.
 
 # Running the session
-## At the beginning of the session
-* Remind people of participation policies:
-   * [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/)
-   * [Antitrust and Competition Guidance](https://www.w3.org/Consortium/Legal/2017/antitrust-guidance)
-   * If recording the session, the [policy on recording sessions](https://github.com/w3c/tpac-breakouts/wiki/Policies#recording-sessions).
-* Find a scribe (not required to be W3C staff)
-   * The scribe should (but is not required to) take minutes in the IRC channel named in your session description.
-   * The W3C breakout planners intend to have scribe bots up and running at the start of your session. See [information for scribes](#scribes).
-   * Record names of participants (e.g., by having them "sign in" on IRC: present+ name_surname)
-* When opening the meeting, provide context:
-   * What is the nature of your session (presentation or discussion or other)?
-   * What are your goals?
-   * What minimal background must people know in order to follow the discussion?
-## At the end of the session
-* Discuss a summary before the discussion ends
-   * Main points of discussion, consensus, or disagreement?
-   * What are the next steps (possibly none)?
-   * Who is responsible for carrying them out? (Could be a person from the session, or a group where work is ongoing, a new community group, the staff, etc.)
-* Save the minutes ("rrsagent, make minutes"). If your session is public, the minutes will be public. If your session is not public, the minutes will be W3C Member-only.
-* If using Zakim on IRC, end the meeting with "Zakim, end meeting".
+
+See the [[Chair-checklist-during-a-breakout-session]]
 
 # After the session
 
