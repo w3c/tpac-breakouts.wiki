@@ -26,7 +26,7 @@
 
 * Indicate where the discussion will continue
 
-See also [what to do after the session](Good-Practices-for-Session-Chairs#after-the-session).
+See also [what to do after the session](https://github.com/w3c/tpac-breakouts/wiki/Good-Practices-for-Session-Chairs#after-the-session).
 
 ## If using IRC bots to manage the discussion queue and take minutes
 
