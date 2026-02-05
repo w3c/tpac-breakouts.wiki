@@ -468,7 +468,9 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu. this makes clear when updates were made through some automated process.
 * Add any events planners to the list of collaborators with Maintainer access.
 * François sets up the necessary secrets and variables for access to W3C systems such as the calendar. This involves creating a GRAPHQL token under the account of tpac-breakout-bot. Select the "repo" token scope. Then assign the secret to a secret named GRAPHQL_TOKEN in the repository.
-* Modify the issue template as needed (e.g., to display days/slots for group meetings because group chairs may prefer slots based on their duration).
+* Modify the issue template as needed 
+   * In the section on slot preferences, the default template indicates None, Morning, or Afternoon (or Evening). In some cases, after the default verbiage, you may want to put in parentheses more specific information for the event. For example, the Morning slots might be on one day specifically, so use <code>Morning (25 March)</code>
+   * For group meetings, show days/slots because group chairs may prefer slots based on their duration.
 * Create a README to describe the event and provide instructions to those proposing sessions. It is generally sufficient to copy the README from the previous year's repo and update the information appropriately.
 * In the wiki for event attendees:
    * Publish the days/slots for the event (as defined in the **Slots** sheet)
