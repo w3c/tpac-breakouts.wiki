@@ -56,18 +56,18 @@ Please note that, especially for large meetings, we cannot readily resolve all t
 Some participants cannot participate in sessions that are recorded, or prefer not to. Out of respect to those participants,
 we have the following policies regarding video or audio recording of sessions.
 
-In general:
+* Ask the participants if anyone objects to recording. If **anyone** (in-person or remote) objects, do not record the presentation.
+* **Only presentations** should be recorded, not discussion.
+* Only record a presenter with their permission.
+* To record part of a session, use the recording facilities provided by Zoom, including automatic generation of captions. 
 
-* It is a goal that only presentations be recorded, not discussion.
-* Session Chairs should therefore only record presenters, and only with their permission.
-* Session Chairs should **not** record presenters if people at the meeting who wish to participate (either in person or remotely) express concerns.
-* W3C meeting planners may choose to truncate or to not publish a recording that includes discussion.
+W3C meeting planners may choose to truncate or to not publish a recording that includes discussion.
 
 When a session is organized as a presentation followed by discussion:
 
 * Only the presentation should be recorded.
 * Session chairs should request that questions be held until after the presentation.
-*  Session chairs should make it clear that clarifying questions during the presentation will be recorded and recommend that people who do not wish to be recorded refrain from asking clarifying questions until the recording has stopped.
+* Session chairs should make it clear that clarifying questions during the presentation will be recorded and recommend that people who do not wish to be recorded refrain from asking clarifying questions until the recording has stopped.
 
 When a session is intended to be more interactive, with presentation and discussion simultaneously:
 
