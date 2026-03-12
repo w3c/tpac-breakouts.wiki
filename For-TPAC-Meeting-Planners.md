@@ -487,13 +487,12 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 For a repo such as <code>tpac2025-breakouts</code>:
 
 - Clone the <code>tpac2025-breakouts</code> repo
-- Clone the <code>tpac-breakouts</code> repo (the source of the script) and do "npm install" to get node_modules directory
+- In the root of the <code>tpac2025-breakouts</code> repo do "npm install"
 - Create a new personal access token (classic) with scope "repo"
 - In <code>tpac2025-breakouts</code>, create <code>config.json</code>
 
 <pre>
   {
-    "REPOSITORY": "w3c/tpac2025-breakouts",
     "GRAPHQL_TOKEN": "<your personal access token>",
     "W3C_LOGIN": "<your w3c username>",
     "W3C_PASSWORD": "<your w3c password>"
@@ -502,7 +501,10 @@ For a repo such as <code>tpac2025-breakouts</code>:
 
 - In <code>tpac2025-breakouts</code> at the command line: <code>node node_modules/tpac-breakouts/tools/list-chairs.mjs</code>
 
-**Note:** The script takes a while in order to play nice with the W3C servers.
+**Notes:** 
+
+* The script takes a while in order to play nice with the W3C servers.
+* The list can be pasted manually into a "Chairs" tab in the Google spreadsheet but be aware that that sheet is not updated automatically.
 
 ### IRC channel and bot management
 
