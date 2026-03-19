@@ -492,7 +492,7 @@ For a repo such as <code>tpac2025-breakouts</code>:
 
 - Clone the <code>tpac2025-breakouts</code> repo
 - In the root of the <code>tpac2025-breakouts</code> repo do "npm install"
-- Create a new personal access token (classic) with scope "repo"
+- Create a new [personal access token (classic)](https://github.com/settings/tokens) with scope "repo"
 - In <code>tpac2025-breakouts</code>, create <code>config.json</code>
 
 <pre>
