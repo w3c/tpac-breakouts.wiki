@@ -490,20 +490,22 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 For a repo such as <code>tpac2025-breakouts</code>:
 
-- Clone the <code>tpac2025-breakouts</code> repo
-- In the root of the <code>tpac2025-breakouts</code> repo do "npm install"
-- Create a new [personal access token (classic)](https://github.com/settings/tokens) with scope "repo"
-- In <code>tpac2025-breakouts</code>, create <code>config.json</code>
+* In the repo
+  * Create a new [personal access token (classic)](https://github.com/settings/tokens) with scope "repo"
+* On your computer
+  * Clone the <code>tpac2025-breakouts</code> repo
+  * In the root of the <code>tpac2025-breakouts</code> repo do "npm install"
+  * In <code>tpac2025-breakouts</code>, create <code>config.json</code>
 
 <pre>
   {
-    "GRAPHQL_TOKEN": "<your personal access token>",
-    "W3C_LOGIN": "<your w3c username>",
-    "W3C_PASSWORD": "<your w3c password>"
+    "GRAPHQL_TOKEN": "your personal access token",
+    "W3C_LOGIN": "your w3c username",
+    "W3C_PASSWORD": "your w3c password"
   }
 </pre>
 
-- In <code>tpac2025-breakouts</code> at the command line: <code>node node_modules/tpac-breakouts/tools/list-chairs.mjs</code>
+In <code>tpac2025-breakouts</code> at the command line: <code>node node_modules/tpac-breakouts/tools/list-chairs.mjs</code>
 
 **Notes:** 
 
