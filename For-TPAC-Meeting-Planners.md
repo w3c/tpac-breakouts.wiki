@@ -120,12 +120,25 @@ Recognized room characteristics (columns in the sheet) are:
 * `location`: to set the room's location. Value can be any string, e.g., `2nd floor`, or `next to the registration desk`. This information can help achieve some scheduling goals (through manual edits) such as scheduling accessibility-related sessions on the same floor.
 * `vip`: boolean flag to make the room a *VIP room*. A VIP room appears in the schedule grid and you can assign a session or group meeting to a VIP room yourself by [manually editing the schedule](#manually-edit-an-adopted-schedule), but the scheduler never assigns any session or group meeting to a VIP room by itself. Value must be `true` or `false`.
 * Zoom related information (typically provided by Ralph). This data is copied to the calendar except where noted.
-  * Zoom ID column
+  * Zoom ID
   * Zoom passcode
   * Zoom link
   * Zoom host code (not copied to the calendar)
 
 > Rooms can be filled out or updated at any time. 
+
+##### Zoom per room/slot
+
+When there is one zoom per room/slot create a "Zoom" tab with data in these columns:
+
+  * Room
+  * Slot
+  * Zoom ID
+  * Zoom passcode
+  * Zoom link
+  * Zoom host code (not copied to the calendar)
+
+> See Breakouts Day 2026 for an example.
   
 #### Slots
 
