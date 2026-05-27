@@ -377,7 +377,7 @@ However, from time to time, the event planners want to provide a room to a group
 
 The tools do not directly address this scenario. The recommended approach:
 
-* Track these meeting requests in the same spreadsheet as the meetings that will appear in the event calendar, but in a new tab (e.g., named "Additional requests" with columns Title, Room, Slot, Nb participants).
+* Track these meeting requests in the same spreadsheet as the meetings that will appear in the event calendar, but in a new tab (e.g., named "Additional requests" with columns Title, Room, Date, Start Time, End Time, Nb participants).
 * Schedule "public" meetings first, then allocate any remaining rooms for the additional requests and update the "Additional requests" tab accordingly.
 
 # Special Cases
