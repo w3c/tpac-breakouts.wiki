@@ -345,6 +345,17 @@ Typically we announce a tentative schedule for group meeting sessions when regis
 * Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
 * Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
 
+### Allow subgroups of a group to meet at the same time in different rooms
+
+From time to time, a group wants its subgroups / task forces to meet during the same slot in different rooms. Both of these meetings should appear in the group's calendar. 
+
+Ordinarily the scheduler and validator would not allow the same group to have two meetings during the same time slot. To override this:
+
+* On the Event tab, add a setting with label "Allowed in parallel"
+* The value of the setting is a "list of lists" where each line is a comma-separated list of meeting numbers that the scheduler is allowed to schedule in parallel, even though they the meetings are for the same underlying group.
+
+For example, a value of <code>25,37</code> means "it's fine for meetings 25 and 37 to be scheduled at the same time".
+
 ### Regenerate a brand new schedule
 
 Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
