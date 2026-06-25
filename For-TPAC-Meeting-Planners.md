@@ -93,6 +93,7 @@ We use, but do not discuss here, other sources of information (e.g, W3C database
   * For a W3C TPAC event, `https://www.w3.org/calendar/tpacYYYY/`
   * For a breakouts event linked to TPAC, `https://www.w3.org/calendar/tpacYYYY/breakout-sessions/`
   * For a breakouts event on its own, `https://www.w3.org/calendar/breakouts-day-YYYY/`
+* In the "Advanced" page for the event, provide a token (which is an arbitrary string). This token is copied to the GitHub repo as value for the secret named <code>W3C_TOKEN</code>
 
 ## Google spreadsheet
 
