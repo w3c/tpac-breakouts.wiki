@@ -483,8 +483,10 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
      * For a W3C TPAC event, `tpacYYYY-meetings`
      * For a breakouts event linked to TPAC, `tpacYYYY-breakouts`
      * For a breakouts event on its own, `breakouts-day-YYYY`
-  * Put the same name provided for the calendar in the "Meeting name in calendar" value cell (e.g., "Breakouts Day 2025").
-     * NOTE: This will likely be replaced by a meeting slug (that will give access to both calendar and registrant info).
+  * Specify the Meeting slug:
+     * For a W3C TPAC event, `tpacYYYY-meetings`
+     * For a breakouts event linked to TPAC, `tpacYYYY-breakouts`
+     * For a breakouts event on its own, `breakouts-day-YYYY`
   * Check/Set the timezone value and other calendar settings
 
 ### Generating and configuring the GitHub repo
