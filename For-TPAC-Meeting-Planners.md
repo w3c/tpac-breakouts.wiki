@@ -93,7 +93,7 @@ We use, but do not discuss here, other sources of information (e.g, W3C database
   * For a W3C TPAC event, `https://www.w3.org/calendar/tpacYYYY/`
   * For a breakouts event linked to TPAC, `https://www.w3.org/calendar/tpacYYYY/breakout-sessions/`
   * For a breakouts event on its own, `https://www.w3.org/calendar/breakouts-day-YYYY/`
-* In the "Advanced" page for the event, provide a token (which is an arbitrary string). This token is copied to the GitHub repo as value for the secret named <code>W3C_TOKEN</code>
+* In the "Advanced" page for the event, provide a token (which is an arbitrary string). This token will later be copied to the GitHub repo as value for the secret named <code>W3C_TOKEN</code>
 
 ## Google spreadsheet
 
@@ -498,7 +498,7 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 * Set "watch" to "All Activity" for the repo to be sure to receive comments left on issues.
 * Give [W3C TPAC Breakout sessions bot (**@tpac-breakout-bot**)](https://github.com/tpac-breakout-bot) write access to the repository through the **Settings > Collaborators and teams** menu. this makes clear when updates were made through some automated process.
 * Add any events planners to the list of collaborators with Maintainer access.
-* François sets up the necessary secrets and variables for access to W3C systems such as the calendar. This involves creating a GRAPHQL token under the account of tpac-breakout-bot. Select the "repo" token scope. Then assign the secret to a secret named GRAPHQL_TOKEN in the repository.
+* François sets up the necessary secrets and variables for access to W3C systems such as the calendar. This involves creating a GRAPHQL token under the account of tpac-breakout-bot. Select the "repo" token scope. Then assign the secret to a secret named GRAPHQL_TOKEN in the repository. Define a secret named W3C_TOKEN whose value is the token specified via the big event calendar administration UX.
 * Modify the issue template as needed 
    * In the description of the slot preference part of the template, the default time zone is UTC (which is useful for remote-only breakouts). For breakouts at TPAC or other hybrid meetings, you should change from UTC to the local time zone of the physical location of the event.
    * In the section on slot preference, the default template indicates None, Morning, or Afternoon (or Evening). In some cases, after the default verbiage, you may want to put **in parentheses** more specific information for the event. You should also include the time zone. For example, the Morning slots might be on one day specifically, so use <code>Morning (UTC, 25 March)</code> or <code>Evening (JST, 5 June)</code>
