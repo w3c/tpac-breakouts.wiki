@@ -350,7 +350,9 @@ Typically we announce a tentative schedule for group meeting sessions when regis
 
 From time to time, a group wants its subgroups / task forces to meet during the same slot in different rooms. Both of these meetings should appear in the group's calendar. 
 
-Ordinarily the scheduler and validator would not allow the same group to have two meetings during the same time slot. To override this:
+If the task force is represented in the W3C database, simply use the task force name in the issue title (unprefixed with the parent group name). The scheduled meeting will appear in the task force's W3C calendar.
+
+If the task force or subgroup is not represented as a task force in the W3C database, it is necessary to explicitly permit the task force meeting to be scheduled at the same time as the parent group's meeting (or its other task forces). To do this:
 
 * On the Event tab, add a setting with label "Allowed in parallel"
 * The value of the setting is a "list of lists" where each line is a comma-separated list of meeting numbers that the scheduler is allowed to schedule in parallel, even though they the meetings are for the same underlying group.
