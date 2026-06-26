@@ -517,6 +517,12 @@ Sessions in a plenary meeting are listed in the agenda of the calendar event in 
 
 ### Getting a list of chair emails from the command line
 
+#### For Group Meetings
+
+One registration opens, the spreadsheet includes a menu <code>Event > Advanced > Export > Export emails of group chairs / team contact</code>.
+
+#### For Breakout Sessions
+
 For a repo such as <code>tpac2025-breakouts</code>:
 
 * In the repo
