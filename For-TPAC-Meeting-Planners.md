@@ -564,13 +564,14 @@ See [how to publish recordings](https://github.com/w3c/tpac-breakouts/wiki/How-t
 
 A command line tool is available to export meeting information to registration forms (see the [admin interface](https://www.w3.org/admin/tpac-meetings/list)).
 
-Before running the tool:
+To use the tool:
 
 * The calendar must have been published.
-* Create a `config.json` file with `W3C_LOGIN` and `W3C_PASSWORD` keys as it needs to authenticate to fill the appropriate form.
+* Create a clone of a `tpacYYYY-meetings` repo
+* In the root of that repo, create a `config.json` file with `W3C_LOGIN` and `W3C_PASSWORD` keys as it needs to authenticate to fill the appropriate form.
 
-To run the command from the root of a clone of a `tpacYYYY-meetings` repo: <code>npx tpac-breakouts fill-registration-groups</code>
+Run the command from the root of `tpacYYYY-meetings`: <code>npx tpac-breakouts fill-registration-groups</code>
 
 Internally, the command retrieves the meetings info from the repository. 
 
-The script is limited to **adding** meetings. It does not update existing ones. It will endeavor not to duplicate a meeting that's already listed.
+Note: The script is limited to **adding** meetings. It does not update existing ones. It will endeavor not to duplicate a meeting that's already listed.
