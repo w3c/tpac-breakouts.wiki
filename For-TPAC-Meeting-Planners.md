@@ -558,3 +558,5 @@ In <code>tpac2025-breakouts</code> at the command line: <code>node node_modules/
 
 ### Managing and publishing recordings
 
+See [how to publish recordings](https://github.com/w3c/tpac-breakouts/wiki/How-to-publish-recordings-of-breakout-sessions).
+
