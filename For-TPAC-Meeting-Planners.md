@@ -569,9 +569,7 @@ Before running the tool:
 * The calendar must have been published.
 * Create a `config.json` file with `W3C_LOGIN` and `W3C_PASSWORD` keys as it needs to authenticate to fill the appropriate form.
 
-To run the command from the root of a clone of a `tpacYYYY-meetings` repo:
-
-> <code>npx tpac-breakouts fill-registration-groups</code>
+To run the command from the root of a clone of a `tpacYYYY-meetings` repo: <code>npx tpac-breakouts fill-registration-groups</code>
 
 Internally, the command retrieves the meetings info from the repository. 
 
