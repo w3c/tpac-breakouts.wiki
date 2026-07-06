@@ -7,10 +7,11 @@
 
 # Recording sessions
 
-* Ask the participants if anyone objects to recording. If **anyone** (in-person or remote) objects, do not record the presentation.
-* **Only presentations** should be recorded, not discussion.
+* If recording, **only record presentations**, not discussion.
+* Ask participants about objections to recording a given presentation.
+* If **anyone** (in-person or remote) objects, do not record. 
 * Only record a presenter with their permission.
-* To record part of a session, use the recording facilities provided by Zoom, including automatic generation of captions. 
+* Use the recording facilities provided by Zoom, including automatic generation of captions. 
 
 # If using IRC bots to manage the speaker queue and minutes
 
