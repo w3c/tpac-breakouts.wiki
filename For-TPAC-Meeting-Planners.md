@@ -224,6 +224,8 @@ The tool supports validation of session descriptions and reports errors, warning
 * To adjust IRC channel names.
 * To add or fix references to other sessions where the event planners should avoid conflicts.
 
+**Note**: The spreadsheet has a copy of the template (on GitHub) for proposing a session. If you change the template after creation, you need to copy the updated template back into the spreadsheet. This currently requires going through "Event > Advanced > Get backup from GitHub > Fetch event info...".
+
 ### Errors
 
 * **chair conflict**: Session scheduled at the same time as another session with an overlapping chair. Pick up another slot.
