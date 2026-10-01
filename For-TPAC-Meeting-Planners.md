@@ -411,7 +411,7 @@ By default, track names are only used for scheduling purposes and are not displa
 TPAC 2026 introduced (2-slot) "mini-Workshops," scheduled in parallel with (1-slot) breakout sessions. Because mini-Workshops can occupy more than one slot and are not proposed in GitHub with breakout sessions, we could not use tracks to avoid scheduling breakout sessions on a given theme (e.g., agentic Web) at the same time as a mini-Workshop on the same topic. We therefore introduced "excluded sessions":
 
 * In the Slots sheet, add a column "Excluded sessions"
-* A cell in that column contains a comma-separated list of numbers of sessions that the schedule **must not** schedule in that slot. The list is always interpreted as a must not, not as a should not. In other words, the scheduler will never decide on its own to schedule a session during a slot that lists the session as to be excluded.
+* A cell in that column contains a comma-separated list of numbers of sessions that the schedule **must not** schedule in that row's slot. The list is always interpreted as a must not, not as a should not. In other words, the scheduler will never decide on its own to schedule a session during a slot that lists the session as to be excluded.
 
 Although **the scheduler** will not put one of the identified sessions in a slot, the session can still be assigned manually to that slot. Because manual assignment is still possible:
 
