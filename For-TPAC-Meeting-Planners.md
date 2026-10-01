@@ -406,6 +406,18 @@ To assign a session to a track, on the List sheet add the track name in the row 
 
 By default, track names are only used for scheduling purposes and are not displayed in generated calendars. If you want to display track names in the calendar, set the value of the "Show tracks in calendar" parameter in the Event sheet to "yes."
 
+## Excluding specific sessions from being scheduled in specific slots
+
+TPAC 2026 introduced (2-slot) "mini-Workshops," scheduled in parallel with (1-slot) breakout sessions. Because mini-Workshops occupy two slots (in this case), we could not use tracks to avoid scheduling breakout sessions on a given theme (e.g., agentic Web) at the same time as a mini-Workshop on the same topic. We therefore introduced "excluded sessions":
+
+* In the Slots sheet, add a column "Excluded sessions"
+* A cell in that column contains a comma-separated list of numbers of sessions that the schedule **must not** schedule in that slot. The list is always interpreted as a must not, not as a should not. In other words, the scheduler will never decide on its own to schedule a session during a slot that lists the session as to be excluded.
+
+Although **the scheduler** will not put one of the identified sessions in a slot, the session can still be assigned manually to that slot. Because manual assignment is still possible:
+
+* Validation does not report an error if someone (not the scheduler) manually schedules a session by mistake during a slot that has the session in its "Excluded sessions" list.
+* The scheduler does not report a more specific error message than a generic "Could not schedule this meeting" error if it cannot find a suitable slot for the session.
+
 ## Custom start/end times
 
 All sessions are scheduled in slots using the predefined values from the Slots sheet. However, a group may want to ''advertise'' in calendars that their meeting starts after the slot's official start time and/or ends before the slot's official end time. For example, if a slot is 90 minutes but the group only needs 60 minutes, they can advertise in calendars that the session will start 30 minutes after the official slot start time. 
