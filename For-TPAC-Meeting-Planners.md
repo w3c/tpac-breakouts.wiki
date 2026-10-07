@@ -361,6 +361,17 @@ If the task force or subgroup is not represented as a task force in the W3C data
 
 For example, a value of <code>25,37</code> means "it's fine for meetings 25 and 37 to be scheduled at the same time".
 
+### Schedule breakout sessions on certain days only
+
+We commonly allocate breakout sessions to slots in two phases:
+
+* Phase 1: We allocate sessions received before (some deadline before) TPAC to Monday, Tuesday, and Wednesday.
+* Phase 2: We allocate sessions proposed during TPAC to Thursday and Friday.
+
+For Phase 1 scheduling, set the slots for Thursday and Friday to "vip=yes." This will cause the scheduler to avoid those slots, but you can still manually assign sessions to those slots (e.g., when there has been prior agreement on scheduling).
+
+Once TPAC has begun, assuming a schedule has been adopted (so rooms and slots are assigned for sessions), you can set "vip=no" for the Thursday and Friday slots and the scheduler will consider those slots for any as-yet-unassigned (new) session proposals.
+
 ### Regenerate a brand new schedule
 
 Suppose you have generated, adopted, and even manually edited a schedule and then conclude you think starting from scratch might be useful. To generate a brand new schedule:
