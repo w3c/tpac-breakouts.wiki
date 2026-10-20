@@ -348,6 +348,13 @@ Typically we announce a tentative schedule for group meeting sessions when regis
 * Check the results with "Revalidate metadata / adopted schedule" in the "Advanced" menu
 * Use the "Publish adopted schedule and calendar" menu. **Note:** If this is the final schedule, change the value of "Sync with W3C calendar" on the Event sheet to "Confirmed"
 
+### Use calendar subscription information to help allocate breakout sessions to rooms
+
+In the repo for that meeting (e.g., tpac2026-breakouts) from the command line:
+
+* Make sure that config.json includes W3C_LOGIN and W3C_PASSWORD
+* <code>node node_modules/tpac-breakouts/tools/fetch-breakout-participants.mjs</code>
+
 ### Allow subgroups of a group to meet at the same time in different rooms
 
 From time to time, a group wants its subgroups / task forces to meet during the same slot in different rooms. Both of these meetings should appear in the group's calendar. 
