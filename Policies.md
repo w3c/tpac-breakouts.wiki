@@ -1,4 +1,4 @@
-# Session Chairing requirements
+# Session Chair requirements
 
 For a session to be scheduled:
 
