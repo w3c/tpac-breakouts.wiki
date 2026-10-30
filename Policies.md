@@ -1,12 +1,19 @@
-# Who can propose a session
+# Session Chairing requirements
 
-Meeting registrants (e.g., TPAC registrants) can propose breakout sessions. It is ok for people who plan to register (but have not yet done so) to propose a session.
+For a session to be scheduled:
 
-Sessions do not require formal approval; W3C breakout planners endeavor to schedule all proposed sessions. W3C breakout planners reserve the right to not accept a proposed session that may cause offense or confusion, or is frivolous.
+* Each session must have one or more Chairs.
+  * The person who proposes the session considered to be a Chair unless they explicitly indicate that they are not (e.g., because they are administratively creating the proposal on someone's behalf).
+  * The session description may identify additional confirmed Chairs.
+* If the event requires registration (such as TPAC), all Chairs must be registered for the event. It is not necessary for all Chairs to be registered for the event at the time the proposal is submitted on GitHub, but the session will not be scheduled until all Chairs are registered. If a proposed Chair is unable to register, that person can participate in the session as an attendee rather than as a Chair.
+* If the event involves in-person participation (such as TPAC), at least one Chair must attend the meeting in person to manage the attendees in the room. 
 
-See more below on [scheduling and room assignments](#scheduling-and-room-assignments).
+If these requirements are not met, W3C will not generally schedule the session.
 
 # Session scope
+
+Subject to resource limitations, W3C breakout planners endeavor to schedule all proposed sessions that meet the above requirements. W3C breakout planners reserve the right to not accept a proposed session, in particular if it may cause offense or confusion.
+
 * Sessions are intended to be for community discussion of topics related to Web technology or W3C, whether existing or new.
 * Sessions should not be used for group meetings. For example, a Working Group should not use a breakout session to have another hour for group discussion. Similarly, a Community Group should not use a breakout session for a Community Group meeting.
 * Sessions should not be commercial in nature or promote products.
