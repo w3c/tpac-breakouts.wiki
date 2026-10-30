@@ -4,7 +4,7 @@ For a session to be scheduled:
 
 * Each session must have one or more Chairs.
   * The person who proposes the session is considered to be a Chair unless they explicitly indicate in the description that they are not (e.g., because they are administratively creating the proposal on someone's behalf).
-  * Any additional Chairs must be identified in the session description. Only confirmed Chairs should be listed in the "Additional Chairs" section of the description. There is no need to mention that there might be other Chairs; please add them once they are confirmed.
+  * Any additional Chairs must be identified in the session description. Only confirmed Chairs should be listed in the "Additional Chairs" section of the description. There is no need to mention that there might be other Chairs; please identify them only after they have been confirmed.
 * If the event requires registration (such as TPAC), all Chairs must be registered for the event. It is not necessary for all Chairs to be registered for the event at the time the proposal is submitted on GitHub, but the session will not be scheduled until all Chairs are registered. If a proposed Chair is unable to register, that person can participate in the session as an attendee rather than as a Chair.
 * If the event involves in-person participation (such as TPAC), at least one Chair must attend the meeting in person to manage the attendees in the room. 
 
